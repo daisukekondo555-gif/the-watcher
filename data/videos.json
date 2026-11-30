@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-11-30T03:02:29.363156+00:00",
-  "total": 5551,
+  "generated_at": "2026-11-30T11:52:34.271804+00:00",
+  "total": 5554,
   "videos": [
+    {
+      "id": "yWRMiKdkcFc",
+      "title": "Lobatomy \"Don't Bite\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T05:25:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/yWRMiKdkcFc/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "X_mZiyH6RIo",
+      "title": "Skip Waiters - “B*A*P*S” (LIVE OTR Performance) Out Now On All DSPs!",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T04:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/X_mZiyH6RIo/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "sB8DNAnD-y0",
+      "title": "Yvng Ev \"Experienced\" & \"Hello Gyal\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T02:54:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/sB8DNAnD-y0/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "XucD1o9vEDE",
       "title": "Red Fox - “We Blazin” (Rebel Blaze Riddim) (LIVE OTR Performance) Out Now On All DSPs!",
