@@ -1,7 +1,262 @@
 {
-  "generated_at": "2026-11-30T11:52:34.271804+00:00",
-  "total": 5554,
+  "generated_at": "2026-12-01T11:57:00.778119+00:00",
+  "total": 5574,
   "videos": [
+    {
+      "id": "a2SZXL1at0I",
+      "title": "Kim Gordon: Tiny Desk Concert",
+      "channel_name": "NPR Music",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-01T10:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/a2SZXL1at0I/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "E2QnYiuM3fQ",
+      "title": "KO Kelly \"Hustler\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-01T05:21:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/E2QnYiuM3fQ/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "AiixEDuf__0",
+      "title": "Kevo Muney - “BACKUPPLAN” (LIVE OTR Performance) Out Now On All DSPs!",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-01T04:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/AiixEDuf__0/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "OXjwmvGVJ_I",
+      "title": "| Mornings With Mero Livestream 11-30-26",
+      "channel_name": "HOT 97",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-01T01:53:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/OXjwmvGVJ_I/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "XCk8QR3OGtg",
+      "title": "Sten Joddi \"Let Me Pop Out\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-01T01:30:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/XCk8QR3OGtg/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "sLKBYekTjAs",
+      "title": "J.Prince & Bill Haney bet ONE MILLION DOLLARS",
+      "channel_name": "Million Dollaz Worth of Game",
+      "category": "PODCASTS",
+      "published_at": "2026-12-01T00:30:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/sLKBYekTjAs/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "zE61MromllY",
+      "title": "This week on The Members Only Show - Bun B!",
+      "channel_name": "Drink Champs",
+      "category": "PODCASTS",
+      "published_at": "2026-12-01T00:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/zE61MromllY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "NVpBrC_eIUQ",
+      "title": "Lismar - Mi Biografia | From The Block Performance 🎙🔥🔥🔥",
+      "channel_name": "From The Block",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T22:20:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/NVpBrC_eIUQ/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "RnpHU2ntd5U",
+      "title": "Lismar - Mi Biografia | From The Block Performance 🎙",
+      "channel_name": "From The Block",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T22:19:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/RnpHU2ntd5U/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "H1LyC3SHV9k",
+      "title": "OchoThaSire - Sp5der Rocker | From The Block Performance 🎙",
+      "channel_name": "From The Block",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T21:08:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/H1LyC3SHV9k/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "DxMfRqfgww4",
+      "title": "OchoThaSire - Sp5der Rocker | From The Block Performance 🎙🔥🔥🔥",
+      "channel_name": "From The Block",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T21:08:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/DxMfRqfgww4/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "7d2laJ5SoEs",
+      "title": "MISS JONES TELLS ALL! THE UNCENSORED STORIES OF HIP-HOP - Only on Drink Champs!",
+      "channel_name": "Drink Champs",
+      "category": "PODCASTS",
+      "published_at": "2026-11-30T21:00:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/7d2laJ5SoEs/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "NLYbd5RGGrM",
+      "title": "BOY SODA - Favor | A COLORS MOMENT",
+      "channel_name": "COLORS",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T20:26:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/NLYbd5RGGrM/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "VHWxmDROeoY",
+      "title": "Dyce Payso x Jim Jones - F DAT (Official Music Video)",
+      "channel_name": "WORLDSTARHIPHOP",
+      "category": "MV",
+      "published_at": "2026-11-30T20:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/VHWxmDROeoY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "n33N_iBU1pc",
+      "title": "Gingerbread - Better Days | From The Block Performance 🎙",
+      "channel_name": "From The Block",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T19:38:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/n33N_iBU1pc/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "PF5GJMXm6SM",
+      "title": "Gingerbread - Better Days | From The Block Performance 🎙🔥🔥🔥",
+      "channel_name": "From The Block",
+      "category": "PERFORMANCES",
+      "published_at": "2026-11-30T19:38:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/PF5GJMXm6SM/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "dpK5QG5rIow",
+      "title": "“YOU SIGNED INTO A MONOPOLY” | Joe Budden Breaks Down Meek Mill Deal",
+      "channel_name": "Joe Budden TV",
+      "category": "PODCASTS",
+      "published_at": "2026-11-30T17:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/dpK5QG5rIow/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [
+        "Meek Mill"
+      ],
+      "related_articles": [
+        {
+          "id": "387913ba47ba813b9ad4cbc039d484cc",
+          "title": "Meek Mill、 Atlantic Cityで手を負傷し医療支援を求める"
+        },
+        {
+          "id": "371913ba47ba81f0aa78ccb37b9ea45c",
+          "title": "ミーク・ミル、学生にSNS・暴力・目的の発見について忠告"
+        },
+        {
+          "id": "36c913ba47ba81d2bb7cd70cb6f98a55",
+          "title": "ミーク・ミル、ナイキのLeBron 23「Dreams & Nightmares」コレクションに不満を表明"
+        }
+      ]
+    },
+    {
+      "id": "UHmCv99dSoQ",
+      "title": "The Breakfast Club BEST OF(Mara Brock Akil, & Kenya Barris Interview)",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-11-30T16:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/UHmCv99dSoQ/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "mZdkQHa-3ts",
+      "title": "The first million dollar bet on Million Dollaz 💰😂",
+      "channel_name": "Million Dollaz Worth of Game",
+      "category": "PODCASTS",
+      "published_at": "2026-11-30T14:59:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/mZdkQHa-3ts/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "PfFL_J-GsOc",
+      "title": "G Herbo On King Vons Legacy, There'll NEVER Be Another",
+      "channel_name": "Math Hoffa",
+      "category": "INTERVIEWS",
+      "published_at": "2026-11-30T14:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/PfFL_J-GsOc/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "yWRMiKdkcFc",
       "title": "Lobatomy \"Don't Bite\" | On The Radar Performance",
