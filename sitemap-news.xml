@@ -1,15 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://thewatcherjp.com/articles/42e913ba47ba8194882dc14984788c8f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T19:29:00+00:00</news:publication_date>
-      <news:title>【今週のまとめ】2026/11/30〜12/6のヒップホップ</news:title>
-    </news:news>
-  </url>
 </urlset>
