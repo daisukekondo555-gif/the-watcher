@@ -1,7 +1,246 @@
 {
-  "generated_at": "2026-12-11T12:03:52.820331+00:00",
-  "total": 5798,
+  "generated_at": "2026-12-11T22:44:25.562118+00:00",
+  "total": 5817,
   "videos": [
+    {
+      "id": "4-qQGWNlbFw",
+      "title": "On The Radar Ladies Night Cypher Vol. III (Powered by PUMA)",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-11T20:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/4-qQGWNlbFw/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "mwmO0MnQ83Y",
+      "title": "Ni’ja The Problem - GANGSTA GIRL | From The Block Performance 🎙",
+      "channel_name": "From The Block",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-11T19:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/mwmO0MnQ83Y/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "NWjyxY7K9A0",
+      "title": "Full interview available on our channel!",
+      "channel_name": "COLORS",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-11T17:09:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/NWjyxY7K9A0/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "o9shdnWsb9M",
+      "title": "Dinner Party | A COLORS INTERVIEW",
+      "channel_name": "COLORS",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-11T17:00:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/o9shdnWsb9M/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "em5Nk5JJYHE",
+      "title": "Era Swan - OTR Freestyle Out Now On All DSPs!",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-11T17:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/em5Nk5JJYHE/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "IFdR2OzCoKU",
+      "title": "TOOSII'S FIRST CHEESESTEAK - MILLION DOLLAZ WORTH OF GAME EPISODE 410",
+      "channel_name": "Million Dollaz Worth of Game",
+      "category": "PODCASTS",
+      "published_at": "2026-12-11T17:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/IFdR2OzCoKU/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "rzNYt1zgwg0",
+      "title": "DJ Nyla Symone Talks T.I. and Tiny Harris Holiday Album, New Music From Monaleo + More",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-11T17:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/rzNYt1zgwg0/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "rjB1T2RBhTY",
+      "title": "Is It Rude To Order Expensive Food When Someone Else Is Paying?",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-11T17:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/rjB1T2RBhTY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "3zmVpNDbfxE",
+      "title": "Gino Lopinto popped in on Joe and Jada for an ICONIC episode at 11Miami",
+      "channel_name": "Joe and Jada",
+      "category": "PODCASTS",
+      "published_at": "2026-12-11T16:33:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/3zmVpNDbfxE/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "r974gXn6OTQ",
+      "title": "Janet Jackson & Justin Timberlake Address Super Bowl Controversy in New Docuseries",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-11T16:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/r974gXn6OTQ/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "SE-kmBsNWaU",
+      "title": "LAYA On Becoming An R&B Artist & Being Independent Vs. Signed To A Label",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-11T16:00:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/SE-kmBsNWaU/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "Ww0EHLUA764",
+      "title": "The Breakfast Club FULL SHOW 12-11-26",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-11T15:52:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/Ww0EHLUA764/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "nxSIKsgbDXU",
+      "title": "Toosii tries cheesesteaks for the first time! New episode at 12 🔥",
+      "channel_name": "Million Dollaz Worth of Game",
+      "category": "PODCASTS",
+      "published_at": "2026-12-11T15:09:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/nxSIKsgbDXU/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "0X2gbi5mIXk",
+      "title": "Gvlli3 Looks Back at His First Ever On The Radar Freestyle",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-11T15:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/0X2gbi5mIXk/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "kw7CA_77etM",
+      "title": "U.S. Virgin Islands Residents Demand State Of Emergency Over Ongoing Power Crisis",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-11T14:30:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/kw7CA_77etM/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "l8t2iPdoRDI",
+      "title": "21 Savage Says A Lot Of Aspiring Rappers Need To Hang It Up",
+      "channel_name": "Math Hoffa",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-11T14:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/l8t2iPdoRDI/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [
+        "21 Savage"
+      ],
+      "related_articles": [
+        {
+          "id": "362913ba47ba81be8202d23c5d490db6",
+          "title": "「B's On The Table」- Drake featuring 21 Savage"
+        },
+        {
+          "id": "35b913ba47ba8198b426c6684e78d5f1",
+          "title": "ドレイクの新作『Iceman』ゲスト予想、Yeat、21 Savage、Cartiの出演オッズが急上昇"
+        }
+      ]
+    },
+    {
+      "id": "DI9bsFiFe10",
+      "title": "El Nabi - Venting (LIVE OTR Performance) Out Now On All DSPs!",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-11T13:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/DI9bsFiFe10/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "5A8g6f46C0s",
+      "title": "| Mornings With Mero Livestream 12-11-26",
+      "channel_name": "HOT 97",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-11T13:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/5A8g6f46C0s/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "lRi0qVdvmaI",
+      "title": "Billboard Drops 10 Hottest Female Rappers of 2026 List",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-11T12:49:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/lRi0qVdvmaI/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "frZxMJigdgI",
       "title": "Joe Budden & Marc Lamont Hill DISAGREE Over Dining Etiquette",
