@@ -1,12 +1,55 @@
 {
-  "weekly": [],
+  "weekly": [
+    {
+      "path": "/article.html?id=389913ba47ba814d8cfdd80b28480f34",
+      "pageviews": 1
+    },
+    {
+      "path": "/article.html?id=38d913ba47ba813b9248d3ea4ceeddf6",
+      "pageviews": 1
+    },
+    {
+      "path": "/article.html?id=3a2913ba47ba81c78b7ad94a3d065ddf",
+      "pageviews": 1
+    },
+    {
+      "path": "/article.html?id=427913ba47ba814bbdd7e33a2e2a10ec",
+      "pageviews": 1
+    },
+    {
+      "path": "/article.html?id=42e913ba47ba8194882dc14984788c8f",
+      "pageviews": 1
+    }
+  ],
   "by_category": {
-    "ニュース": [],
+    "ニュース": [
+      {
+        "path": "/article.html?id=38d913ba47ba813b9248d3ea4ceeddf6",
+        "pageviews": 1
+      },
+      {
+        "path": "/article.html?id=3a2913ba47ba81c78b7ad94a3d065ddf",
+        "pageviews": 1
+      },
+      {
+        "path": "/article.html?id=427913ba47ba814bbdd7e33a2e2a10ec",
+        "pageviews": 1
+      },
+      {
+        "path": "/article.html?id=42e913ba47ba8194882dc14984788c8f",
+        "pageviews": 1
+      }
+    ],
     "リリース": [],
-    "ビーフ": [],
+    "ビーフ": [
+      {
+        "path": "/article.html?id=389913ba47ba814d8cfdd80b28480f34",
+        "pageviews": 1
+      }
+    ],
     "ライブ": [],
     "チャート": [],
     "ビジネス": []
   },
-  "updated_at": "2026-12-12T02:56:58"
+  "updated_at": "2026-12-12T11:50:43"
 }
