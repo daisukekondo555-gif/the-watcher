@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-11T22:44:25.562118+00:00",
-  "total": 5817,
+  "generated_at": "2026-12-12T02:56:57.152615+00:00",
+  "total": 5818,
   "videos": [
+    {
+      "id": "NyMZ6N46wSQ",
+      "title": "Lizdek | On The Radar DJ SET",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-12T00:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/NyMZ6N46wSQ/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "4-qQGWNlbFw",
       "title": "On The Radar Ladies Night Cypher Vol. III (Powered by PUMA)",
