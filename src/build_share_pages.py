@@ -55,7 +55,7 @@ DEFAULT_OGP_IMAGE = f"{SITE_URL}/assets/logo-mark.png"
 LOGO_URL = f"{SITE_URL}/assets/logo-mark.png"
 DESC_MAX_LEN = 120
 
-TEMPLATE_VERSION = 5
+TEMPLATE_VERSION = 6
 HASH_MARKER_RE = re.compile(
     r"<!--\s*content_hash:\s*([0-9a-f]+)(?:\s+template_v:(\d+))?\s*-->"
 )
@@ -81,8 +81,10 @@ def _summarize(text: str, limit: int = DESC_MAX_LEN) -> str:
 def _proxy_img(url: str, w: int = 640) -> str:
     if not url:
         return ""
-    if "wsrv.nl" in url or "allhiphop.com" in url:  # wsrv upstream blocked for AllHipHop
+    if "wsrv.nl" in url or "i0.wp.com/allhiphop.com" in url:  # already Photon
         return url
+    if "allhiphop.com" in url:  # direct=Cloudflare bot block, wsrv=403 -> Photon
+        return re.sub(r"^https?://(www\.)?allhiphop\.com/", "https://i0.wp.com/allhiphop.com/", url)
     return f"https://wsrv.nl/?url={quote(url, safe='')}&w={w}&output=webp"
 
 
@@ -346,7 +348,7 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
 
     t = _esc(full_title)
     d = _esc(desc)
-    img = _esc(image_url)
+    img = _esc(_proxy_img(image_url, 1200) if "allhiphop.com" in image_url else image_url)
     canonical = f"{SITE_URL}/articles/{aid}.html"
 
     # Source names for meta row
