@@ -365,7 +365,7 @@ def main() -> None:
                 total_skipped += 1
                 continue
 
-            if not ch.get("skip_filter") and not _matches_filter(v["title"], allow_kw, deny_kw):
+            if not ch.get("skip_filter") and not _matches_filter(v["title"], ch.get("allow_keywords", allow_kw), deny_kw + ch.get("deny_keywords", [])):
                 total_filtered += 1
                 continue
 

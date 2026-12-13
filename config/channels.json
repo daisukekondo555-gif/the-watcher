@@ -81,19 +81,196 @@
       "name": "Lyrical Lemonade",
       "channel_id": "UCtylTUUVIGY_i5afsQYeBZA",
       "category": "MV"
+    },
+    {
+      "name": "Interscope Records",
+      "channel_id": "UCGgf_k1y-_d-4Eh922iCCJg",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
+    },
+    {
+      "name": "Atlantic Records",
+      "channel_id": "UCe4LM_eKc9ywRmVuBm5pjQg",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
+    },
+    {
+      "name": "Def Jam",
+      "channel_id": "UCJjRC819c6wYhTHJn-gGLoQ",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
+    },
+    {
+      "name": "Quality Control Music",
+      "channel_id": "UCEocdCKuIKLlcd_bwBnbetg",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
+    },
+    {
+      "name": "300 Entertainment",
+      "channel_id": "UClO3VS7C-pHAoRh6fYddbLQ",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
+    },
+    {
+      "name": "Roc Nation",
+      "channel_id": "UCd5Yow7lw-_jWxfP8xYRDqA",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
+    },
+    {
+      "name": "Top Dawg Entertainment",
+      "channel_id": "UCBY8aDToI-OBq2fe7NbwoqA",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
+    },
+    {
+      "name": "Dreamville",
+      "channel_id": "UCC__WoKv4iEtqw2Lr22ffWg",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
+    },
+    {
+      "name": "YSL Records",
+      "channel_id": "UCVqqM28W3VivolmQH8rumaA",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
+    },
+    {
+      "name": "OVO Sound",
+      "channel_id": "UC3rQdmWlTWyk_dGRHuV0_GA",
+      "category": "MV",
+      "allow_keywords": [
+        "Official Video",
+        "Official Music Video",
+        "Music Video"
+      ],
+      "deny_keywords": [
+        "Official Audio",
+        "Visualizer",
+        "Lyric Video",
+        "Audio"
+      ]
     }
   ],
   "filter": {
     "allow_keywords": [
-      "Official Video", "Official Music Video", "Music Video",
-      "Official Audio", "Visualizer",
-      "Interview", "Freestyle", "Live", "Live Performance",
-      "Tiny Desk", "Colors", "From The Block", "On The Radar"
+      "Official Video",
+      "Official Music Video",
+      "Music Video",
+      "Official Audio",
+      "Visualizer",
+      "Interview",
+      "Freestyle",
+      "Live",
+      "Live Performance",
+      "Tiny Desk",
+      "Colors",
+      "From The Block",
+      "On The Radar"
     ],
     "deny_keywords": [
-      "Shorts", "Reaction", "Clip", "Snippet",
-      "Top 10", "Best of", "Compilation",
-      "Teaser", "Trailer", "Preview", "Recap"
+      "Shorts",
+      "Reaction",
+      "Clip",
+      "Snippet",
+      "Top 10",
+      "Best of",
+      "Compilation",
+      "Teaser",
+      "Trailer",
+      "Preview",
+      "Recap"
     ]
   }
 }
