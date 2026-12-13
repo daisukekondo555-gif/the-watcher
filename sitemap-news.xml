@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/435913ba47ba819ca9d7c996365d66fe.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:00:00+00:00</news:publication_date>
+      <news:title>オゼ、コーズとの新曲でサバイバーズ・グルトについて語る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/435913ba47ba816aad2ce12768dc1c34.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T04:00:00+00:00</news:publication_date>
+      <news:title>テディ・スウィムズ、息子の最初の歩みを逃したことで離れた時間を見直す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/435913ba47ba81c3b935c6c88bb57254.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T01:30:00+00:00</news:publication_date>
+      <news:title>マイク・タイソン、ハトのライブ配信に関する訴訟で勝訴</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/435913ba47ba81d3b1b1dfab1ea6da3e.html</loc>
     <news:news>
       <news:publication>
