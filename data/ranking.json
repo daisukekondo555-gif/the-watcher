@@ -1,50 +1,55 @@
 {
   "weekly": [
     {
+      "path": "/article.html?id=435913ba47ba813d83f4d0ab72c184f7",
+      "pageviews": 5
+    },
+    {
       "path": "/article.html?id=435913ba47ba81d3b1b1dfab1ea6da3e",
       "pageviews": 5
     },
     {
-      "path": "/article.html?id=389913ba47ba814d8cfdd80b28480f34",
-      "pageviews": 1
+      "path": "/article.html?id=435913ba47ba819f923ce999976286b9",
+      "pageviews": 3
     },
     {
-      "path": "/article.html?id=38d913ba47ba813b9248d3ea4ceeddf6",
-      "pageviews": 1
+      "path": "/article.html?id=435913ba47ba81c3b935c6c88bb57254",
+      "pageviews": 3
     },
     {
-      "path": "/article.html?id=3a2913ba47ba81c78b7ad94a3d065ddf",
-      "pageviews": 1
-    },
-    {
-      "path": "/article.html?id=427913ba47ba814bbdd7e33a2e2a10ec",
-      "pageviews": 1
+      "path": "/article.html?id=435913ba47ba8136b7a4ff6b07133c48",
+      "pageviews": 2
     }
   ],
   "by_category": {
     "ニュース": [
       {
+        "path": "/article.html?id=435913ba47ba813d83f4d0ab72c184f7",
+        "pageviews": 5
+      },
+      {
         "path": "/article.html?id=435913ba47ba81d3b1b1dfab1ea6da3e",
         "pageviews": 5
       },
       {
+        "path": "/article.html?id=435913ba47ba819f923ce999976286b9",
+        "pageviews": 3
+      },
+      {
+        "path": "/article.html?id=435913ba47ba81c3b935c6c88bb57254",
+        "pageviews": 3
+      },
+      {
         "path": "/article.html?id=38d913ba47ba813b9248d3ea4ceeddf6",
-        "pageviews": 1
-      },
-      {
-        "path": "/article.html?id=3a2913ba47ba81c78b7ad94a3d065ddf",
-        "pageviews": 1
-      },
-      {
-        "path": "/article.html?id=427913ba47ba814bbdd7e33a2e2a10ec",
-        "pageviews": 1
-      },
-      {
-        "path": "/article.html?id=42e913ba47ba8194882dc14984788c8f",
         "pageviews": 1
       }
     ],
-    "リリース": [],
+    "リリース": [
+      {
+        "path": "/article.html?id=435913ba47ba819ca9d7c996365d66fe",
+        "pageviews": 1
+      }
+    ],
     "ビーフ": [
       {
         "path": "/article.html?id=389913ba47ba814d8cfdd80b28480f34",
@@ -55,5 +60,5 @@
     "チャート": [],
     "ビジネス": []
   },
-  "updated_at": "2026-12-13T11:48:59"
+  "updated_at": "2026-12-13T22:36:24"
 }
