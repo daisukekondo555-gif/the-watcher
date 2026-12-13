@@ -208,6 +208,7 @@
   function proxyImg(url, w) {
     if (!url) return '';
     if (url.indexOf('wsrv.nl') !== -1) return url;
+    if (url.indexOf('allhiphop.com') !== -1) return url; // wsrv upstream blocked (404)
     return 'https://wsrv.nl/?url=' + encodeURIComponent(url) + '&w=' + (w || 640) + '&output=webp';
   }
 
@@ -228,7 +229,7 @@
   function imgOrPH(url) {
     if (url) {
       return '<img src="' + esc(proxyImg(url)) + '" data-orig="' + esc(url) + '" style="width:90px;height:60px;object-fit:cover;flex-shrink:0;" ' +
-        'onerror="imgError(this,this.dataset.orig,\'news-thumb-placeholder\')" alt="">';
+        'referrerpolicy="no-referrer" onerror="imgError(this,this.dataset.orig,\'news-thumb-placeholder\')" alt="">';
     }
     return '<div class="news-thumb-placeholder"></div>';
   }

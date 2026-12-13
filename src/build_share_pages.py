@@ -80,7 +80,7 @@ def _summarize(text: str, limit: int = DESC_MAX_LEN) -> str:
 def _proxy_img(url: str, w: int = 640) -> str:
     if not url:
         return ""
-    if "wsrv.nl" in url:
+    if "wsrv.nl" in url or "allhiphop.com" in url:  # wsrv upstream blocked for AllHipHop
         return url
     return f"https://wsrv.nl/?url={quote(url, safe='')}&w={w}&output=webp"
 
