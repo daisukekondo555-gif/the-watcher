@@ -38,10 +38,10 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      # ── Step 1: 集計 → Claudeでイントロ生成 → Notion に保存 ──────────────
+      # ── Step 1: 集計 → Geminiでイントロ生成 → Notion に保存 ──────────────
       - name: Generate weekly summary → Notion
         env:
-          ANTHROPIC_API_KEY:  ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY:  ${{ secrets.GEMINI_API_KEY }}
           NOTION_API_KEY:     ${{ secrets.NOTION_API_KEY }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
         run: python src/build_weekly_summary.py

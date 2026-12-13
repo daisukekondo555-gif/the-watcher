@@ -3,7 +3,7 @@
 
 毎週日曜 20:45 JST に起動 (weekly_summary.yml の cron トリガ) して、
 直近の完了週 (月-日の7日間) のヒップホップ記事から以下3セクションを集計し、
-Claude で編集部コラム風イントロを生成して Notion に保存する。
+Gemini で編集部コラム風イントロを生成して Notion に保存する。
 
   §1 アクセスランキング TOP5        ← ranking.json の weekly
   §2 注目トピック (複数メディア掲載)  ← source_names のカンマ数 >=2
@@ -20,7 +20,7 @@ Notion に保存された記事は、直後に走る export_notion.py が articl
   - ranking.json が空/不在        → §1 スキップ
   - 注目トピック該当なし          → §2 スキップ
   - カテゴリ該当なし              → そのカテゴリ行スキップ
-  - Claude イントロ生成失敗       → 固定フォールバック文言を使用
+  - Gemini イントロ生成失敗       → 固定フォールバック文言を使用
   - どのセクションも0件           → 例外的事態として exit 1
 """
 
@@ -39,7 +39,8 @@ from typing import Optional
 # (python src/build_weekly_summary.py で実行されると sys.path[0] = src/)
 from notion_writer import save_article
 
-import anthropic
+from google import genai
+from google.genai import types
 from dateutil import parser as dateparser
 
 JST = timezone(timedelta(hours=9))
@@ -54,7 +55,7 @@ CATEGORIES = ["ニュース", "リリース", "ビーフ", "ライブ", "チャ�
 # 本文は Notion rich_text 制約 (2000字) 直下にマージン取って収める
 MAX_BODY_LEN = 1950
 
-INTRO_MODEL = "claude-sonnet-4-6"
+INTRO_MODEL = "gemini-3.5-flash-lite"
 INTRO_MAX_TOKENS = 500
 INTRO_MAX_CHARS = 300
 
@@ -216,11 +217,11 @@ def section_category_highlights(
     return out
 
 
-# ── Claude イントロ生成 ──────────────────────────────────────────────
+# ── Gemini イントロ生成 ──────────────────────────────────────────────
 def generate_intro(top5, hot_topics, category_highlights) -> str:
-    api_key = os.environ.get("ANTHROPIC_API_KEY", "")
+    api_key = os.environ.get("GEMINI_API_KEY", "")
     if not api_key:
-        logger.warning("ANTHROPIC_API_KEY 未設定 → フォールバック文言")
+        logger.warning("GEMINI_API_KEY 未設定 → フォールバック文言")
         return FALLBACK_INTRO
 
     material = []
@@ -252,17 +253,23 @@ def generate_intro(top5, hot_topics, category_highlights) -> str:
     )
 
     try:
-        client = anthropic.Anthropic(api_key=api_key)
-        resp = client.messages.create(
+        client = genai.Client(api_key=api_key)
+        resp = client.models.generate_content(
             model=INTRO_MODEL,
-            max_tokens=INTRO_MAX_TOKENS,
-            messages=[{"role": "user", "content": prompt}],
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                max_output_tokens=INTRO_MAX_TOKENS,
+                temperature=0.7,
+            ),
         )
-        text = resp.content[0].text.strip()
+        text = (resp.text or "").strip()
+        if not text:
+            logger.warning("Gemini イントロ空応答→フォールバック文")
+            return FALLBACK_INTRO
         # 想定を大きく超える長さは念のためクリップ
         return text[:INTRO_MAX_CHARS]
     except Exception as e:
-        logger.warning(f"Claude イントロ生成失敗 → フォールバック: {e}")
+        logger.warning(f"Gemini イントロ生成失敗 → フォールバック: {e}")
         return FALLBACK_INTRO
 
 
