@@ -27,6 +27,7 @@ Google が JS 実行なしに記事本文を読めるため、インデックス
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import logging
@@ -54,7 +55,7 @@ DEFAULT_OGP_IMAGE = f"{SITE_URL}/assets/logo-mark.png"
 LOGO_URL = f"{SITE_URL}/assets/logo-mark.png"
 DESC_MAX_LEN = 120
 
-TEMPLATE_VERSION = 4
+TEMPLATE_VERSION = 5
 HASH_MARKER_RE = re.compile(
     r"<!--\s*content_hash:\s*([0-9a-f]+)(?:\s+template_v:(\d+))?\s*-->"
 )
@@ -211,36 +212,78 @@ def _build_article_nav(articles: list[dict], idx: int) -> str:
     )
 
 
-def _build_related(article: dict, articles: list[dict], max_items: int = 4) -> str:
-    aid = article["id"]
-    cat = article.get("category", "")
-    tags = set(article.get("hashtags", "").split())
-    pub = article.get("published_at", "")
+def _related_map(articles: list[dict], max_items: int = 5) -> dict[str, list[dict]]:
+    """関連記事を全記事分まとめて選ぶ（インデックス対策の内部リンク）。
 
-    scored: list[tuple[int, dict]] = []
-    for a in articles:
-        if a["id"] == aid:
-            continue
-        a_tags = set(a.get("hashtags", "").split())
-        shared = len(tags & a_tags)
-        score = shared * 10
-        if a.get("category") == cat:
-            score += 1
-        if pub and a.get("published_at"):
-            try:
-                from dateutil import parser as dp
-                diff = abs((dp.parse(pub) - dp.parse(a["published_at"])).total_seconds())
-                if diff < 7 * 86400:
-                    score += 3
-                elif diff < 30 * 86400:
-                    score += 1
-            except Exception:
-                pass
-        if score > 0:
-            scored.append((score, a))
+    - 共有ハッシュタグは希少なものほど重く（#Drake 等のアーティスト名が効き、
+      #HipHopNews のような汎用タグはほぼ効かない）
+    - 同カテゴリは候補の母集団として使い、記事ごとに回転させて分散させる
+    - 既に多くリンクされた記事にはペナルティを付け、孤立記事を減らす
+    """
+    n = len(articles)
+    tag_freq: dict[str, int] = {}
+    tag_index: dict[str, list[int]] = {}
+    cat_index: dict[str, list[int]] = {}
+    tags_of: list[set[str]] = []
+    for i, a in enumerate(articles):
+        tags = {t.lower() for t in (a.get("hashtags") or "").split() if t.startswith("#")}
+        tags_of.append(tags)
+        for t in tags:
+            tag_freq[t] = tag_freq.get(t, 0) + 1
+            tag_index.setdefault(t, []).append(i)
+        cat_index.setdefault(a.get("category", ""), []).append(i)
 
-    scored.sort(key=lambda x: -x[0])
-    related = [a for _, a in scored[:max_items]]
+    def _ts(a: dict) -> float:
+        try:
+            from datetime import datetime
+            return datetime.fromisoformat((a.get("published_at") or "").replace("Z", "+00:00")).timestamp()
+        except Exception:
+            return 0.0
+
+    times = [_ts(a) for a in articles]
+    inbound = [0] * n
+    result: dict[str, list[dict]] = {}
+    for i, a in enumerate(articles):
+        cand: dict[int, float] = {}
+        for t in tags_of[i]:
+            w = math.log((n + 1) / (tag_freq[t] + 1))  # 希少タグほど大きい
+            if w < 1.0:
+                continue  # 汎用タグは関連判定に使わない
+            for j in tag_index[t]:
+                if j != i:
+                    cand[j] = cand.get(j, 0.0) + w
+        # 同カテゴリ候補: 位置を回転させて毎回同じ記事に寄らないようにする
+        same_cat = cat_index.get(a.get("category", ""), [])
+        if same_cat:
+            start = (i * 7) % len(same_cat)
+            for k in range(min(60, len(same_cat))):
+                j = same_cat[(start + k) % len(same_cat)]
+                if j != i:
+                    cand[j] = cand.get(j, 0.0) + 0.5
+        scored = []
+        for j, base in cand.items():
+            score = base
+            if times[i] and times[j]:
+                diff_days = abs(times[i] - times[j]) / 86400
+                if diff_days < 30:
+                    score += 0.5
+                elif diff_days < 180:
+                    score += 0.2
+            score -= inbound[j] * 1.2  # 被リンク分散
+            tie = int(hashlib.md5(f"{a.get('id')}:{articles[j].get('id')}".encode()).hexdigest()[:6], 16) / 0xFFFFFF
+            scored.append((score + tie * 0.01, j))
+        scored.sort(key=lambda x: -x[0])
+        picked = [articles[j] for _, j in scored[:max_items]]
+        for _, j in scored[:max_items]:
+            inbound[j] += 1
+        result[a.get("id", "")] = picked
+    return result
+
+
+def _build_related(article: dict, articles: list[dict], max_items: int = 5,
+                   related: list[dict] | None = None) -> str:
+    if related is None:
+        related = _related_map(articles, max_items).get(article.get("id", ""), [])
     if not related:
         return ""
 
@@ -249,7 +292,7 @@ def _build_related(article: dict, articles: list[dict], max_items: int = 4) -> s
         img_url = a.get("image_url", "")
         if img_url:
             img = (
-                f'<img src="{_esc(_proxy_img(img_url))}" '
+                f'<img src="{_esc(_proxy_img(img_url))}" referrerpolicy="no-referrer" '
                 f'style="width:90px;height:60px;object-fit:cover;flex-shrink:0;" alt="">'
             )
         else:
@@ -287,7 +330,7 @@ def _build_source_block(source_urls: str, source_names: str) -> str:
 
 # ── Main template ────────────────────────────────────────────────────────
 
-def _render_article_page(article: dict, articles: list[dict], idx: int) -> str:
+def _render_article_page(article: dict, articles: list[dict], idx: int, related_map: dict | None = None) -> str:
     aid = article["id"]
     raw_title = article.get("title", SITE_NAME)
     full_title = f"{raw_title} — {SITE_NAME}"
@@ -442,7 +485,7 @@ footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:
 {_build_article_nav(articles, idx)}
 </div>
 <div class="ad-slot"><div class="ad-inner"><span>ADVERTISEMENT</span></div></div>
-<div style="margin-top:20px">{_build_related(article, articles)}</div>
+<div style="margin-top:20px">{_build_related(article, articles, related=(related_map or {}).get(article.get("id", "")))}</div>
 </div>
 <footer><div class="footer-inner"><div style="display:flex;flex-direction:row;align-items:center;gap:24px">
 <a href="/about.html" style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-decoration:none">About Us</a>
@@ -489,6 +532,7 @@ def build() -> dict:
 
     OUTPUT_DIR.mkdir(exist_ok=True)
 
+    related_map = _related_map(articles)
     valid_ids: set[str] = set()
     generated = 0
     skipped = 0
@@ -513,7 +557,7 @@ def build() -> dict:
             continue
 
         out_path.write_text(
-            _render_article_page(article, articles, idx), encoding="utf-8"
+            _render_article_page(article, articles, idx, related_map), encoding="utf-8"
         )
         generated += 1
 

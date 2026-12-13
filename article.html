@@ -454,7 +454,7 @@
       }
 
       // 関連記事
-      renderRelated(articles, article.id, article.category);
+      renderRelated(articles, article);
 
     } catch(e) {
       console.error(e);
@@ -488,10 +488,26 @@
     return '<div class="article-nav">' + prevHtml + nextHtml + '</div>';
   }
 
-  function renderRelated(articles, currentId, currentCategory) {
+  function renderRelated(articles, article) {
+    // 共有ハッシュタグ（アーティスト名等）を重く、同カテゴリを軽く評価。
+    // 静的記事ページ /articles/<id>.html への実リンクにする（クローラー対策）。
+    var myTags = {};
+    (article.hashtags || '').split(/\s+/).forEach(function(t) {
+      if (t.charAt(0) === '#') myTags[t.toLowerCase()] = true;
+    });
     var related = articles
-      .filter(function(a) { return a.id !== currentId && a.category === currentCategory; })
-      .slice(0, 4);
+      .filter(function(a) { return a.id !== article.id; })
+      .map(function(a) {
+        var shared = 0;
+        (a.hashtags || '').split(/\s+/).forEach(function(t) {
+          if (myTags[t.toLowerCase()]) shared++;
+        });
+        return { a: a, score: shared * 10 + (a.category === article.category ? 1 : 0) };
+      })
+      .filter(function(x) { return x.score > 0; })
+      .sort(function(x, y) { return y.score - x.score; })
+      .slice(0, 5)
+      .map(function(x) { return x.a; });
 
     if (!related.length) return;
 
@@ -501,14 +517,14 @@
         'width:90px;height:60px;object-fit:cover;flex-shrink:0;',
         'news-thumb-placeholder'
       );
-      return '<div class="news-item" onclick="openRelated(\'' + esc(a.id) + '\')">' +
+      return '<a class="news-item" href="/articles/' + esc(a.id) + '.html" style="text-decoration:none;">' +
         img +
         '<div class="news-content">' +
           '<div class="news-cat">' + esc(a.category) + '</div>' +
           '<div class="news-title">' + esc(a.title) + '</div>' +
           '<div class="news-meta">' + fmtDateJa(a.published_at) + '</div>' +
         '</div>' +
-      '</div>';
+      '</a>';
     }).join('');
 
     document.getElementById('relatedSection').innerHTML =
