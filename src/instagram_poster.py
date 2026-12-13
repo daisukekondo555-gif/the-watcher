@@ -1,320 +1,295 @@
+"""Instagram nightly digest carousel for @thewatcherjp.
+
+One post per night: cover slide + up to 9 news slides (image with the
+headline burned in, 1080x1350 JPEG). Caption lists each headline with a
+short summary and ends with a pointer to the bio link.
+
+Two modes (the slide images must be public before the Graph API can
+fetch them, and the workflow commits/pushes between the two):
+  IG_MODE=generate  build slides under assets/sns/<JST date>/ + manifest
+  IG_MODE=post      wait for the slide URLs to go live, publish carousel
+
+Secrets:
+  INSTAGRAM_ACCESS_TOKEN        long-lived Page token (instagram_content_publish)
+  INSTAGRAM_BUSINESS_ACCOUNT_ID numeric IG business account id
+Env:
+  IG_FORCE=1    ignore the night-only / once-per-day guards (test post)
+  SNS_DRY_RUN=1 generate slides + print caption, publish nothing
 """
-Instagram carousel poster via Meta's Instagram Graph API.
-
-Why not Buffer?
-  Buffer's API returns {"error": "OIDC tokens are not accepted for direct API access"}
-  — their backend was migrated to internal OIDC auth and public API access is blocked.
-
-Why not carousels without Facebook Page?
-  Instagram Graph API (and every third-party service that wraps it) requires an
-  Instagram Business account linked to a Facebook Page to obtain content-publish
-  permissions. This is a hard constraint from Meta, not a tooling limitation.
-
-Carousel post flow (Meta Graph API):
-  1. Upload each image as a media container (is_carousel_item=true)
-  2. Poll container status until FINISHED
-  3. Create a CAROUSEL container referencing all child IDs
-  4. Publish via media_publish
-
-Required GitHub Actions secrets:
-  INSTAGRAM_ACCESS_TOKEN          Long-lived Page Access Token with
-                                  pages_read_engagement +
-                                  instagram_basic +
-                                  instagram_content_publish permissions
-  INSTAGRAM_BUSINESS_ACCOUNT_ID  Numeric IG Business Account ID
-
-How to obtain credentials:
-  1. Create a Meta Developer App at https://developers.facebook.com/
-  2. Add "Instagram" product, connect via a Facebook Page
-  3. In Graph API Explorer, select your app + page token
-  4. Get long-lived token: GET /oauth/access_token?
-       grant_type=fb_exchange_token&client_id={app-id}&client_secret={secret}
-       &fb_exchange_token={short-token}
-  5. Get IG account ID: GET /me/accounts → find page_id →
-       GET /{page-id}?fields=instagram_business_account
-"""
-
+import io
 import json
 import logging
 import os
 import sys
+import textwrap
 import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 import requests
+from PIL import Image, ImageDraw, ImageFont
+
+sys.path.insert(0, str(Path(__file__).parent))
+from sns_state import load_state, save_state
 
 logger = logging.getLogger(__name__)
-
-GRAPH_BASE = "https://graph.facebook.com/v19.0"
-# How many hours back to look for "new" articles (should exceed cron interval)
-DEFAULT_LOOKBACK_HOURS = 7
-# Instagram carousel: 2–10 items
-MIN_CAROUSEL_ITEMS = 2
-MAX_CAROUSEL_ITEMS = 10
-# Instagram caption limit
+GRAPH = "https://graph.facebook.com/v21.0"
+SITE = "https://thewatcherjp.com"
+JST = timezone(timedelta(hours=9))
+MAX_NEWS = 9
 CAPTION_MAX = 2200
-# Seconds to wait between container status polls
-STATUS_POLL_INTERVAL = 4
-STATUS_POLL_MAX_TRIES = 15
+W, H = 1080, 1350
+NAVY = (10, 18, 38)
+GOLD = (201, 162, 39)
+WHITE = (245, 245, 245)
+FONT_CANDIDATES = [
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
+    "/usr/share/fonts/truetype/noto/NotoSansCJK-Bold.ttc",
+]
 
 
-# ── Helpers ────────────────────────────────────────────────────────────────────
+def font(size: int) -> ImageFont.FreeTypeFont:
+    for p in FONT_CANDIDATES:
+        if Path(p).exists():
+            return ImageFont.truetype(p, size)
+    return ImageFont.load_default(size)
 
-def _graph(method: str, path: str, access_token: str, **kwargs) -> dict:
-    """Thin wrapper around requests for Graph API calls."""
-    url = f"{GRAPH_BASE}/{path.lstrip('/')}"
-    params = kwargs.pop("params", {})
-    params["access_token"] = access_token
-    resp = getattr(requests, method)(url, params=params, timeout=30, **kwargs)
-    data = resp.json()
-    if not resp.ok or data.get("error"):
-        err = data.get("error", {})
-        raise RuntimeError(
-            f"Graph API error [{resp.status_code}]: "
-            f"{err.get('message', resp.text[:200])}"
-        )
+
+def today_jst() -> str:
+    return datetime.now(JST).strftime("%Y-%m-%d")
+
+
+def select_articles() -> list[dict]:
+    data = json.loads(Path("data/articles.json").read_text(encoding="utf-8"))
+    arts = data.get("articles", []) if isinstance(data, dict) else data
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=30)
+    fresh = []
+    for a in arts:
+        if not a.get("image_url"):
+            continue
+        v = a.get("imported_at") or a.get("published_at") or ""
+        try:
+            dt = datetime.fromisoformat(v.replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if dt >= cutoff:
+            fresh.append((dt, a))
+    fresh.sort(key=lambda x: x[0], reverse=True)
+    return [a for _, a in fresh[:MAX_NEWS]]
+
+
+def fetch_image(url: str) -> Image.Image | None:
+    try:
+        r = requests.get(url, timeout=20,
+                         headers={"User-Agent": "Mozilla/5.0"})
+        r.raise_for_status()
+        return Image.open(io.BytesIO(r.content)).convert("RGB")
+    except Exception as exc:
+        logger.warning(f"image fetch failed {url[:80]}: {exc}")
+        return None
+
+
+def cover_crop(img: Image.Image, w: int, h: int) -> Image.Image:
+    scale = max(w / img.width, h / img.height)
+    img = img.resize((int(img.width * scale), int(img.height * scale)))
+    x = (img.width - w) // 2
+    y = (img.height - h) // 2
+    return img.crop((x, y, x + w, y + h))
+
+
+def wrap(draw, text, fnt, max_w):
+    lines, cur = [], ""
+    for ch in text:
+        if draw.textlength(cur + ch, font=fnt) > max_w and cur:
+            lines.append(cur)
+            cur = ch
+        else:
+            cur += ch
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def make_cover(date_str: str, count: int) -> Image.Image:
+    img = Image.new("RGB", (W, H), NAVY)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, H - 18, W, H], fill=GOLD)
+    logo = Path("assets/logo-mark.png")
+    y = 300
+    if logo.exists():
+        lg = Image.open(logo).convert("RGBA")
+        lg.thumbnail((520, 360))
+        img.paste(lg, ((W - lg.width) // 2, y), lg)
+        y += lg.height + 60
+    for text, size, color in [
+            ("今日の主なニュース", 84, WHITE),
+            (f"{date_str}  全{count}本", 52, GOLD),
+            ("THE WATCHER", 44, WHITE)]:
+        f = font(size)
+        tw = d.textlength(text, font=f)
+        d.text(((W - tw) / 2, y), text, font=f, fill=color)
+        y += size + 36
+    return img
+
+
+def make_slide(a: dict, idx: int, total: int) -> Image.Image:
+    img = Image.new("RGB", (W, H), NAVY)
+    photo = fetch_image(a["image_url"])
+    if photo:
+        img.paste(cover_crop(photo, W, 800), (0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 800, W, 812], fill=GOLD)
+    f_num, f_title, f_foot = font(44), font(58), font(36)
+    d.text((48, 844), f"{idx} / {total}", font=f_num, fill=GOLD)
+    y = 916
+    for line in wrap(d, a.get("title", ""), f_title, W - 96)[:5]:
+        d.text((48, y), line, font=f_title, fill=WHITE)
+        y += 76
+    d.text((48, H - 64), "THE WATCHER  thewatcherjp.com",
+           font=f_foot, fill=(170, 180, 200))
+    return img
+
+
+def build_caption(articles: list[dict], date_str: str) -> str:
+    lines = [f"🎤 今日のヒップホップニュース（{date_str}）", ""]
+    for i, a in enumerate(articles, 1):
+        summary = (a.get("summary", "") or "").replace("\n", " ").strip()
+        if len(summary) > 110:
+            summary = summary[:109].rstrip() + "…"
+        lines.append(f"{i}. {a.get('title', '')}")
+        if summary:
+            lines.append(summary)
+        lines.append("")
+    lines += ["全文はプロフィールのリンクから THE WATCHER へ",
+              "", "#HipHop #ヒップホップ #TheWatcher #Rap #HipHopNews"]
+    caption = "\n".join(lines)
+    return caption[:CAPTION_MAX]
+
+
+def manifest_path(date_str: str) -> Path:
+    return Path(f"assets/sns/{date_str}/manifest.json")
+
+
+def generate() -> None:
+    date_str = today_jst()
+    state = load_state()
+    force = os.environ.get("IG_FORCE") == "1"
+    if not force:
+        if datetime.now(JST).hour < 20:
+            logger.info("Before 20:00 JST — IG digest is night-only, skip")
+            return
+        if date_str in state.get("ig_posted_dates", []):
+            logger.info(f"IG digest already posted for {date_str}, skip")
+            return
+    articles = select_articles()
+    if len(articles) < 2:
+        logger.info(f"Only {len(articles)} fresh article(s) — skip IG digest")
+        return
+    out = Path(f"assets/sns/{date_str}")
+    out.mkdir(parents=True, exist_ok=True)
+    slides = [make_cover(date_str, len(articles))]
+    slides += [make_slide(a, i, len(articles))
+               for i, a in enumerate(articles, 1)]
+    names = []
+    for i, s in enumerate(slides):
+        name = f"slide-{i:02d}.jpg"
+        s.save(out / name, "JPEG", quality=88)
+        names.append(name)
+    manifest = {"date": date_str, "slides": names,
+                "caption": build_caption(articles, date_str),
+                "article_ids": [a["id"] for a in articles]}
+    manifest_path(date_str).write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+    logger.info(f"IG slides generated: {len(names)} -> {out}")
+    if os.environ.get("SNS_DRY_RUN") == "1":
+        print(manifest["caption"])
+
+
+def _graph(method, path, token, **kw):
+    params = kw.pop("params", {})
+    params["access_token"] = token
+    r = getattr(requests, method)(f"{GRAPH}/{path}", params=params,
+                                  timeout=30, **kw)
+    data = r.json()
+    if not r.ok or data.get("error"):
+        raise RuntimeError(f"Graph API {r.status_code}: "
+                           f"{data.get('error', {}).get('message', r.text[:200])}")
     return data
 
 
-def _wait_for_container(container_id: str, access_token: str) -> None:
-    """Poll until a media container reaches FINISHED status."""
-    for attempt in range(1, STATUS_POLL_MAX_TRIES + 1):
-        data = _graph("get", container_id, access_token,
-                      params={"fields": "status_code"})
-        status = data.get("status_code", "")
+def _wait_container(cid, token):
+    for _ in range(20):
+        status = _graph("get", cid, token,
+                        params={"fields": "status_code"}).get("status_code")
         if status == "FINISHED":
             return
         if status == "ERROR":
-            raise RuntimeError(f"Container {container_id} failed: {data}")
-        logger.debug(
-            f"  Container {container_id} status={status} "
-            f"(attempt {attempt}/{STATUS_POLL_MAX_TRIES})"
-        )
-        time.sleep(STATUS_POLL_INTERVAL)
-    raise TimeoutError(
-        f"Container {container_id} did not finish in time"
-    )
+            raise RuntimeError(f"container {cid} ERROR")
+        time.sleep(4)
+    raise TimeoutError(f"container {cid} not finished")
 
 
-# ── Article selection ──────────────────────────────────────────────────────────
-
-def get_new_articles(
-    articles_path: str,
-    lookback_hours: int = DEFAULT_LOOKBACK_HOURS,
-) -> list[dict]:
-    """Return articles with images published within the last lookback_hours."""
-    with open(articles_path, encoding="utf-8") as f:
-        data = json.load(f)
-
-    all_articles = data.get("articles", [])
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=lookback_hours)
-
-    new_with_img: list[dict] = []
-    new_no_img: list[dict] = []
-
-    for a in all_articles:
-        pub = a.get("published_at", "")
-        if not pub:
-            continue
-        try:
-            pub_dt = datetime.fromisoformat(pub.replace("Z", "+00:00"))
-            if pub_dt.tzinfo is None:
-                pub_dt = pub_dt.replace(tzinfo=timezone.utc)
-        except ValueError:
-            continue
-        if pub_dt < cutoff:
-            continue
-        if a.get("image_url"):
-            new_with_img.append(a)
+def post() -> None:
+    if os.environ.get("SNS_DRY_RUN") == "1":
+        logger.info("dry run — not posting to Instagram")
+        return
+    token = os.environ.get("INSTAGRAM_ACCESS_TOKEN", "")
+    ig_id = os.environ.get("INSTAGRAM_BUSINESS_ACCOUNT_ID", "")
+    if not token or not ig_id:
+        logger.info("INSTAGRAM secrets not set — skipping IG post")
+        return
+    date_str = today_jst()
+    state = load_state()
+    if date_str in state.get("ig_posted_dates", []) \
+            and os.environ.get("IG_FORCE") != "1":
+        logger.info(f"IG digest already posted for {date_str}, skip")
+        return
+    mp = manifest_path(date_str)
+    if not mp.exists():
+        logger.info("No IG manifest for today — nothing to post")
+        return
+    manifest = json.loads(mp.read_text(encoding="utf-8"))
+    urls = [f"{SITE}/assets/sns/{date_str}/{n}" for n in manifest["slides"]]
+    # wait for GitHub Pages to serve the slides
+    for url in urls:
+        for attempt in range(18):
+            try:
+                if requests.head(url, timeout=10).status_code == 200:
+                    break
+            except requests.RequestException:
+                pass
+            time.sleep(10)
         else:
-            new_no_img.append(a)
-
-    # Prefer articles that have images; supplement with image-less ones
-    return (new_with_img + new_no_img)[:MAX_CAROUSEL_ITEMS]
-
-
-# ── Caption builder ────────────────────────────────────────────────────────────
-
-def build_caption(articles: list[dict], site_url: str) -> str:
-    """Build an Instagram caption listing all article titles."""
-    lines = ["🎤 THE WATCHER — 最新ヒップホップニュース\n"]
-
-    for i, a in enumerate(articles, 1):
-        title = a.get("title", "（タイトルなし）")
-        lines.append(f"{i}. {title}")
-
-    lines += [
-        "",
-        f"▶ 全記事は {site_url}",
-        "",
-        "#HipHop #HipHopNews #ヒップホップ #TheWatcher"
-        " #Rap #NewMusic #RapNews",
-    ]
-
-    caption = "\n".join(lines)
-    if len(caption) > CAPTION_MAX:
-        caption = caption[: CAPTION_MAX - 3] + "..."
-    return caption
-
-
-# ── Posting ────────────────────────────────────────────────────────────────────
-
-def upload_carousel_item(
-    ig_user_id: str, image_url: str, access_token: str
-) -> str:
-    """Upload a single carousel item and return its container ID."""
-    logger.info(f"  Uploading carousel item: {image_url[:80]}")
-    data = _graph(
-        "post", f"{ig_user_id}/media", access_token,
-        data={
-            "image_url": image_url,
-            "is_carousel_item": "true",
-        },
-    )
-    container_id = data["id"]
-    _wait_for_container(container_id, access_token)
-    logger.info(f"  Container ready: {container_id}")
-    return container_id
-
-
-def create_carousel(
-    ig_user_id: str,
-    child_ids: list[str],
-    caption: str,
-    access_token: str,
-) -> str:
-    """Create a CAROUSEL container from child container IDs."""
-    data = _graph(
-        "post", f"{ig_user_id}/media", access_token,
-        data={
-            "media_type": "CAROUSEL",
-            "children": ",".join(child_ids),
-            "caption": caption,
-        },
-    )
-    carousel_id = data["id"]
-    _wait_for_container(carousel_id, access_token)
-    return carousel_id
-
-
-def publish_container(
-    ig_user_id: str, creation_id: str, access_token: str
-) -> str:
-    """Publish a media/carousel container. Returns the published post ID."""
-    data = _graph(
-        "post", f"{ig_user_id}/media_publish", access_token,
-        data={"creation_id": creation_id},
-    )
-    return data["id"]
-
-
-def post_single_image(
-    ig_user_id: str,
-    image_url: str,
-    caption: str,
-    access_token: str,
-) -> str:
-    """Post a single image (fallback when only 1 image available)."""
-    logger.info(f"  Uploading single image: {image_url[:80]}")
-    data = _graph(
-        "post", f"{ig_user_id}/media", access_token,
-        data={"image_url": image_url, "caption": caption},
-    )
-    container_id = data["id"]
-    _wait_for_container(container_id, access_token)
-    return publish_container(ig_user_id, container_id, access_token)
-
-
-# ── Entry point ────────────────────────────────────────────────────────────────
-
-def main() -> None:
-    access_token = os.environ.get("INSTAGRAM_ACCESS_TOKEN", "")
-    ig_user_id = os.environ.get("INSTAGRAM_BUSINESS_ACCOUNT_ID", "")
-
-    if not access_token or not ig_user_id:
-        logger.info(
-            "INSTAGRAM_ACCESS_TOKEN / INSTAGRAM_BUSINESS_ACCOUNT_ID not set "
-            "— skipping Instagram post"
-        )
-        return
-
-    articles_path = "data/articles.json"
-    if not Path(articles_path).exists():
-        logger.warning("articles.json not found — skipping Instagram post")
-        return
-
-    # Lookback window: slightly longer than cron interval to avoid gaps
-    lookback = int(os.environ.get("IG_LOOKBACK_HOURS", DEFAULT_LOOKBACK_HOURS))
-    new_articles = get_new_articles(articles_path, lookback_hours=lookback)
-
-    if not new_articles:
-        logger.info(
-            f"No new articles in the last {lookback}h — skipping Instagram post"
-        )
-        return
-
-    logger.info(
-        f"Found {len(new_articles)} new article(s) to post (lookback={lookback}h)"
-    )
-
-    # Load site_url from config if available
-    try:
-        with open("config.json", encoding="utf-8") as f:
-            cfg = json.load(f)
-        site_url = cfg.get("site_url", "https://thewatcherjp.com")
-    except Exception:
-        site_url = "https://thewatcherjp.com"
-
-    caption = build_caption(new_articles, site_url)
-    articles_with_img = [a for a in new_articles if a.get("image_url")]
-
-    try:
-        if len(articles_with_img) >= MIN_CAROUSEL_ITEMS:
-            # ── Carousel post ──────────────────────────────────────────────
-            logger.info(
-                f"Posting carousel with {len(articles_with_img)} images"
-            )
-            child_ids = [
-                upload_carousel_item(
-                    ig_user_id, a["image_url"], access_token
-                )
-                for a in articles_with_img[:MAX_CAROUSEL_ITEMS]
-            ]
-            carousel_id = create_carousel(
-                ig_user_id, child_ids, caption, access_token
-            )
-            post_id = publish_container(ig_user_id, carousel_id, access_token)
-            logger.info(f"Carousel published ✓  post_id={post_id}")
-
-        elif len(articles_with_img) == 1:
-            # ── Single image fallback ──────────────────────────────────────
-            logger.info("Only 1 image available — posting single image")
-            post_id = post_single_image(
-                ig_user_id,
-                articles_with_img[0]["image_url"],
-                caption,
-                access_token,
-            )
-            logger.info(f"Single image published ✓  post_id={post_id}")
-
-        else:
-            # ── No images: skip (Instagram requires at least 1 image) ──────
-            logger.info(
-                "No images found in new articles — skipping Instagram post "
-                "(Instagram requires at least one image)"
-            )
-
-    except Exception as exc:
-        # Log but do not re-raise — we don't want Instagram failures
-        # to block the articles.json commit step in CI
-        logger.error(f"Instagram post failed: {exc}")
+            raise RuntimeError(f"slide not live after wait: {url}")
+    child_ids = []
+    for url in urls:
+        cid = _graph("post", f"{ig_id}/media", token,
+                     data={"image_url": url,
+                           "is_carousel_item": "true"})["id"]
+        _wait_container(cid, token)
+        child_ids.append(cid)
+    carousel_id = _graph("post", f"{ig_id}/media", token,
+                         data={"media_type": "CAROUSEL",
+                               "children": ",".join(child_ids),
+                               "caption": manifest["caption"]})["id"]
+    _wait_container(carousel_id, token)
+    post_id = _graph("post", f"{ig_id}/media_publish", token,
+                     data={"creation_id": carousel_id})["id"]
+    state.setdefault("ig_posted_dates", []).append(date_str)
+    save_state(state)
+    logger.info(f"IG carousel published ✓ post_id={post_id}")
 
 
 if __name__ == "__main__":
-    logging.basicConfig(
-        level=logging.INFO,
-        format="%(asctime)s [%(levelname)s] %(message)s",
-        handlers=[logging.StreamHandler(sys.stdout)],
-    )
-    main()
+    logging.basicConfig(level=logging.INFO,
+                        format="%(asctime)s [%(levelname)s] %(message)s",
+                        handlers=[logging.StreamHandler(sys.stdout)])
+    mode = os.environ.get("IG_MODE", "generate")
+    try:
+        generate() if mode == "generate" else post()
+    except Exception as exc:
+        logger.error(f"Instagram {mode} failed: {exc}")
+        sys.exit(1)

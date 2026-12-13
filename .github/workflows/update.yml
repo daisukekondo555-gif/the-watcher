@@ -107,19 +107,46 @@ jobs:
         continue-on-error: true
         run: python src/indexnow.py
 
+      # ── Step 5.5: Instagram 夜まとめカルーセルのスライド生成 ─────────────
+      # 20:45 実行時のみ生成（コード側で判定）。スライドは Step 6 で
+      # push され、Pages 公開後に Step 8 が投稿する。
+      - name: Generate Instagram digest slides
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+          IG_MODE=generate python src/instagram_poster.py
+
       # ── Step 6: data/ / articles/ をリポジトリにコミット ──────────────────
       - name: Commit and push data files
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ articles/ sitemap.xml sitemap-news.xml 3490238cb3a04943932db648a6af084e.txt
+          git add data/ articles/ assets/sns/ sitemap.xml sitemap-news.xml 3490238cb3a04943932db648a6af084e.txt
           git diff --staged --quiet || git commit -m "chore: update articles.json [skip ci]"
           git push
 
-      # ── Step 7: Instagram に新着記事をカルーセル投稿 ────────────────────
-      - name: Post new articles to Instagram
+      # ── Step 7: Threads に記事ごと投稿（1日約10本） ──────────────────────
+      - name: Post new articles to Threads
         continue-on-error: true
         env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID:      ${{ secrets.THREADS_USER_ID }}
+          SNS_STATE_KEY:        ${{ secrets.SNS_STATE_KEY }}
+        run: python src/threads_poster.py
+
+      # ── Step 8: Instagram 夜まとめカルーセル投稿 ─────────────────────────
+      - name: Post Instagram digest carousel
+        continue-on-error: true
+        env:
+          IG_MODE:                       post
           INSTAGRAM_ACCESS_TOKEN:        ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
         run: python src/instagram_poster.py
+
+      # ── Step 9: SNS 投稿状態（重複防止・更新トークン）を永続化 ───────────
+      - name: Commit SNS state
+        if: always()
+        run: |
+          git add data/sns_state.json
+          git diff --staged --quiet || git commit -m "chore: update sns state [skip ci]"
+          git push
