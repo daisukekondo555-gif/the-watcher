@@ -1,11 +1,16 @@
 """
-Translation, categorisation & SNS summary via OpenAI GPT-5 Nano.
+Translation, categorisation & SNS summary via Gemini Flash-Lite (free tier).
 
-Supports:
-  - name_mapping dict for accurate proper noun transliteration
-  - x_post / threads_post SNS summary generation (integrated into single API call)
-  - off_topic detection for non-hip-hop articles
-  - Structured Outputs (strict JSON schema) for reliable output format
+2026-12-13 switch from GPT-5 Nano:
+  - Model: gemini-3.5-flash-lite (free tier 500 requests/day)
+  - Two calls per article: (1) translation/category/hashtags/off_topic,
+    (2) SNS posts (x_post / threads_post) generated from the translation.
+    SNS failure never blocks article publication.
+  - Structured output via response_mime_type=application/json + response_schema.
+  - Quality guards: JP ratio check, summary-length ratio check
+    (summarisation detection), paragraph-collapse retry.
+  - summary_ja is no longer truncated at 2,000 chars here; Notion storage
+    splits rich_text into chunks (see notion_writer.py).
 
 Claude Haiku 4.5 fallback is preserved as _translate_one_claude() for emergency use.
 """
@@ -15,57 +20,53 @@ import logging
 import re
 import time
 from typing import Optional
-from urllib.parse import quote
 
-import openai
+from google import genai
+from google.genai import types
 
 logger = logging.getLogger(__name__)
 
-MODEL = "gpt-5-nano"
-MAX_OUTPUT_TOKENS = 8000
+MODEL = "gemini-3.5-flash-lite"
+MAX_OUTPUT_TOKENS = 8192
 RETRY_ATTEMPTS = 3
 RETRY_DELAY = 5  # seconds
 
 SITE_URL = "https://thewatcherjp.com"
 MIN_JP_RATIO = 0.40  # summary_ja の日本語比率がこの閾値未満なら翻訳失敗と判定
+# 要約化検出: summary_ja文字数 / 元本文文字数 がこれ未満なら疑いとして記録。
+# 日本語は英語より文字数が少なくなるため低めに設定。実測で調整する。
+MIN_SUMMARY_RATIO = 0.18
+SUMMARY_HARD_CAP = 8000  # 暴走防止の上限のみ（通常は到達しない）
 
-# Nano pricing ($/MTok)
-NANO_INPUT_PRICE = 0.05 / 1_000_000
-NANO_OUTPUT_PRICE = 0.40 / 1_000_000
+CATEGORIES = ["ニュース", "リリース", "ビーフ", "インタビュー",
+              "ライブ", "ビジネス", "チャート"]
 
-# Structured Outputs JSON Schema for strict mode
-OUTPUT_FORMAT = {
-    "type": "json_schema",
-    "name": "translation_output",
-    "strict": True,
-    "schema": {
-        "type": "object",
-        "properties": {
-            "title_ja": {"type": "string"},
-            "summary_ja": {"type": "string"},
-            "category": {
-                "type": "string",
-                "enum": ["ニュース", "リリース", "ビーフ", "インタビュー",
-                         "ライブ", "ビジネス", "チャート"],
-            },
-            "hashtags": {
-                "type": "array",
-                "items": {"type": "string"},
-            },
-            "off_topic": {"type": "boolean"},
-            "x_post": {"type": "string"},
-            "threads_post": {"type": "string"},
-        },
-        "required": ["title_ja", "summary_ja", "category", "hashtags",
-                     "off_topic", "x_post", "threads_post"],
-        "additionalProperties": False,
+# --- Structured output schemas (google-genai response_schema) ----------------
+TRANSLATION_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "title_ja": {"type": "string"},
+        "summary_ja": {"type": "string"},
+        "category": {"type": "string", "enum": CATEGORIES},
+        "hashtags": {"type": "array", "items": {"type": "string"}},
+        "off_topic": {"type": "boolean"},
     },
+    "required": ["title_ja", "summary_ja", "category", "hashtags", "off_topic"],
 }
 
-# --- System prompt (template) ------------------------------------------------
+SNS_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "x_post": {"type": "string"},
+        "threads_post": {"type": "string"},
+    },
+    "required": ["x_post", "threads_post"],
+}
+
+# --- System prompt (translation call) ----------------------------------------
 # {name_dict_block} はランタイムで固有名詞辞書テーブルに置換される。
 SYSTEM_PROMPT_TEMPLATE = """あなたはヒップホップ専門の日本語メディア「THE WATCHER」の編集者です。
-英語のヒップホップニュース記事を受け取り、日本語に翻訳してカテゴリを判定し、ハッシュタグを生成し、SNS投稿用の要約も生成します。
+英語のヒップホップニュース記事を受け取り、日本語に翻訳してカテゴリを判定し、ハッシュタグを生成します。
 
 ## 関連性の判断（最初に実施）
 記事がヒップホップ・音楽・エンターテインメントに関連しているか判断してください。
@@ -77,7 +78,7 @@ SYSTEM_PROMPT_TEMPLATE = """あなたはヒップホップ専門の日本語メ�
 ## 出力形式
 必ず以下のJSONのみを返してください。余分なテキスト・Markdownコードブロックは不要です。
 
-{{"title_ja":"日本語タイトル（原題のニュアンスを保ちつつ自然な日本語で、50字以内）","summary_ja":"元記事の情報をできる限り100%に近い形で日本語化する。省略・要約はしない。段落ごとに改行(\\n)を入れる。","category":"カテゴリ名","hashtags":["#TagOne","#TagTwo","#TagThree"],"off_topic":false,"x_post":"X投稿用の要約。記事の核心を1-2文で伝える。140字以内。URLやハッシュタグは含めない。読者が反応したくなる書き方。","threads_post":"Threads投稿用の要約。記事の要点を3-4文で伝える。400字程度。URLやハッシュタグは含めない。"}}
+{{"title_ja":"日本語タイトル（原題のニュアンスを保ちつつ自然な日本語で、50字以内）","summary_ja":"元記事の情報をできる限り100%に近い形で日本語化する。省略・要約はしない。元記事の段落数を維持し、段落ごとに改行(\\n)を入れる。","category":"カテゴリ名","hashtags":["#TagOne","#TagTwo","#TagThree"],"off_topic":false}}
 
 ## カテゴリ一覧と判定基準
 - ニュース    : 訃報・逮捕・声明・一般的な話題
@@ -96,15 +97,16 @@ SYSTEM_PROMPT_TEMPLATE = """あなたはヒップホップ専門の日本語メ�
 - 汎用すぎるタグは避ける（#Music, #Rap, #HipHop 単体はNG。#HipHopNews はOK）
 
 ## 翻訳の品質ルール（全フィールド共通）
-1. 情報量の維持: 元記事の固有名詞・事実・発言・時系列・数値情報を省略せず日本語化する。要約・省略・要点抽出は禁止。元記事の情報量と段落構造を維持する。
+1. 情報量の維持: 元記事の固有名詞・事実・発言・時系列・数値情報を省略せず日本語化する。要約・省略・要点抽出は禁止。元記事の情報量と段落構造を維持する。引用は省略しない。
 2. アメリカの祝日・記念日（Fourth of July, Thanksgiving, Halloween, Memorial Day, Labor Day, Christmas, New Year's Eve など）は日本語化する（例: Fourth of July → 独立記念日、または 7月4日）
 3. 英単語をそのまま残さず、必ず翻訳するかカタカナ表記にする（setback, comeback などの一般名詞も含む）
 4. 施設名・プロジェクト名・サービス名は直訳せず、英語のまま残すかカタカナ表記にする（例: Starbase → Starbase または スターベース、絶対に「スター基地」のように直訳しない）
 5. 業界標準の表記を使う（例: streaming services → ストリーミングサービス、絶対に「配信サービス」と訳さない）
 6. 歌詞の引用は、原文（英語）の後ろに括弧書きで日本語訳を併記する（例: "She said pullin up to my man tour"（彼女は「私の男のツアーに駆けつけて」と歌った））
+7. 固有名詞のカタカナ表記は記事内で統一する（同じ名前を途中で別の表記にしない。例: Roc-A-Fella は常に「ロック・ア・フェラ」）
 
 ## summary_ja の記述ルール
-1. **段落改行**: 話題の区切りごとに改行コード(\\n)を入れて段落分けする。
+1. **段落改行**: 元記事の段落数を維持し、段落ごとに改行コード(\\n)を入れる。
    1段落は2〜4文を目安に、出来事・引用・背景・反応などの切り替わりで改行する。
 2. **アーティスト名の英語併記**:
    - summary_ja 内で各アーティスト名が**初出の1回目のみ**、
@@ -112,7 +114,7 @@ SYSTEM_PROMPT_TEMPLATE = """あなたはヒップホップ専門の日本語メ�
      例: 「ケンドリック・ラマー（Kendrick Lamar）が新EPを発表」
    - 同じアーティストが2回目以降に登場する場合はカタカナ表記のみ。
    - 英語表記が定着している名前（YG, 6ix9ine, JID 等）は英語のまま使い、括弧併記は不要。
-   - title_ja / x_post / threads_post には英語併記を入れない。
+   - title_ja には英語併記を入れない。
 
 {name_dict_block}
 
@@ -121,6 +123,18 @@ SYSTEM_PROMPT_TEMPLATE = """あなたはヒップホップ専門の日本語メ�
 - 日本語として不自然な直訳は避け、意訳を心がける
 - 渡された本文に含まれていない情報について「不明」「情報は限られている」「詳細はない」等の推測・補足は一切書かない。渡されたテキストの範囲内のみを日本語化すること
 - 「この記事はヒップホップとは関連がない」等の編集者コメントは summary_ja に書かない"""
+
+SNS_PROMPT = """あなたはヒップホップ専門の日本語メディア「THE WATCHER」のSNS担当です。
+翻訳済みの記事タイトルと本文を受け取り、SNS投稿用の要約を生成します。
+
+必ず以下のJSONのみを返してください。余分なテキスト・Markdownコードブロックは不要です。
+
+{"x_post":"X投稿用の要約。記事の核心を1-2文で伝える。140字以内。URLやハッシュタグは含めない。読者が反応したくなる書き方。","threads_post":"Threads投稿用の要約。記事の要点を3-4文で伝える。400字程度。URLやハッシュタグは含めない。段落ごとに改行を入れる。"}
+
+## ルール
+- 本文に書かれていない情報を足さない
+- アーティスト名はカタカナ表記（英語併記は入れない）
+- 日本語として自然な文章にする"""
 
 
 # --- Name mapping helpers ----------------------------------------------------
@@ -132,14 +146,12 @@ def _build_name_dict_block(name_mapping: dict) -> str:
 
     lines = ["## 固有名詞のカタカナ表記（必ずこの表記に従うこと）"]
 
-    # English → Japanese mapping entries
     mapping = {k: v for k, v in name_mapping.items() if k != "__keep_english"}
     if mapping:
         lines.append("以下のアーティスト名は指定されたカタカナ表記を使用してください:")
         for en, ja in sorted(mapping.items()):
             lines.append(f"- {en} → {ja}")
 
-    # Keep-as-English entries
     keep = name_mapping.get("__keep_english", [])
     if keep:
         lines.append("")
@@ -149,50 +161,55 @@ def _build_name_dict_block(name_mapping: dict) -> str:
     return "\n".join(lines)
 
 
+# よくある誤変換パターン → 正しい表記（監督チェックで育てる辞書）
+CORRECTIONS = {
+    "カムロン": "キャムロン",
+    "メークミル": "ミーク・ミル",
+    "メーク・ミル": "ミーク・ミル",
+    "メック・ミル": "ミーク・ミル",
+    "メーガン・ジー・スタリオン": "メーガン・ザ・スタリオン",
+    "メガン・ザ・スタリオン": "メーガン・ザ・スタリオン",
+    "メガン・ジー・スタリオン": "メーガン・ザ・スタリオン",
+    "エーサップ・ロッキー": "エイサップ・ロッキー",
+    "タイダラーサイン": "タイ・ダラー・サイン",
+    "リル・ウジ・バート": "リル・ウージー・ヴァート",
+    "リル・ウジ・ヴァート": "リル・ウージー・ヴァート",
+    "プレイボイ・カルティ": "プレイボーイ・カルティ",
+    "ニッキ・ミナージュ": "ニッキー・ミナージュ",
+    "トーリー・ランゲズ": "トリー・レーンズ",
+    "トリー・ランゲズ": "トリー・レーンズ",
+    "トーリー・レインズ": "トリー・レーンズ",
+    "ダメ・ダッシュ": "デイム・ダッシュ",
+    "デーム・ダッシュ": "デイム・ダッシュ",
+    "アコン": "エイコン",
+    "ア・サップ・ロッキー": "エイサップ・ロッキー",
+    "アサップ・ロッキー": "エイサップ・ロッキー",
+    "ドラケ": "ドレイク",
+    "ニック・ミナージュ": "ニッキー・ミナージュ",
+    "ニキ・ミナージュ": "ニッキー・ミナージュ",
+    "エロン・マスク": "イーロン・マスク",
+    "スター基地": "Starbase",
+    "配信サービス": "ストリーミングサービス",
+    # 2026-12-13 翻訳テストで検出
+    "ロック-ア-フェラ": "ロック・ア・フェラ",
+    "ロック・ア-フェラ": "ロック・ア・フェラ",
+    "ロック-ア・フェラ": "ロック・ア・フェラ",
+    "ロッカフェラ": "ロック・ア・フェラ",
+    "ローツ・ピクニック": "ルーツ・ピクニック",
+    "ザ・ローツ": "ザ・ルーツ",
+}
+
+
 def _apply_name_replacements(text: str, name_mapping: dict) -> str:
-    """翻訳結果のカタカナ表記を辞書で後置換する安全ネット。
-    Claude/Nano が辞書を見落とした場合の補正用。よくある誤表記パターンを修正。"""
-    if not text or not name_mapping:
+    """翻訳結果のカタカナ表記を辞書で後置換する安全ネット。"""
+    if not text:
         return text
-
-    # よくある誤変換パターン → 正しい表記 の追加マッピング
-    corrections = {
-        "カムロン": "キャムロン",
-        "メークミル": "ミーク・ミル",
-        "メーク・ミル": "ミーク・ミル",
-        "メック・ミル": "ミーク・ミル",
-        "メーガン・ジー・スタリオン": "メーガン・ザ・スタリオン",
-        "メガン・ザ・スタリオン": "メーガン・ザ・スタリオン",
-        "メガン・ジー・スタリオン": "メーガン・ザ・スタリオン",
-        "エーサップ・ロッキー": "エイサップ・ロッキー",
-        "タイダラーサイン": "タイ・ダラー・サイン",
-        "リル・ウジ・バート": "リル・ウージー・ヴァート",
-        "リル・ウジ・ヴァート": "リル・ウージー・ヴァート",
-        "プレイボイ・カルティ": "プレイボーイ・カルティ",
-        "ニッキ・ミナージュ": "ニッキー・ミナージュ",
-        "トーリー・ランゲズ": "トリー・レーンズ",
-        "トリー・ランゲズ": "トリー・レーンズ",
-        "トーリー・レインズ": "トリー・レーンズ",
-        "ダメ・ダッシュ": "デイム・ダッシュ",
-        "デーム・ダッシュ": "デイム・ダッシュ",
-        "アコン": "エイコン",
-        "ア・サップ・ロッキー": "エイサップ・ロッキー",
-        "アサップ・ロッキー": "エイサップ・ロッキー",
-        "ドラケ": "ドレイク",
-        "ニック・ミナージュ": "ニッキー・ミナージュ",
-        "ニキ・ミナージュ": "ニッキー・ミナージュ",
-        "エロン・マスク": "イーロン・マスク",
-        "スター基地": "Starbase",
-        "配信サービス": "ストリーミングサービス",
-    }
-
-    for wrong, right in corrections.items():
+    for wrong, right in CORRECTIONS.items():
         text = text.replace(wrong, right)
-
     return text
 
 
-# --- Core functions ----------------------------------------------------------
+# --- Core helpers ------------------------------------------------------------
 
 def _normalise_hashtags(raw_tags) -> list[str]:
     if not isinstance(raw_tags, list):
@@ -214,6 +231,8 @@ def _normalise_hashtags(raw_tags) -> list[str]:
 
 
 def _parse_json_response(raw: str) -> Optional[dict]:
+    if not raw:
+        return None
     text = raw.strip()
     if text.startswith("```"):
         lines = text.split("\n")
@@ -235,121 +254,53 @@ def _jp_ratio(text: str) -> float:
     """日本語文字比率を返す。日本語文字数 / (日本語文字数 + ASCII英字数)。"""
     if not text:
         return 0.0
-    jp = sum(1 for c in text if '\u3040' <= c <= '\u9fff' or '\uff00' <= c <= '\uffef')
+    jp = sum(1 for c in text if '぀' <= c <= '鿿' or '＀' <= c <= '￯')
     en = sum(1 for c in text if 'A' <= c <= 'Z' or 'a' <= c <= 'z')
     total = jp + en
     return jp / total if total > 0 else 0.0
 
 
-def _translate_one(
-    article: dict,
-    client: openai.OpenAI,
-    system_prompt: str,
-    name_mapping: dict,
-) -> dict:
-    """GPT-5 Nano で翻訳・カテゴリ判定・ハッシュタグ・SNS投稿文を一括生成する。"""
-    title = article["title"]
-    content = article.get("content", "")
-
-    user_message = (
-        f"タイトル: {title}\n\n"
-        f"本文:\n{content[:8000] if content else '（本文なし）'}"
+def _call_gemini(client, system_prompt: str, user_message: str, schema: dict) -> Optional[dict]:
+    """Gemini 1call。JSONとしてパースできたら dict、失敗なら None。"""
+    response = client.models.generate_content(
+        model=MODEL,
+        contents=user_message,
+        config=types.GenerateContentConfig(
+            system_instruction=system_prompt,
+            response_mime_type="application/json",
+            response_schema=schema,
+            max_output_tokens=MAX_OUTPUT_TOKENS,
+            temperature=0.3,
+        ),
     )
+    usage = getattr(response, "usage_metadata", None)
+    if usage:
+        logger.info(
+            f"  Gemini usage: in={getattr(usage, 'prompt_token_count', '?')} "
+            f"out={getattr(usage, 'candidates_token_count', '?')}"
+        )
+    return _parse_json_response(response.text or "")
 
-    for attempt in range(1, RETRY_ATTEMPTS + 1):
-        try:
-            response = client.responses.create(
-                model=MODEL,
-                instructions=system_prompt,
-                input=user_message,
-                text={"format": OUTPUT_FORMAT},
-                max_output_tokens=MAX_OUTPUT_TOKENS,
-                reasoning={"effort": "minimal"},
-            )
 
-            raw = response.output_text
-            usage = response.usage
-            if usage:
-                input_tok = usage.input_tokens
-                output_tok = usage.output_tokens
-                cost = input_tok * NANO_INPUT_PRICE + output_tok * NANO_OUTPUT_PRICE
-                logger.info(
-                    f"  Nano usage: in={input_tok} out={output_tok} "
-                    f"total={input_tok + output_tok} cost=${cost:.5f}"
-                )
+def _generate_sns(client, title_ja: str, summary_ja: str, name_mapping: dict) -> tuple[str, str]:
+    """SNS投稿文を生成する。失敗しても記事公開を止めない（空文字を返す）。"""
+    try:
+        parsed = _call_gemini(
+            client, SNS_PROMPT,
+            f"タイトル: {title_ja}\n\n本文:\n{summary_ja[:4000]}",
+            SNS_SCHEMA,
+        )
+        if parsed:
+            x_post = _apply_name_replacements(str(parsed.get("x_post", ""))[:140], name_mapping)
+            threads_post = _apply_name_replacements(
+                str(parsed.get("threads_post", ""))[:500], name_mapping)
+            return x_post, threads_post
+    except Exception as e:
+        logger.warning(f"SNS generation failed (publishing continues): {e}")
+    return "", ""
 
-            parsed = _parse_json_response(raw)
 
-            if parsed:
-                hashtags = _normalise_hashtags(parsed.get("hashtags", []))
-
-                title_ja = _apply_name_replacements(
-                    str(parsed.get("title_ja", title))[:200], name_mapping
-                )
-                summary_ja = _apply_name_replacements(
-                    str(parsed.get("summary_ja", ""))[:2000], name_mapping
-                )
-                x_post = _apply_name_replacements(
-                    str(parsed.get("x_post", ""))[:140], name_mapping
-                )
-                threads_post = _apply_name_replacements(
-                    str(parsed.get("threads_post", ""))[:500], name_mapping
-                )
-
-                # 言語チェック: summary_ja の日本語比率が低すぎる場合は翻訳失敗
-                ratio = _jp_ratio(summary_ja)
-                if ratio < MIN_JP_RATIO and len(summary_ja) > 50 and not parsed.get("off_topic"):
-                    if attempt < RETRY_ATTEMPTS:
-                        logger.warning(
-                            f"[attempt {attempt}] JP ratio too low ({ratio:.0%}) "
-                            f"for '{title}', retrying…"
-                        )
-                        time.sleep(RETRY_DELAY)
-                        continue
-                    else:
-                        logger.warning(
-                            f"JP ratio too low ({ratio:.0%}) after all retries "
-                            f"for '{title}'. Marking as translation_failed."
-                        )
-                        return {
-                            **article,
-                            "title_ja": title_ja,
-                            "summary_ja": "",
-                            "category": "ニュース",
-                            "hashtags": [],
-                            "x_post": "",
-                            "threads_post": "",
-                            "translation_failed": True,
-                        }
-
-                result = {
-                    **article,
-                    "title_ja": title_ja,
-                    "summary_ja": summary_ja,
-                    "category": str(parsed.get("category", "ニュース")),
-                    "hashtags": hashtags,
-                    "x_post": x_post,
-                    "threads_post": threads_post,
-                }
-                if parsed.get("off_topic"):
-                    result["off_topic"] = True
-                return result
-            else:
-                logger.warning(
-                    f"[attempt {attempt}] JSON parse failed for '{title}'. "
-                    f"Raw: {raw[:200]}"
-                )
-
-        except openai.RateLimitError:
-            wait = RETRY_DELAY * attempt
-            logger.warning(f"Rate limited. Waiting {wait}s…")
-            time.sleep(wait)
-        except openai.APIError as e:
-            logger.error(f"[attempt {attempt}] OpenAI API error for '{title}': {e}")
-            if attempt < RETRY_ATTEMPTS:
-                time.sleep(RETRY_DELAY)
-
-    logger.error(f"All attempts failed for '{title}'. Marking as translation_failed.")
+def _failed_result(article: dict, title: str, content: str) -> dict:
     return {
         **article,
         "title_ja": title,
@@ -362,18 +313,92 @@ def _translate_one(
     }
 
 
-# --- Claude Haiku 4.5 fallback (preserved for emergency use) ----------------
-# To revert to Claude: change process_articles to use _translate_one_claude
-# and pass anthropic.Anthropic(api_key=api_key) as client.
+def _translate_one(article: dict, client, system_prompt: str, name_mapping: dict) -> dict:
+    """Gemini Flash-Lite で翻訳（1call目）→ SNS生成（2call目）。"""
+    title = article["title"]
+    content = article.get("content", "")
+    user_message = (
+        f"タイトル: {title}\n\n"
+        f"本文:\n{content[:8000] if content else '（本文なし）'}"
+    )
 
-def _translate_one_claude(
-    article: dict,
-    client,  # anthropic.Anthropic
-    system_prompt: str,
-    name_mapping: dict,
-) -> dict:
-    """Claude Haiku 4.5 fallback — preserved for emergency revert."""
-    import anthropic as _anthropic
+    for attempt in range(1, RETRY_ATTEMPTS + 1):
+        try:
+            parsed = _call_gemini(client, system_prompt, user_message, TRANSLATION_SCHEMA)
+            if not parsed:
+                logger.warning(f"[attempt {attempt}] JSON parse failed for '{title}'")
+                if attempt < RETRY_ATTEMPTS:
+                    time.sleep(RETRY_DELAY)
+                continue
+
+            title_ja = _apply_name_replacements(
+                str(parsed.get("title_ja", title))[:200], name_mapping)
+            summary_ja = _apply_name_replacements(
+                str(parsed.get("summary_ja", ""))[:SUMMARY_HARD_CAP], name_mapping)
+            category = str(parsed.get("category", "ニュース"))
+            if category not in CATEGORIES:
+                category = "ニュース"
+            hashtags = _normalise_hashtags(parsed.get("hashtags", []))
+            off_topic = bool(parsed.get("off_topic"))
+
+            if off_topic:
+                return {**article, "title_ja": title_ja, "summary_ja": summary_ja,
+                        "category": category, "hashtags": hashtags,
+                        "x_post": "", "threads_post": "", "off_topic": True}
+
+            # 品質チェック1: 日本語比率
+            ratio = _jp_ratio(summary_ja)
+            if ratio < MIN_JP_RATIO and len(summary_ja) > 50:
+                if attempt < RETRY_ATTEMPTS:
+                    logger.warning(
+                        f"[attempt {attempt}] JP ratio too low ({ratio:.0%}) "
+                        f"for '{title}', retrying…")
+                    time.sleep(RETRY_DELAY)
+                    continue
+                logger.warning(
+                    f"JP ratio too low ({ratio:.0%}) after all retries for '{title}'.")
+                result = _failed_result(article, title, content)
+                result["title_ja"] = title_ja
+                result["summary_ja"] = ""
+                return result
+
+            # 品質チェック2: 改行崩れ（長文なのに改行ゼロ）→ 1回だけリトライ
+            if len(summary_ja) > 400 and "\n" not in summary_ja and attempt < RETRY_ATTEMPTS:
+                logger.warning(
+                    f"[attempt {attempt}] No paragraph breaks in {len(summary_ja)} chars "
+                    f"for '{title}', retrying…")
+                time.sleep(RETRY_DELAY)
+                continue
+
+            # 品質チェック3: 要約化検出（記録のみ。公開は止めず監督チェック対象にする）
+            if content and len(content) > 500:
+                length_ratio = len(summary_ja) / len(content)
+                if length_ratio < MIN_SUMMARY_RATIO:
+                    logger.warning(
+                        f"Possible summarisation: summary {len(summary_ja)} chars / "
+                        f"source {len(content)} chars = {length_ratio:.2f} for '{title}'")
+
+            x_post, threads_post = _generate_sns(client, title_ja, summary_ja, name_mapping)
+            return {**article, "title_ja": title_ja, "summary_ja": summary_ja,
+                    "category": category, "hashtags": hashtags,
+                    "x_post": x_post, "threads_post": threads_post}
+
+        except Exception as e:
+            # 無料枠のレート制限（429）含む。待ってリトライ。
+            logger.error(f"[attempt {attempt}] Gemini API error for '{title}': {e}")
+            if attempt < RETRY_ATTEMPTS:
+                time.sleep(RETRY_DELAY * attempt)
+
+    logger.error(f"All attempts failed for '{title}'. Marking as translation_failed.")
+    return _failed_result(article, title, content)
+
+
+# --- Claude Haiku 4.5 fallback (preserved for emergency use) ----------------
+
+def _translate_one_claude(article: dict, client, system_prompt: str, name_mapping: dict) -> dict:
+    """Claude Haiku 4.5 fallback — preserved for emergency revert.
+    Note: system_prompt is now the translation-only prompt (no SNS fields);
+    SNS posts come back empty on this path."""
     title = article["title"]
     content = article.get("content", "")
     user_message = f"タイトル: {title}\n\n本文:\n{content[:8000] if content else '（本文なし）'}"
@@ -383,20 +408,23 @@ def _translate_one_claude(
             response = client.messages.create(
                 model="claude-haiku-4-5-20251001",
                 max_tokens=4096,
-                system=[{"type": "text", "text": system_prompt, "cache_control": {"type": "ephemeral"}}],
+                system=[{"type": "text", "text": system_prompt,
+                         "cache_control": {"type": "ephemeral"}}],
                 messages=[{"role": "user", "content": user_message}],
             )
-            raw = response.content[0].text
-            parsed = _parse_json_response(raw)
+            parsed = _parse_json_response(response.content[0].text)
             if parsed:
-                hashtags = _normalise_hashtags(parsed.get("hashtags", []))
-                title_ja = _apply_name_replacements(str(parsed.get("title_ja", title))[:200], name_mapping)
-                summary_ja = _apply_name_replacements(str(parsed.get("summary_ja", ""))[:2000], name_mapping)
-                x_post = _apply_name_replacements(str(parsed.get("x_post", ""))[:140], name_mapping)
-                threads_post = _apply_name_replacements(str(parsed.get("threads_post", ""))[:500], name_mapping)
-                result = {**article, "title_ja": title_ja, "summary_ja": summary_ja,
-                          "category": str(parsed.get("category", "ニュース")), "hashtags": hashtags,
-                          "x_post": x_post, "threads_post": threads_post}
+                result = {
+                    **article,
+                    "title_ja": _apply_name_replacements(
+                        str(parsed.get("title_ja", title))[:200], name_mapping),
+                    "summary_ja": _apply_name_replacements(
+                        str(parsed.get("summary_ja", ""))[:SUMMARY_HARD_CAP], name_mapping),
+                    "category": str(parsed.get("category", "ニュース")),
+                    "hashtags": _normalise_hashtags(parsed.get("hashtags", [])),
+                    "x_post": "",
+                    "threads_post": "",
+                }
                 if parsed.get("off_topic"):
                     result["off_topic"] = True
                 if response.stop_reason == "max_tokens":
@@ -407,9 +435,7 @@ def _translate_one_claude(
             if attempt < RETRY_ATTEMPTS:
                 time.sleep(RETRY_DELAY)
 
-    return {**article, "title_ja": title, "summary_ja": content[:300] if content else "",
-            "category": "ニュース", "hashtags": [], "x_post": "", "threads_post": "",
-            "translation_failed": True}
+    return _failed_result(article, title, content)
 
 
 def process_articles(
@@ -417,8 +443,9 @@ def process_articles(
     api_key: str,
     name_mapping: Optional[dict] = None,
 ) -> list[dict]:
-    """Translate, categorise, and generate SNS summaries for all articles."""
-    client = openai.OpenAI(api_key=api_key)
+    """Translate, categorise, and generate SNS summaries for all articles.
+    api_key is the Gemini API key (free tier)."""
+    client = genai.Client(api_key=api_key)
     name_mapping = name_mapping or {}
 
     name_block = _build_name_dict_block(name_mapping)

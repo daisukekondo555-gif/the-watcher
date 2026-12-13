@@ -77,7 +77,8 @@ def _headers(api_key: str) -> dict:
 
 def _text(prop: dict) -> str:
     items = prop.get("rich_text") or prop.get("title") or []
-    return items[0].get("text", {}).get("content", "") if items else ""
+    # 本文は複数 rich_text 要素に分割保存される場合があるため全要素を連結する
+    return "".join(item.get("text", {}).get("content", "") for item in items)
 
 
 def _select(prop: dict) -> str:

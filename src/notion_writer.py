@@ -34,6 +34,14 @@ logger = logging.getLogger(__name__)
 NOTION_VERSION = "2022-06-28"
 NOTION_BASE = "https://api.notion.com/v1"
 MAX_RICH_TEXT = 2000
+
+
+def _rich_text_chunks(text: str, chunk: int = 1900) -> list[dict]:
+    """Notion rich_text は1要素2000字上限のため、長文を複数要素に分割する。"""
+    if not text:
+        return [{"text": {"content": ""}}]
+    return [{"text": {"content": text[i:i + chunk]}}
+            for i in range(0, len(text), chunk)]
 MAX_TITLE = 2000
 
 
@@ -81,7 +89,7 @@ def _article_exists(api_key: str, database_id: str, primary_url: str) -> bool:
 
 def _build_properties(article: dict) -> dict:
     title_ja = (article.get("title_ja") or article.get("title") or "")[:MAX_TITLE]
-    summary_ja = (article.get("summary_ja") or "")[:MAX_RICH_TEXT]
+    summary_ja = article.get("summary_ja") or ""
     category = article.get("category") or "ニュース"
     url_field = (article.get("url") or "")[:MAX_RICH_TEXT]
     source_names = (article.get("source_names") or article.get("source_name") or "")[:MAX_RICH_TEXT]
@@ -95,7 +103,7 @@ def _build_properties(article: dict) -> dict:
             "title": [{"text": {"content": title_ja}}]
         },
         "本文": {
-            "rich_text": [{"text": {"content": summary_ja}}]
+            "rich_text": _rich_text_chunks(summary_ja)
         },
         "カテゴリ": {
             "select": {"name": category}
