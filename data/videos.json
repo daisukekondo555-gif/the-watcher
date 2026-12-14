@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-14T02:49:53.946183+00:00",
-  "total": 5862,
+  "generated_at": "2026-12-14T11:49:17.654556+00:00",
+  "total": 5865,
   "videos": [
+    {
+      "id": "hMpriJm2amE",
+      "title": "Summer Jones \"I Wish I Knew\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-14T02:53:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/hMpriJm2amE/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "LB7fWIH5tBY",
+      "title": "M0shcore \"Synthetic\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-14T02:53:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/LB7fWIH5tBY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "H-RPGcPbAJk",
       "title": "OTR Rewind: The YBN Nahmir Freestyle",
@@ -21,6 +45,18 @@
       "category": "PERFORMANCES",
       "published_at": "2026-12-14T02:00:00.000+00:00",
       "thumbnail_url": "https://i1.ytimg.com/vi/x0v8PBXJ6fs/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "y77FoEbahJY",
+      "title": "Lill Twin x Mizzy Coke \"Man Down\" & \"Hot Box\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-14T01:45:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/y77FoEbahJY/hqdefault.jpg",
       "source": "RSS自動",
       "editor_pick": false,
       "artists": [],
