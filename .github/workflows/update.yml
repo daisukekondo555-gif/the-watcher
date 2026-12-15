@@ -63,6 +63,14 @@ jobs:
       - name: Wait for Notion indexing
         run: sleep 30
 
+      # ── Step 1.5: 削除指定記事を Notion でアーカイブ ───────────────────
+      # data/removed_article_ids.json の記事をアーカイブし、Step 2 の
+      # 削除リコンサイルで articles.json / 静的ページから除去する。
+      - name: Archive removed articles in Notion
+        env:
+          NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
+        run: python src/archive_removed.py
+
       # ── Step 2: 公開記事を articles.json にエクスポート ──────────────────
       - name: Export published articles to JSON
         env:

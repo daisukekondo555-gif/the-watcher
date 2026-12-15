@@ -82,49 +82,116 @@ def _is_duplicate(a: dict, b: dict, threshold: float) -> bool:
     return _shares_artist(a["title"], b["title"])
 
 
+
+# ─────────────────────────────────────────────────────────────────────
+# 同一話題クラスタ判定 (固有名詞ペア + 追加シグナル)
+# 言い回しが違う同一話題 (例: T.I. x Iggy Azalea を3媒体が別表現で報道)
+# はタイトル類似度 0.8 に届かないため、共通する固有名詞ペア
+# (2語以上の名前) に、もう1つの共通シグナル (別人名・イニシャル・
+# 話題キーワード) が重なった場合に同一話題と判定する。
+# ペア単独では判定しない (同じ2人の別事件を潰さないため)。
+# ─────────────────────────────────────────────────────────────────────
+
+_GENERIC_PAIR_WORDS = {
+    "new", "york", "los", "angeles", "billboard", "hot", "grand",
+    "hustle", "music", "video", "live", "show", "award", "awards",
+}
+
+
+def _proper_name_pairs(title: str) -> set[tuple[str, str]]:
+    """タイトル中の連続する大文字始まり2語を固有名詞ペアとして抽出。
+    例: "Iggy Azalea" -> {("iggy", "azalea")}"""
+    pairs: set[tuple[str, str]] = set()
+    for m in re.finditer(r"\b([A-Z][a-z]+(?:\s+[A-Z][a-z]+)+)\b", title or ""):
+        words = [w.lower() for w in m.group(1).split()]
+        for a, b in zip(words, words[1:]):
+            if a in _STOPWORDS or b in _STOPWORDS:
+                continue
+            if a in _GENERIC_PAIR_WORDS or b in _GENERIC_PAIR_WORDS:
+                continue
+            pairs.add((a, b))
+    return pairs
+
+
+def _initial_tokens(text: str) -> set[str]:
+    """T.I. のようなドット付きイニシャルを "ti" として抽出。
+    短くて通常トークン化から漏れる名前をシグナル化する。"""
+    return {
+        m.group(0).replace(".", "").lower()
+        for m in re.finditer(r"\b(?:[A-Za-z]\.){2,}", text or "")
+    }
+
+
+def _title_signal_tokens(title: str) -> set[str]:
+    return _significant_tokens_from_title(title) | _initial_tokens(title)
+
+
+def _is_same_story(a: dict, b: dict) -> bool:
+    """固有名詞ペア共通 + 追加の共通シグナルで同一話題と判定。"""
+    pairs_a = _proper_name_pairs(a.get("title", ""))
+    pairs_b = _proper_name_pairs(b.get("title", ""))
+    shared_pairs = pairs_a & pairs_b
+    if not shared_pairs:
+        return False
+    pair_words = {w for pair in shared_pairs for w in pair}
+    extra = (_title_signal_tokens(a.get("title", ""))
+             & _title_signal_tokens(b.get("title", ""))) - pair_words
+    if extra:
+        return True
+    return _similarity(a.get("title", ""), b.get("title", "")) >= 0.65
+
+
 def deduplicate(articles: list[dict], threshold: float = 0.8) -> list[dict]:
     """
-    Remove duplicates. Keeps the first (newest) article.
+    Remove duplicates. Within a duplicate cluster the article with the
+    longest RSS content (richest coverage) is kept; the others
+    contribute their source URL / site name.
 
-    For each surviving article, `url` and `source_names` are kept as
-    parallel comma-separated lists so URL[i] belongs to source_names[i].
-
-    Example after merge:
-      url          = "https://hiphopdx.com/...,https://xxlmag.com/..."
-      source_names = "HipHopDX,XXL"
+    `url` and `source_names` are kept as parallel comma-separated lists.
     """
     unique: list[dict] = []
 
     for article in articles:
-        # Initialise source_names from source_name if not already set
+        article = dict(article)
         if "source_names" not in article:
-            article = dict(article)
             article["source_names"] = article.get("source_name", "")
 
         merged = False
-        for existing in unique:
-            if _is_duplicate(existing, article, threshold):
-                # Append URL if not already present
-                existing_urls = [u.strip() for u in existing["url"].split(",")]
+        for idx, existing in enumerate(unique):
+            if _is_duplicate(existing, article, threshold) or _is_same_story(existing, article):
+                urls = [u.strip() for u in existing["url"].split(",") if u.strip()]
+                names = [n.strip() for n in existing.get("source_names", "").split(",")]
+                while len(names) < len(urls):
+                    names.append("")
                 new_url = article["url"].strip()
-                if new_url not in existing_urls:
-                    existing["url"] += "," + new_url
-                    # Keep source_names in sync with url
-                    existing["source_names"] += "," + article.get("source_names", article.get("source_name", ""))
+                if new_url not in urls:
+                    urls.append(new_url)
+                    names.append(article.get("source_names", article.get("source_name", "")))
 
-                logger.info(
-                    f"Duplicate merged:\n"
-                    f"  keep → {existing['title'][:80]}\n"
-                    f"  skip → {article['title'][:80]}"
-                )
+                # 内容が一番濃い (本文が一番長い) 記事を残す
+                if len(article.get("content") or "") > len(existing.get("content") or ""):
+                    keep = dict(article)
+                    keep["url"] = ",".join(urls)
+                    keep["source_names"] = ",".join(names)
+                    unique[idx] = keep
+                    logger.info(
+                        f"Duplicate merged (richer kept):\n"
+                        f"  keep → {keep['title'][:80]}\n"
+                        f"  skip → {existing['title'][:80]}"
+                    )
+                else:
+                    existing["url"] = ",".join(urls)
+                    existing["source_names"] = ",".join(names)
+                    logger.info(
+                        f"Duplicate merged:\n"
+                        f"  keep → {existing['title'][:80]}\n"
+                        f"  skip → {article['title'][:80]}"
+                    )
                 merged = True
                 break
 
         if not merged:
-            entry = dict(article)
-            if "source_names" not in entry:
-                entry["source_names"] = entry.get("source_name", "")
-            unique.append(entry)
+            unique.append(article)
 
     logger.info(f"Deduplication: {len(articles)} → {len(unique)} articles")
     return unique
@@ -186,6 +253,10 @@ def _signature_from_past(past: dict) -> set[str]:
                 and not p.isdigit()
             ):
                 sig.add(p)
+
+    # ドット付きイニシャル (例: #T.I. -> "ti")
+    sig |= _initial_tokens(past.get("hashtags") or "")
+    sig |= _initial_tokens(past.get("summary") or "")
 
     # summary の括弧内英語: 「ケンドリック・ラマー（Kendrick Lamar）」→ {kendrick, lamar}
     # 全角(）と半角() 両対応
@@ -257,15 +328,23 @@ def filter_against_history(
     survivors: list[dict] = []
     skipped = 0
     for new in articles:
-        new_tokens = _significant_tokens_from_title(new.get("title", ""))
+        new_tokens = _title_signal_tokens(new.get("title", ""))
         if len(new_tokens) < min_shared_tokens:
             # 判別材料が乏しいので除外せず通す (過剰除外を避ける)
             survivors.append(new)
             continue
 
+        new_pairs = _proper_name_pairs(new.get("title", ""))
         match = None
         for past, past_sig in past_sigs:
             overlap = new_tokens & past_sig
+            # 固有名詞ペア一致 + 追加シグナルは強い重複シグナル
+            pair_hit = any(set(pair) <= past_sig for pair in new_pairs)
+            if pair_hit:
+                pair_words = {w for pair in new_pairs for w in pair}
+                if overlap - pair_words:
+                    match = (past, overlap)
+                    break
             if len(overlap) < min_shared_tokens:
                 continue
             # Jaccard 類似度で false positive を防止

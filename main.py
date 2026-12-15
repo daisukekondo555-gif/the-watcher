@@ -18,6 +18,7 @@ import sys
 
 from src.rss_fetcher import fetch_all
 from src.duplicate_checker import deduplicate, filter_against_history
+from src.topic_filter import is_jpop_off_topic
 from src.translator import process_articles
 from src.notion_writer import save_all
 
@@ -129,6 +130,20 @@ def main() -> None:
 
     if not articles:
         logger.info("新規記事なし。翻訳・保存はスキップ。")
+        return
+
+    # ── Step 2.5: J-POP / 国内チャート単独記事を翻訳前に除外 ─────────────
+    # Billboard chart-beat 等の一般音楽媒体から入る邦楽ポップス記事対策。
+    # URL は off_topic ブロックリストへ (再取得防止)。
+    jpop = [a for a in articles if is_jpop_off_topic(a)]
+    if jpop:
+        articles = [a for a in articles if not is_jpop_off_topic(a)]
+        _save_off_topic_urls([a.get("url") for a in jpop if a.get("url")])
+        logger.info(f"  J-POP/国内チャート無関係 {len(jpop)} 件を除外 (永続ブロック):")
+        for a in jpop:
+            logger.info(f"    - {a.get('title', '')[:80]}")
+    if not articles:
+        logger.info("新規記事なし (J-POP除外後)。翻訳・保存はスキップ。")
         return
 
     # ── Step 3: Deduplicate within current run ──────────────────────────────
