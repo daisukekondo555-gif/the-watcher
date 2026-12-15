@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T05:10:10.017375+00:00",
-  "total": 5891,
+  "generated_at": "2026-12-15T11:48:31.549946+00:00",
+  "total": 5892,
   "videos": [
     {
       "id": "uVrzu1w8zTA",
@@ -68,6 +68,18 @@
       "category": "PERFORMANCES",
       "published_at": "2026-12-15T00:00:00.000+00:00",
       "thumbnail_url": "https://i2.ytimg.com/vi/9VxLVPiFWnE/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "mPypkfGREr4",
+      "title": "Ghost In Real Life | On The Radar DJ Set",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-14T23:09:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/mPypkfGREr4/hqdefault.jpg",
       "source": "RSS自動",
       "editor_pick": false,
       "artists": [],

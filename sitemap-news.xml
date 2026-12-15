@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/437913ba47ba81569fa7c28e52278204.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00+00:00</news:publication_date>
+      <news:title>トラヴィス・スコットのヒューストンおもちゃ寄付イベントが子ども向けデザインステーションと共に開催</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/437913ba47ba81e986c2fd0d1ea75bd6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:00:00+00:00</news:publication_date>
+      <news:title>MFグリムが自身のオーディオグラフィックノベルを初めてカセットでリリース</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/437913ba47ba8142b656c8ec30e3f287.html</loc>
     <news:news>
       <news:publication>
@@ -637,17 +659,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T14:45:00+00:00</news:publication_date>
       <news:title>スレイターが『サタデー・ナイト・ライブ』で「Crank」と「Brand New Chanel$」を披露</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/435913ba47ba819ca9d7c996365d66fe.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:00:00+00:00</news:publication_date>
-      <news:title>オゼ、コーズとの新曲でサバイバーズ・グルトについて語る</news:title>
     </news:news>
   </url>
 </urlset>
