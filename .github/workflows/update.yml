@@ -147,6 +147,10 @@ jobs:
       - name: Commit SNS state
         if: always()
         run: |
-          git add data/sns_state.json
-          git diff --staged --quiet || git commit -m "chore: update sns state [skip ci]"
-          git push
+          if [ -f data/sns_state.json ]; then
+            git add data/sns_state.json
+            git diff --staged --quiet || git commit -m "chore: update sns state [skip ci]"
+            git push
+          else
+            echo "data/sns_state.json not present (SNS secrets not set) - skip"
+          fi
