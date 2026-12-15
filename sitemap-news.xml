@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/437913ba47ba8142b656c8ec30e3f287.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T00:00:00+00:00</news:publication_date>
+      <news:title>新法により著作権局長官に連邦音楽ロイヤリティ判事の選任権が付与される</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/437913ba47ba81848acdc9566f2a92d9.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T23:30:00+00:00</news:publication_date>
+      <news:title>アミリオン・ザ・ポエト、ドバイで音楽と地域貢献の賞を受賞</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/437913ba47ba810ca804cb0d172a3f4e.html</loc>
     <news:news>
       <news:publication>
@@ -87,17 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T21:14:00+00:00</news:publication_date>
       <news:title>J・コール、最高売上を記録したラップツアーランキングで新記録を樹立</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/437913ba47ba8163a2eae20ade385438.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:47:00+00:00</news:publication_date>
-      <news:title>Mrs. GREEN APPLE、Billboard Japan 2026年年間チャート首位を振り返る</news:title>
     </news:news>
   </url>
   <url>
@@ -200,17 +211,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/437913ba47ba81588135e10f16f666e8.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:31:00+00:00</news:publication_date>
-      <news:title>T.I.がイギー・アゼリアの成功を振り返る、「彼女は驚異的な活躍をした」</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/437913ba47ba81c4a2d0fbe23c267e61.html</loc>
     <news:news>
       <news:publication>
@@ -274,17 +274,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T15:32:00+00:00</news:publication_date>
       <news:title>ヒップホップの歴史：Wu-Tang Clanの3rdアルバム『The W』がプラチナ認定</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/436913ba47ba81049fc4c3ed0e25657a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:20:00+00:00</news:publication_date>
-      <news:title>T.I.、かつての確執を経てイギー・アゼリアのキャリアを称賛</news:title>
     </news:news>
   </url>
   <url>
