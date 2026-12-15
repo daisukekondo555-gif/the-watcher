@@ -55,7 +55,7 @@ DEFAULT_OGP_IMAGE = f"{SITE_URL}/assets/logo-mark.png"
 LOGO_URL = f"{SITE_URL}/assets/logo-mark.png"
 DESC_MAX_LEN = 120
 
-TEMPLATE_VERSION = 6
+TEMPLATE_VERSION = 7
 HASH_MARKER_RE = re.compile(
     r"<!--\s*content_hash:\s*([0-9a-f]+)(?:\s+template_v:(\d+))?\s*-->"
 )
@@ -86,6 +86,24 @@ def _proxy_img(url: str, w: int = 640) -> str:
     if "allhiphop.com" in url:  # direct=Cloudflare bot block, wsrv=403 -> Photon
         return re.sub(r"^https?://(www\.)?allhiphop\.com/", "https://i0.wp.com/allhiphop.com/", url)
     return f"https://wsrv.nl/?url={quote(url, safe='')}&w={w}&output=webp"
+
+
+_OG_SIZE_RE = re.compile(r"-(\d{3,4})x(\d{3,4})\.(?:jpg|jpeg|png|webp)", re.I)
+
+def _og_size_tags(img_url: str) -> str:
+    """og:image:width/height when the size is encoded in the filename.
+
+    Meta caches link previews asynchronously; declaring dimensions lets
+    the first share render the thumbnail without waiting for the image
+    to be fetched and measured. Unknown size -> no tags (never guess).
+    """
+    m = _OG_SIZE_RE.search(img_url or "")
+    if not m:
+        return ""
+    return (
+        f'<meta property="og:image:width" content="{m.group(1)}">\n'
+        f'<meta property="og:image:height" content="{m.group(2)}">\n'
+    )
 
 
 def _fmt_date_ja(iso: str) -> str:
@@ -395,7 +413,7 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
 <meta property="og:image" content="{img}">
-<meta property="og:url" content="{_esc(canonical)}">
+{_og_size_tags(img)}<meta property="og:url" content="{_esc(canonical)}">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{t}">
