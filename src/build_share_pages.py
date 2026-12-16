@@ -538,6 +538,41 @@ def _read_existing_marker(path: Path) -> tuple[str | None, int | None]:
         logger.warning(f"marker read failed {path.name}: {e}")
         return None, None
 
+def _update_index_static_links(articles: list[dict], max_items: int = 20) -> None:
+    """トップページに最新記事の静的リンクを埋め込む（クローラー用内部リンク）。
+
+    index.html 内の <!-- STATIC_LATEST_START --> 〜 <!-- STATIC_LATEST_END -->
+    区間を置換する。マーカーが無ければ </body> 直前に挿入する。
+    見た目は変えない（visually-hidden）。
+    """
+    index_path = ROOT / "index.html"
+    if not index_path.exists():
+        return
+    items = []
+    for a in articles[:max_items]:
+        aid = a.get("id")
+        if not aid:
+            continue
+        items.append(
+            f'<li><a href="/articles/{aid}.html">{_esc(a.get("title", ""))}</a></li>'
+        )
+    block = (
+        "<!-- STATIC_LATEST_START -->\n"
+        '<nav aria-label="最新記事" style="position:absolute;width:1px;height:1px;'
+        'overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">'
+        f"<ul>{''.join(items)}</ul></nav>\n"
+        "<!-- STATIC_LATEST_END -->"
+    )
+    html_text = index_path.read_text(encoding="utf-8")
+    if "<!-- STATIC_LATEST_START -->" in html_text:
+        html_text = re.sub(
+            r"<!-- STATIC_LATEST_START -->.*?<!-- STATIC_LATEST_END -->",
+            lambda m: block, html_text, flags=re.S)
+    else:
+        html_text = html_text.replace("</body>", block + "\n</body>", 1)
+    index_path.write_text(html_text, encoding="utf-8")
+    logger.info(f"index.html static latest links updated: {len(items)}")
+
 
 def build() -> dict:
     if not ARTICLES_JSON.exists():
@@ -553,6 +588,7 @@ def build() -> dict:
     OUTPUT_DIR.mkdir(exist_ok=True)
 
     related_map = _related_map(articles)
+    _update_index_static_links(articles)
     valid_ids: set[str] = set()
     generated = 0
     skipped = 0
