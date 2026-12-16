@@ -57,7 +57,7 @@ DESC_MAX_LEN = 120
 
 TEMPLATE_VERSION = 7
 HASH_MARKER_RE = re.compile(
-    r"<!--\s*content_hash:\s*([0-9a-f]+)(?:\s+template_v:(\d+))?\s*-->"
+    r"<!--\s*content_hash:\s*([0-9a-f]+(?:-hub)?)(?:\s+template_v:(\d+))?\s*-->"
 )
 
 GA_ID = "G-SWZML504ND"
@@ -348,6 +348,180 @@ def _build_source_block(source_urls: str, source_names: str) -> str:
     )
 
 
+
+# ── Topic hubs ───────────────────────────────────────────────────────────
+# 編集者が選んだ記事だけを束ねる静的ハブページ (/topics/<slug>/）。
+# 選定記事には記事ページからハブへの戻りリンクが付く。戻りリンクの有無は
+# content_hash マーカーの "-hub" サフィックスで差分判定するため、
+# 選定の追加・削除では該当記事だけが再生成される（全件再生成なし）。
+
+TOPIC_HUBS = [
+    {
+        "slug": "jay-z",
+        "title": "JAY-Z（ジェイ・Z）入門｜名盤・代表曲と2027年スーパーボウル",
+        "description": "JAY-Zの名盤2枚とまず聴く3曲、2027年スーパーボウル ハーフタイム出演の確定情報、背景を読む関連記事をまとめた入門ページ。",
+        "intro": (
+            "ブルックリン出身のラッパー、JAY-Z（ジェイ・Z）。1996年のデビューから30年、"
+            "音楽だけでなくビジネスでもヒップホップの景色を変え続けてきた存在です。"
+            "2027年2月15日（日本時間）には第61回スーパーボウルのハーフタイムショーへの出演が予定されています。"
+            "このページでは、出演の確定情報、まず聴くべき名盤と代表曲、そして背景が分かる関連記事をまとめました。"
+        ),
+        "event_heading": "2027年スーパーボウル ハーフタイム出演",
+        "event_body": (
+            "JAY-Zは2027年2月15日（日本時間）に開催される第61回スーパーボウルの"
+            "ハーフタイムショーに出演する予定です。"
+            "日本国内での放送・配信の有無や、ショーの登場時刻・セットリストは現時点で未確認のため、"
+            "確定情報が出次第このページと関連記事でお伝えします。"
+        ),
+        "albums": [
+            ("Reasonable Doubt（1996）",
+             "デビュー作にして不朽の名盤。ストリートの現実と野心を描いたリリックは、30年経った今も色あせていません。まずここから。"),
+            ("The Blueprint（2001）",
+             "ソウル・サンプリングを軸にしたプロダクションで時代を定義した一枚。JAY-Zの頂点期を象徴するアルバムです。"),
+        ],
+        "songs": [
+            ("Empire State of Mind（feat. Alicia Keys）",
+             "ニューヨークへの愛を歌ったアンセム。JAY-Zを初めて聴くならこの曲から。"),
+            ("99 Problems",
+             "リック・ルービン制作のロックなビートに乗る、鋭さとユーモアが同居した代表曲。"),
+            ("Izzo (H.O.V.A.)",
+             "ジャクソン5をサンプリングした『The Blueprint』の顔。キャッチーさと技巧の両立を聴いてほしい一曲。"),
+        ],
+        "articles": [
+            ("379913ba47ba816c9dd0d150dbcfc22e", "デビュー作『Reasonable Doubt』が今なおクラシックと呼ばれる理由を掘り下げた記事。"),
+            ("346913ba47ba818aa58df6c233ed7bf6", "名盤『The Blueprint』にまつわる謎めいた起源説を追った読み物。"),
+            ("351913ba47ba8150ada8f28672cb7854", "NYタイムズが選ぶ偉大なソングライターに名を連ねた評価の背景。"),
+            ("350913ba47ba81fe96e9d381ade4d2c9", "本人が新進アーティストへ語った、普遍的な楽曲制作の知恵。"),
+            ("371913ba47ba81f0a0eedd352d1de3f5", "Roots Picnicのヘッドライナー公演で何が起きたかを伝える現地レポート。"),
+            ("385913ba47ba8147a665cac3cfb59cf4", "『Reasonable Doubt』30周年をニューヨークで祝った体験型イベントの様子。"),
+            ("37a913ba47ba81b7b035dd8fdc80b6a4", "パリとロサンゼルスでの30周年記念公演の発表を伝える記事。"),
+            ("374913ba47ba816eaaaff806a5d9dcd7", "長年の盟友Lenny SがJAY-Zの遺産を祝うイベントを主催した話。"),
+            ("362913ba47ba81c38db7ee6779c7ae08", "ドレイクとの尊敬とビーフの歴史を振り返る長編。"),
+            ("436913ba47ba81029e1cedf4cc2ac9a4", "財団を通じてブルックリンの子供たちへギフトを贈る、慈善活動の一面。"),
+        ],
+        "related_match": r"JAY-Z|ジェイ・Z|Jay-Z",
+        "backlink_text": "JAY-Zの名盤と関連記事を読む",
+    },
+]
+
+HUB_ARTICLE_IDS = {aid for hub in TOPIC_HUBS for aid, _ in hub["articles"]}
+HUB_BY_ARTICLE = {aid: hub for hub in TOPIC_HUBS for aid, _ in hub["articles"]}
+
+
+def _hub_card(article: dict, reason: str = "") -> str:
+    date = _fmt_date_ja(article.get("published_at", ""))[:12]
+    reason_html = f'<div class="hub-reason">{_esc(reason)}</div>' if reason else ""
+    return (
+        f'<a class="hub-card" href="/articles/{article["id"]}.html">'
+        f'<div class="hub-card-date">{_esc(date)}</div>'
+        f'<div class="hub-card-title">{_esc(article.get("title", ""))}</div>'
+        f"{reason_html}</a>"
+    )
+
+
+def _render_topic_hub(hub: dict, articles: list[dict]) -> str:
+    by_id = {a["id"]: a for a in articles}
+    selected = [(by_id[aid], reason) for aid, reason in hub["articles"] if aid in by_id]
+    selected_ids = {a["id"] for a, _ in selected}
+    pat = re.compile(hub["related_match"])
+    related = [a for a in articles
+               if a["id"] not in selected_ids and pat.search(a.get("title", ""))][:6]
+    canonical = f"{SITE_URL}/topics/{hub['slug']}/"
+    t, d = _esc(hub["title"]), _esc(hub["description"])
+    albums_html = "".join(
+        f'<div class="hub-pick"><h3>{_esc(name)}</h3><p>{_esc(text)}</p></div>'
+        for name, text in hub["albums"])
+    songs_html = "".join(
+        f'<div class="hub-pick"><h3>{_esc(name)}</h3><p>{_esc(text)}</p></div>'
+        for name, text in hub["songs"])
+    cards_html = "".join(_hub_card(a, r) for a, r in selected)
+    related_html = "".join(_hub_card(a) for a in related)
+    return f"""<!doctype html>
+<html lang="ja">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA_ID}');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<title>{t} — {SITE_NAME}</title>
+<meta name="description" content="{d}">
+<link rel="canonical" href="{canonical}">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{SITE_NAME}">
+<meta property="og:title" content="{t}">
+<meta property="og:description" content="{d}">
+<meta property="og:image" content="{DEFAULT_OGP_IMAGE}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/header.css">
+<style>
+*{{box-sizing:border-box;margin:0;padding:0}}
+html,body{{background:#fff;color:#111;font-family:'Noto Sans JP',sans-serif;font-size:15px;line-height:1.7}}
+.breadcrumb{{border-bottom:1px solid #f0f0f0;padding:10px 24px;font-size:11px;color:#bbb}}
+.breadcrumb a{{color:#0f1f38;text-decoration:none}}
+.hub-wrap{{max-width:760px;margin:0 auto;padding:36px 24px 60px}}
+.hub-kicker{{font-family:'Bebas Neue',sans-serif;letter-spacing:3px;font-size:12px;color:#c8a830;margin-bottom:8px}}
+h1{{font-family:'Noto Serif JP',serif;font-size:28px;font-weight:900;line-height:1.6;margin-bottom:16px}}
+.hub-intro{{font-size:16px;line-height:2;color:#333;margin-bottom:36px}}
+h2{{font-family:'Noto Serif JP',serif;font-size:20px;font-weight:900;border-bottom:2px solid #0f1f38;padding-bottom:8px;margin:36px 0 16px}}
+.hub-event{{background:#0f1f38;color:#fff;padding:22px 24px}}
+.hub-event h2{{border:none;color:#fff;margin:0 0 10px;padding:0}}
+.hub-event p{{line-height:1.9;color:rgba(255,255,255,.88)}}
+.hub-pick{{padding:14px 0;border-bottom:1px solid #eee}}
+.hub-pick h3{{font-family:'Noto Serif JP',serif;font-size:16px;margin-bottom:4px}}
+.hub-pick p{{color:#444;line-height:1.9}}
+.hub-card{{display:block;padding:16px 0;border-bottom:1px solid #eee;text-decoration:none;color:inherit}}
+.hub-card:hover .hub-card-title{{text-decoration:underline}}
+.hub-card-date{{font-size:11px;color:#999}}
+.hub-card-title{{font-family:'Noto Serif JP',serif;font-size:16px;font-weight:700;line-height:1.6}}
+.hub-reason{{font-size:13px;color:#555;margin-top:4px;line-height:1.8}}
+footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:0 24px;height:58px;display:flex;align-items:center;justify-content:flex-end}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo-wrap" href="/"><div class="logo-en"><span>THE</span><img class="logo-mark" src="/assets/logo-mark.png" alt=""><span>WATCHER</span></div><div class="logo-ja">ザ・ウォッチャー</div></a>
+</header>
+<div class="breadcrumb"><a href="/">ホーム</a> › {_esc(hub["title"])}</div>
+<main class="hub-wrap">
+<div class="hub-kicker">TOPIC GUIDE</div>
+<h1>{t}</h1>
+<p class="hub-intro">{_esc(hub["intro"])}</p>
+<section class="hub-event">
+<h2>{_esc(hub["event_heading"])}</h2>
+<p>{_esc(hub["event_body"])}</p>
+</section>
+<h2>まず聴く名盤2枚</h2>
+{albums_html}
+<h2>まず聴く3曲</h2>
+{songs_html}
+<h2>背景を読む記事</h2>
+{cards_html}
+<h2>更新された関連記事</h2>
+{related_html}
+</main>
+<footer><div class="footer-inner"><div style="display:flex;flex-direction:row;align-items:center;gap:24px">
+<a href="/about.html" style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-decoration:none">About Us</a>
+<a href="/privacy.html" style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-decoration:none">プライバシーポリシー</a>
+<a href="/contact.html" style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-decoration:none">お問い合わせ</a>
+<div style="font-size:10px;color:rgba(255,255,255,.25);letter-spacing:1px">© 2026 THE WATCHER</div>
+</div></div></footer>
+</body>
+</html>"""
+
+
+def _build_topic_hubs(articles: list[dict]) -> None:
+    for hub in TOPIC_HUBS:
+        out = ROOT / "topics" / hub["slug"] / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(_render_topic_hub(hub, articles), encoding="utf-8")
+        logger.info(f"topic hub built: /topics/{hub['slug']}/")
+
+
 # ── Main template ────────────────────────────────────────────────────────
 
 def _render_article_page(article: dict, articles: list[dict], idx: int, related_map: dict | None = None) -> str:
@@ -363,6 +537,12 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
     source_names = article.get("source_names", "")
     hashtags = article.get("hashtags", "")
     content_hash = article.get("content_hash", "")
+    hub = HUB_BY_ARTICLE.get(aid)
+    marker_hash = content_hash + "-hub" if hub and content_hash else content_hash
+    hub_backlink = (
+        f'<div class="hub-backlink"><a href="/topics/{hub["slug"]}/">{_esc(hub["backlink_text"])} →</a></div>'
+        if hub else ""
+    )
 
     t = _esc(full_title)
     d = _esc(desc)
@@ -394,7 +574,7 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
     hashtag_html = f'<div class="article-hashtags">{_build_hashtag_links(hashtags)}</div>' if hashtags else ""
 
     return f"""<!doctype html>
-<!-- content_hash: {content_hash} template_v:{TEMPLATE_VERSION} -->
+<!-- content_hash: {marker_hash} template_v:{TEMPLATE_VERSION} -->
 <html lang="ja">
 <head>
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
@@ -446,6 +626,9 @@ html,body{{background:#fff!important;color:#111!important;font-family:'Noto Sans
 .article-via-links{{font-size:13px;display:flex;flex-wrap:wrap;gap:12px}}
 .article-via-links a{{color:#0f1f38;text-decoration:none;font-weight:700;border-bottom:1px solid #0f1f38;padding-bottom:1px}}
 .article-via-links a:hover{{color:#c8a830;border-color:#c8a830}}
+.hub-backlink{{margin-top:24px;padding:16px 18px;background:#0f1f38}}
+.hub-backlink a{{color:#fff;text-decoration:none;font-family:'Noto Serif JP',serif;font-weight:700}}
+.hub-backlink a:hover{{text-decoration:underline}}
 .share-row{{display:flex;gap:10px;margin-bottom:28px;flex-wrap:wrap}}
 .share-btn{{display:inline-flex;align-items:center;gap:7px;padding:8px 18px;font-size:12px;font-family:'Bebas Neue',sans-serif;letter-spacing:2px;cursor:pointer;text-decoration:none;border:1px solid;transition:all .15s;line-height:1}}
 .share-btn-x{{color:#111;border-color:#111}}.share-btn-x:hover{{background:#111;color:#fff}}
@@ -502,6 +685,7 @@ footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:
 {body_html}
 {hashtag_html}
 {_build_source_block(source_urls, source_names)}
+{hub_backlink}
 {_build_article_nav(articles, idx)}
 </div>
 <div class="ad-slot"><div class="ad-inner"><span>ADVERTISEMENT</span></div></div>
@@ -589,6 +773,7 @@ def build() -> dict:
 
     related_map = _related_map(articles)
     _update_index_static_links(articles)
+    _build_topic_hubs(articles)
     valid_ids: set[str] = set()
     generated = 0
     skipped = 0
@@ -600,6 +785,8 @@ def build() -> dict:
         valid_ids.add(aid)
 
         current_hash = article.get("content_hash", "")
+        if aid in HUB_ARTICLE_IDS and current_hash:
+            current_hash += "-hub"
         out_path = OUTPUT_DIR / f"{aid}.html"
         existing_hash, existing_tv = _read_existing_marker(out_path)
 
