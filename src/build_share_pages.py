@@ -401,6 +401,14 @@ TOPIC_HUBS = [
         ],
         "related_match": r"JAY-Z|ジェイ・Z|Jay-Z",
         "backlink_text": "JAY-Zの名盤と関連記事を読む",
+        # ヒーロー画像は既存記事で使用中のものを流用（新規転載を増やさない）
+        "hero_image_url": "https://hiphopwired.com/wp-content/uploads/sites/43/2026/06/17806800870069.jpg?quality=85&strip=all&w=1024&crop=0,0,100,602px",
+        "hero_image_alt": "JAY-Z",
+        "hero_credit_article_id": "379913ba47ba816c9dd0d150dbcfc22e",
+        "external_links": [
+            ("Apple Music特集『ジェイ・Z：ハーフタイムへの道』",
+             "https://music.apple.com/jp/multi-room/6799221010"),
+        ],
     },
 ]
 
@@ -436,6 +444,20 @@ def _render_topic_hub(hub: dict, articles: list[dict]) -> str:
         for name, text in hub["songs"])
     cards_html = "".join(_hub_card(a, r) for a, r in selected)
     related_html = "".join(_hub_card(a) for a in related)
+    hero_html = ""
+    if hub.get("hero_image_url"):
+        credit = ""
+        if hub.get("hero_credit_article_id"):
+            credit = (f'<figcaption class="hub-hero-credit">写真は関連記事'
+                      f'<a href="/articles/{hub["hero_credit_article_id"]}.html">'
+                      f'『Reasonable Doubt』クラシック論</a>より</figcaption>')
+        hero_html = (f'<figure class="hub-hero"><img src="{_esc(_proxy_img(hub["hero_image_url"], 1200))}" '
+                     f'alt="{_esc(hub.get("hero_image_alt", ""))}" fetchpriority="high">{credit}</figure>')
+    ext_html = "".join(
+        f'<a class="hub-ext" href="{_esc(u)}" target="_blank" rel="noopener">{_esc(label)} ↗</a>'
+        for label, u in hub.get("external_links", []))
+    if ext_html:
+        ext_html = f'<div class="hub-ext-links">{ext_html}</div>'
     return f"""<!doctype html>
 <html lang="ja">
 <head>
@@ -452,7 +474,7 @@ def _render_topic_hub(hub: dict, articles: list[dict]) -> str:
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
-<meta property="og:image" content="{DEFAULT_OGP_IMAGE}">
+<meta property="og:image" content="{_esc(_proxy_img(hub['hero_image_url'], 1200)) if hub.get('hero_image_url') else DEFAULT_OGP_IMAGE}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
@@ -464,6 +486,13 @@ html,body{{background:#fff;color:#111;font-family:'Noto Sans JP',sans-serif;font
 .breadcrumb{{border-bottom:1px solid #f0f0f0;padding:10px 24px;font-size:11px;color:#bbb}}
 .breadcrumb a{{color:#0f1f38;text-decoration:none}}
 .hub-wrap{{max-width:760px;margin:0 auto;padding:36px 24px 60px}}
+.hub-hero{{margin:0 0 28px}}
+.hub-hero img{{width:100%;height:auto;display:block}}
+.hub-hero-credit{{font-size:11px;color:#999;margin-top:6px;text-align:right}}
+.hub-hero-credit a{{color:#999}}
+.hub-ext-links{{margin-top:16px}}
+.hub-ext{{display:inline-block;border:1px solid rgba(255,255,255,.5);color:#fff;text-decoration:none;padding:8px 16px;font-size:13px}}
+.hub-ext:hover{{background:rgba(255,255,255,.12)}}
 .hub-kicker{{font-family:'Bebas Neue',sans-serif;letter-spacing:3px;font-size:12px;color:#c8a830;margin-bottom:8px}}
 h1{{font-family:'Noto Serif JP',serif;font-size:28px;font-weight:900;line-height:1.6;margin-bottom:16px}}
 .hub-intro{{font-size:16px;line-height:2;color:#333;margin-bottom:36px}}
@@ -490,10 +519,12 @@ footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:
 <main class="hub-wrap">
 <div class="hub-kicker">TOPIC GUIDE</div>
 <h1>{t}</h1>
+{hero_html}
 <p class="hub-intro">{_esc(hub["intro"])}</p>
 <section class="hub-event">
 <h2>{_esc(hub["event_heading"])}</h2>
 <p>{_esc(hub["event_body"])}</p>
+{ext_html}
 </section>
 <h2>まず聴く名盤2枚</h2>
 {albums_html}
