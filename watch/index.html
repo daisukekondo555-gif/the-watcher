@@ -187,7 +187,7 @@
     if (v.related_articles && v.related_articles.length) {
       relHtml = '<div class="video-related"><div class="video-related-label">RELATED ARTICLES</div>' +
         v.related_articles.map(function(r) {
-          return '<a href="../article.html?id=' + encodeURIComponent(r.id) + '">' + esc(r.title) + '</a>';
+          return '<a href="../articles/' + encodeURIComponent(r.id) + '.html">' + esc(r.title) + '</a>';
         }).join('') + '</div>';
     }
 
