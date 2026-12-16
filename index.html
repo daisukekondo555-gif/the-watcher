@@ -425,7 +425,7 @@
 
   // 記事詳細ページへ遷移
   function openArticle(id) {
-    location.href = 'article.html?id=' + encodeURIComponent(id);
+    location.href = 'articles/' + encodeURIComponent(id) + '.html';
   }
 
   // 相対時間表示
@@ -679,7 +679,7 @@
   // パス /article.html?id=xxx → id 部分を返す
   function pathToId(path) {
     if (!path) return null;
-    var m = path.match(/[?&]id=([^&]+)/);
+    var m = path.match(/[?&]id=([^&]+)/) || path.match(/\/articles\/([^/?#]+)\.html/);
     return m ? decodeURIComponent(m[1]) : null;
   }
 

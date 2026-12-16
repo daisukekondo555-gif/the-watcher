@@ -51,7 +51,10 @@ def _get_client():
 
 
 def _fetch_pageviews(client, days: int = LOOKBACK_DAYS, limit: int = FETCH_LIMIT) -> list[dict]:
-    """article.html を含むパスのページビューを降順で取得する。"""
+    """記事パスのページビューを降順で取得する。
+
+    旧形式 /article.html?id=xxx と正式URL /articles/xxx.html の両方を対象にする。
+    """
     from google.analytics.data_v1beta.types import (
         DateRange,
         Dimension,
@@ -68,12 +71,27 @@ def _fetch_pageviews(client, days: int = LOOKBACK_DAYS, limit: int = FETCH_LIMIT
         metrics=[Metric(name="screenPageViews")],
         date_ranges=[DateRange(start_date=f"{days}daysAgo", end_date="today")],
         dimension_filter=FilterExpression(
-            filter=Filter(
-                field_name="pagePathPlusQueryString",
-                string_filter=Filter.StringFilter(
-                    match_type=Filter.StringFilter.MatchType.CONTAINS,
-                    value="article.html",
-                ),
+            or_group=FilterExpression.OrGroup(
+                expressions=[
+                    FilterExpression(
+                        filter=Filter(
+                            field_name="pagePathPlusQueryString",
+                            string_filter=Filter.StringFilter(
+                                match_type=Filter.StringFilter.MatchType.CONTAINS,
+                                value="article.html",
+                            ),
+                        )
+                    ),
+                    FilterExpression(
+                        filter=Filter(
+                            field_name="pagePathPlusQueryString",
+                            string_filter=Filter.StringFilter(
+                                match_type=Filter.StringFilter.MatchType.CONTAINS,
+                                value="/articles/",
+                            ),
+                        )
+                    ),
+                ]
             )
         ),
         order_bys=[
@@ -97,30 +115,39 @@ def _fetch_pageviews(client, days: int = LOOKBACK_DAYS, limit: int = FETCH_LIMIT
 
 
 def _path_to_id(path: str) -> str | None:
-    """/article.html?id=xxx → xxx を返す。"""
-    if "id=" not in path:
-        return None
-    try:
-        return path.split("id=", 1)[1].split("&")[0]
-    except Exception:
-        return None
+    """/article.html?id=xxx と /articles/xxx.html の両形式から xxx を返す。"""
+    if "id=" in path:
+        try:
+            return path.split("id=", 1)[1].split("&")[0]
+        except Exception:
+            return None
+    if "/articles/" in path and ".html" in path:
+        try:
+            return path.split("/articles/", 1)[1].split(".html", 1)[0]
+        except Exception:
+            return None
+    return None
 
 
 def _build_ranking(pageviews: list[dict], articles: list[dict]) -> dict:
     id_to_article = {a["id"]: a for a in articles if "id" in a}
 
     # path × pageviews × category を紐付け
-    enriched = []
+    # 旧形式と正式URLで同じ記事が分かれるため、id 単位で合算する
+    by_id: dict[str, dict] = {}
     for item in pageviews:
         aid = _path_to_id(item["path"])
         if aid and aid in id_to_article:
-            cat = id_to_article[aid].get("category", "")
-            enriched.append({
-                "path": item["path"],
-                "pageviews": item["pageviews"],
-                "id": aid,
-                "category": cat,
-            })
+            if aid in by_id:
+                by_id[aid]["pageviews"] += item["pageviews"]
+            else:
+                by_id[aid] = {
+                    "path": f"/articles/{aid}.html",
+                    "pageviews": item["pageviews"],
+                    "id": aid,
+                    "category": id_to_article[aid].get("category", ""),
+                }
+    enriched = sorted(by_id.values(), key=lambda e: e["pageviews"], reverse=True)
 
     # WEEKLY BEST 5（全カテゴリ合算、上位 TOP_N 件）
     weekly = [
