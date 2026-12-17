@@ -85,7 +85,7 @@ def esc(value: object) -> str:
 
 
 def article_date(article: dict) -> str:
-    return str(article.get("published_date") or article.get("date") or article.get("created_at") or "")
+    return str(article.get("published_at") or article.get("published_date") or article.get("imported_at") or article.get("date") or article.get("created_at") or "")
 
 
 def date_label(article: dict) -> str:
