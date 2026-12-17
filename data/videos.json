@@ -1,7 +1,417 @@
 {
-  "generated_at": "2026-12-16T02:53:30.486071+00:00",
-  "total": 5915,
+  "generated_at": "2026-12-17T01:52:12.367724+00:00",
+  "total": 5948,
   "videos": [
+    {
+      "id": "MAnrVLz8yfE",
+      "title": "Jbeezy.Lfg \"Charged Up\" & \"We Up\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-17T01:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/MAnrVLz8yfE/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "PJEB91OKKTY",
+      "title": "Chingy's WILD Janet Jackson Story Exposes the Problem With Male Ego",
+      "channel_name": "Joe Budden TV",
+      "category": "PODCASTS",
+      "published_at": "2026-12-17T00:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/PJEB91OKKTY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "AzPupLwt-uA",
+      "title": "Mariboy Kp \"250\" & \"Baccarat\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T23:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/AzPupLwt-uA/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "pGZ1QQxN0LQ",
+      "title": "Cel NoLackin \"Button Music\" & \"Southside Raised Me\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T22:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/pGZ1QQxN0LQ/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "eTLRBkoJIfk",
+      "title": "\"THEY PAY SCIENTISTS TO RIG EXPERIMENTS!!!\" DR YAHKI WARNS",
+      "channel_name": "Math Hoffa",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T22:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/eTLRBkoJIfk/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "gvHVt9qC8i8",
+      "title": "Took Cross \"Live My Life\" & \"Found a Way\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T20:00:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/gvHVt9qC8i8/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "jEgI96_zqL4",
+      "title": "Took Cross \"Live My Life\" Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T20:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/jEgI96_zqL4/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "ZWqXW8bzRF8",
+      "title": "Heartless Kid \"Rich\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T19:14:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/ZWqXW8bzRF8/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "hlopgeuKBws",
+      "title": "Lady Binladen \"OMG\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T19:13:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/hlopgeuKBws/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "wINKvFxrGmg",
+      "title": "Sugabooo \"Goin Ballistic\" Performance & \"On The Radar\" Freestyle",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T19:13:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/wINKvFxrGmg/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "ygw0NWqMW2c",
+      "title": "Ja'King The Divine \"Blade Party\" & \"Sunglasses and Advil\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T19:13:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/ygw0NWqMW2c/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "oc8sI7Hzpfk",
+      "title": "Josiah Hotwire \"PAPA JOHNS\" & \"NYC CRISIS\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T19:00:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/oc8sI7Hzpfk/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "UeaBYofBLn4",
+      "title": "Chandler \"Narcissistic Tendencies\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T18:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/UeaBYofBLn4/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "eeOOds7680Q",
+      "title": "Paul Stephan (prod. BexBlu) - SOUND OF THE SOUTH | A COLORS MOMENT",
+      "channel_name": "COLORS",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T17:25:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/eeOOds7680Q/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "KcxQXtX3qpA",
+      "title": "\"I HAD A HEART ATTACK AT 21!!!\" DR YAHKI TELLS HIS STORY",
+      "channel_name": "Math Hoffa",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T17:00:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/KcxQXtX3qpA/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "F3nyVtPW8RI",
+      "title": "Joe Budden Podcast SURPRISED By Who's REALLY Selling Tickets In Hip-Hop",
+      "channel_name": "Joe Budden TV",
+      "category": "PODCASTS",
+      "published_at": "2026-12-16T17:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/F3nyVtPW8RI/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "pn18Ketl3n8",
+      "title": "How J.Cole is helping the Lil Durks case 💯",
+      "channel_name": "Million Dollaz Worth of Game",
+      "category": "PODCASTS",
+      "published_at": "2026-12-16T16:47:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/pn18Ketl3n8/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [
+        "Lil Durk"
+      ],
+      "related_articles": [
+        {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
+        {
+          "id": "375913ba47ba81c78c51f491daae858a",
+          "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
+        },
+        {
+          "id": "368913ba47ba81a5b226c83231affbce",
+          "title": "EXCLUSIVE: Lil Durk の事件、起訴内容拡大の可能性が浮上"
+        }
+      ]
+    },
+    {
+      "id": "0ApJCGo-JoQ",
+      "title": "Florida Couple Charged After Pet Raccoon Fatally Mauled 4-Month-Old Baby In Home Daycare",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T16:30:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/0ApJCGo-JoQ/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "PO6k5FENHBY",
+      "title": "The Breakfast Club FULL SHOW 12-16-26",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T16:17:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/PO6k5FENHBY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "xeZ7qRk8Nsw",
+      "title": "Queen Latifah Returns To Host 2027 American Music Awards",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T16:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/xeZ7qRk8Nsw/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "dqZWx2CK37g",
+      "title": "Justin Timberlake Opens Up On Janet Jackson Scandal & Says He Would Have Made ‘Different Choices’",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T15:30:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/dqZWx2CK37g/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "8KrgaXePdGc",
+      "title": "St. John's Hospital Under Investigation After Allegedly Experimenting On Pregnant Black Women",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T15:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/8KrgaXePdGc/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "bGPgYe4GQVA",
+      "title": "Kendra G On Choosing Peace Over Wealth In A Relationship",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T15:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/bGPgYe4GQVA/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "7A4viOV19Fg",
+      "title": "Kourtney Kardashian Sells Her Wellness Brand ‘Lemme’ In $1 Billion Deal",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T14:14:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/7A4viOV19Fg/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "-Nxe5dgPeoo",
+      "title": "21 Savage Doesn't Want You Copying His Blueprint",
+      "channel_name": "Math Hoffa",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T14:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/-Nxe5dgPeoo/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [
+        "21 Savage"
+      ],
+      "related_articles": [
+        {
+          "id": "362913ba47ba81be8202d23c5d490db6",
+          "title": "「B's On The Table」- Drake featuring 21 Savage"
+        },
+        {
+          "id": "35b913ba47ba8198b426c6684e78d5f1",
+          "title": "ドレイクの新作『Iceman』ゲスト予想、Yeat、21 Savage、Cartiの出演オッズが急上昇"
+        }
+      ]
+    },
+    {
+      "id": "5kbK8FxDknU",
+      "title": "Victoria Monai Richards, Sherrie Richards, & Nijah Brenea On Creating 'Search Party: Where's PawPaw'",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T13:30:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/5kbK8FxDknU/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "O5Rm3meTxM4",
+      "title": "| Mornings With Mero Livestream 12-16-26",
+      "channel_name": "HOT 97",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T13:01:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/O5Rm3meTxM4/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "28F0xejBz5o",
+      "title": "Charlamagne Makes Mediaite’s Most Influential In News Media List For 2026",
+      "channel_name": "Breakfast Club Power 105.1 FM",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-16T13:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/28F0xejBz5o/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "UTS64O3LIAM",
+      "title": "Larry June: Tiny Desk Concert",
+      "channel_name": "NPR Music",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T10:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/UTS64O3LIAM/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "0qF55QLn-hY",
+      "title": "B.Dot's Top 10 Rappers of 2026 Has the Joe Budden Podcast Questioning His Criteria",
+      "channel_name": "Joe Budden TV",
+      "category": "PODCASTS",
+      "published_at": "2026-12-16T10:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/0qF55QLn-hY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "6_D_Zsf0CFY",
+      "title": "WNTRBRK \"Checked Out\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T04:26:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/6_D_Zsf0CFY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "UVwYYSvCT2A",
+      "title": "OTR Rewind: The 38 Spesh Freestyle",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T04:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/UVwYYSvCT2A/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "87wn8wx8ssY",
       "title": "Papoose Faces BACKLASH For Sharing PRIVATE Eazy The Block Captain Video Amid Their BEEF",
@@ -357,6 +767,10 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
+        {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
         },
@@ -673,6 +1087,18 @@
       "category": "PERFORMANCES",
       "published_at": "2026-12-14T02:53:00.000+00:00",
       "thumbnail_url": "https://i1.ytimg.com/vi/LB7fWIH5tBY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "-HfRXVJox8U",
+      "title": "Benny The Butcher & Grafh Talk Real Hip-Hop on The Members Only Show | Drink Champs Network",
+      "channel_name": "Drink Champs",
+      "category": "PODCASTS",
+      "published_at": "2026-12-14T02:15:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/-HfRXVJox8U/hqdefault.jpg",
       "source": "RSS自動",
       "editor_pick": false,
       "artists": [],
@@ -2183,16 +2609,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -7352,6 +7778,10 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
+        {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
         },
@@ -7795,16 +8225,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -8952,16 +9382,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -12918,16 +13348,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -13588,16 +14018,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "381913ba47ba8145ba79e82c26de4403",
-          "title": "Dame Dash、Jay‑ZとCam’ronへのディス曲を予告もファン反応薄"
         }
       ]
     },
@@ -13663,16 +14093,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -14578,6 +15008,10 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
+        {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
         },
@@ -15289,6 +15723,10 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
+        {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
         },
@@ -15324,16 +15762,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -15402,16 +15840,16 @@
       ],
       "related_articles": [
         {
+          "id": "439913ba47ba819db0affc0c382b0b26",
+          "title": "50セント、RIAAの快挙を受けてエミネムの新作アルバムを予告"
+        },
+        {
           "id": "436913ba47ba816a8c32ecb9f7f184e8",
           "title": "ピットブル、コンサート売上高が1億1,700万ドルを突破"
         },
         {
           "id": "435913ba47ba81d3b1b1dfab1ea6da3e",
           "title": "ルイス・レスト、エミネムの『Encore』制作時にGorillazからのオファーを断ったことを後悔"
-        },
-        {
-          "id": "38a913ba47ba8108a7f4e576cbc403a7",
-          "title": "エミネムの元妻キム・スコット、法廷欠席で指名手配—DUI起訴後の新たな逮捕歴"
         }
       ]
     },
@@ -16569,16 +17007,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -17268,16 +17706,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -18354,16 +18792,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -19336,16 +19774,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "435913ba47ba81c3b935c6c88bb57254",
           "title": "マイク・タイソン、ハトのライブ配信に関する訴訟で勝訴"
-        },
-        {
-          "id": "385913ba47ba8147a665cac3cfb59cf4",
-          "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
         }
       ]
     },
@@ -21982,16 +22420,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -22117,16 +22555,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -25469,16 +25907,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "435913ba47ba816aad2ce12768dc1c34",
           "title": "テディ・スウィムズ、息子の最初の歩みを逃したことで離れた時間を見直す"
-        },
-        {
-          "id": "385913ba47ba8147a665cac3cfb59cf4",
-          "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
         }
       ]
     },
@@ -25976,16 +26414,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -27512,16 +27950,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba8136adbee0339e1a4343",
+          "title": "リル・ウェイン、延期となったチャールストン公演の振替日を発表"
+        },
+        {
           "id": "381913ba47ba81a0b2c8fa75b9443c9c",
           "title": " Lil Wayne、 security guardの訴訟取り下げ後に$29Kの判決を獲得"
         },
         {
           "id": "36d913ba47ba814e956ce8a9ada00e15",
           "title": "リル・ウェイン、次作は『Tha Carter VII』か未定—リリース時期は未確定"
-        },
-        {
-          "id": "36d913ba47ba8131a856f79d4a3c0125",
-          "title": "リル・ウェイン、新作音楽が近未来に登場へ（Tha Carter VII の可能性）"
         }
       ]
     },
@@ -28481,16 +28919,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -29302,6 +29740,10 @@
         "Lil Durk"
       ],
       "related_articles": [
+        {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
         {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
@@ -30133,6 +30575,10 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
+        {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
         },
@@ -30563,6 +31009,10 @@
         "Lil Durk"
       ],
       "related_articles": [
+        {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
         {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
@@ -31067,16 +31517,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -32963,16 +33413,16 @@
       ],
       "related_articles": [
         {
+          "id": "439913ba47ba819db0affc0c382b0b26",
+          "title": "50セント、RIAAの快挙を受けてエミネムの新作アルバムを予告"
+        },
+        {
           "id": "436913ba47ba816a8c32ecb9f7f184e8",
           "title": "ピットブル、コンサート売上高が1億1,700万ドルを突破"
         },
         {
           "id": "435913ba47ba81d3b1b1dfab1ea6da3e",
           "title": "ルイス・レスト、エミネムの『Encore』制作時にGorillazからのオファーを断ったことを後悔"
-        },
-        {
-          "id": "38a913ba47ba8108a7f4e576cbc403a7",
-          "title": "エミネムの元妻キム・スコット、法廷欠席で指名手配—DUI起訴後の新たな逮捕歴"
         }
       ]
     },
@@ -33050,16 +33500,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -33089,16 +33539,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -33275,16 +33725,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -35016,6 +35466,10 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
+        {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
         },
@@ -35599,6 +36053,10 @@
         "Lil Durk"
       ],
       "related_articles": [
+        {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
         {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
@@ -37942,16 +38400,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -38137,16 +38595,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -38187,6 +38645,10 @@
         "Lil Durk"
       ],
       "related_articles": [
+        {
+          "id": "438913ba47ba81879a1cd3e04f95a7a4",
+          "title": "リル・ダーク、ミルウォーキーのモスクの英雄デヴィッド・オルストンを追悼"
+        },
         {
           "id": "375913ba47ba81c78c51f491daae858a",
           "title": " exclusive: Lil Durk に新たな組織的殺人罪を連邦案件で起訴へ（計画はロサンゼルス）"
@@ -42513,16 +42975,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba8136adbee0339e1a4343",
+          "title": "リル・ウェイン、延期となったチャールストン公演の振替日を発表"
+        },
+        {
           "id": "381913ba47ba81a0b2c8fa75b9443c9c",
           "title": " Lil Wayne、 security guardの訴訟取り下げ後に$29Kの判決を獲得"
         },
         {
           "id": "36d913ba47ba814e956ce8a9ada00e15",
           "title": "リル・ウェイン、次作は『Tha Carter VII』か未定—リリース時期は未確定"
-        },
-        {
-          "id": "36d913ba47ba8131a856f79d4a3c0125",
-          "title": "リル・ウェイン、新作音楽が近未来に登場へ（Tha Carter VII の可能性）"
         }
       ]
     },
@@ -44522,16 +44984,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -45130,16 +45592,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba8136adbee0339e1a4343",
+          "title": "リル・ウェイン、延期となったチャールストン公演の振替日を発表"
+        },
+        {
           "id": "381913ba47ba81a0b2c8fa75b9443c9c",
           "title": " Lil Wayne、 security guardの訴訟取り下げ後に$29Kの判決を獲得"
         },
         {
           "id": "36d913ba47ba814e956ce8a9ada00e15",
           "title": "リル・ウェイン、次作は『Tha Carter VII』か未定—リリース時期は未確定"
-        },
-        {
-          "id": "36d913ba47ba8131a856f79d4a3c0125",
-          "title": "リル・ウェイン、新作音楽が近未来に登場へ（Tha Carter VII の可能性）"
         }
       ]
     },
@@ -47955,16 +48417,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -48006,16 +48468,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -48057,16 +48519,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -48276,16 +48738,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -48339,16 +48801,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -50058,16 +50520,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba8136adbee0339e1a4343",
+          "title": "リル・ウェイン、延期となったチャールストン公演の振替日を発表"
+        },
+        {
           "id": "381913ba47ba81a0b2c8fa75b9443c9c",
           "title": " Lil Wayne、 security guardの訴訟取り下げ後に$29Kの判決を獲得"
         },
         {
           "id": "36d913ba47ba814e956ce8a9ada00e15",
           "title": "リル・ウェイン、次作は『Tha Carter VII』か未定—リリース時期は未確定"
-        },
-        {
-          "id": "36d913ba47ba8131a856f79d4a3c0125",
-          "title": "リル・ウェイン、新作音楽が近未来に登場へ（Tha Carter VII の可能性）"
         }
       ]
     },
@@ -50385,16 +50847,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -50556,16 +51018,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -50651,16 +51113,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "435913ba47ba816aad2ce12768dc1c34",
           "title": "テディ・スウィムズ、息子の最初の歩みを逃したことで離れた時間を見直す"
-        },
-        {
-          "id": "385913ba47ba8147a665cac3cfb59cf4",
-          "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
         }
       ]
     },
@@ -51846,16 +52308,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba8136adbee0339e1a4343",
+          "title": "リル・ウェイン、延期となったチャールストン公演の振替日を発表"
+        },
+        {
           "id": "381913ba47ba81a0b2c8fa75b9443c9c",
           "title": " Lil Wayne、 security guardの訴訟取り下げ後に$29Kの判決を獲得"
         },
         {
           "id": "36d913ba47ba814e956ce8a9ada00e15",
           "title": "リル・ウェイン、次作は『Tha Carter VII』か未定—リリース時期は未確定"
-        },
-        {
-          "id": "36d913ba47ba8131a856f79d4a3c0125",
-          "title": "リル・ウェイン、新作音楽が近未来に登場へ（Tha Carter VII の可能性）"
         }
       ]
     },
@@ -56258,16 +56720,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -56686,16 +57148,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -57067,16 +57529,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -58804,16 +59266,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -59731,16 +60193,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -61108,16 +61570,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "381913ba47ba8145ba79e82c26de4403",
-          "title": "Dame Dash、Jay‑ZとCam’ronへのディス曲を予告もファン反応薄"
         }
       ]
     },
@@ -62910,16 +63372,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -63117,16 +63579,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -63304,16 +63766,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -65225,16 +65687,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -66428,16 +66890,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -67154,16 +67616,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba8136adbee0339e1a4343",
+          "title": "リル・ウェイン、延期となったチャールストン公演の振替日を発表"
+        },
+        {
           "id": "381913ba47ba81a0b2c8fa75b9443c9c",
           "title": " Lil Wayne、 security guardの訴訟取り下げ後に$29Kの判決を獲得"
         },
         {
           "id": "36d913ba47ba814e956ce8a9ada00e15",
           "title": "リル・ウェイン、次作は『Tha Carter VII』か未定—リリース時期は未確定"
-        },
-        {
-          "id": "36d913ba47ba8131a856f79d4a3c0125",
-          "title": "リル・ウェイン、新作音楽が近未来に登場へ（Tha Carter VII の可能性）"
         }
       ]
     },
@@ -69055,16 +69517,16 @@
       ],
       "related_articles": [
         {
+          "id": "439913ba47ba819db0affc0c382b0b26",
+          "title": "50セント、RIAAの快挙を受けてエミネムの新作アルバムを予告"
+        },
+        {
           "id": "436913ba47ba816a8c32ecb9f7f184e8",
           "title": "ピットブル、コンサート売上高が1億1,700万ドルを突破"
         },
         {
           "id": "435913ba47ba81d3b1b1dfab1ea6da3e",
           "title": "ルイス・レスト、エミネムの『Encore』制作時にGorillazからのオファーを断ったことを後悔"
-        },
-        {
-          "id": "38a913ba47ba8108a7f4e576cbc403a7",
-          "title": "エミネムの元妻キム・スコット、法廷欠席で指名手配—DUI起訴後の新たな逮捕歴"
         }
       ]
     },
@@ -71902,16 +72364,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
@@ -73589,16 +74051,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "381913ba47ba8145ba79e82c26de4403",
-          "title": "Dame Dash、Jay‑ZとCam’ronへのディス曲を予告もファン反応薄"
         }
       ]
     },
@@ -74047,16 +74509,16 @@
       ],
       "related_articles": [
         {
+          "id": "438913ba47ba81fb83afcf8d355ed37e",
+          "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か"
+        },
+        {
           "id": "436913ba47ba81029e1cedf4cc2ac9a4",
           "title": "JAY-Zの財団がブルックリンの2,300人以上の子供たちにホリデーギフトを贈る"
         },
         {
           "id": "385913ba47ba8147a665cac3cfb59cf4",
           "title": "JAY-Z、Reasonable Doubt30周年を NYC体験で祝福"
-        },
-        {
-          "id": "380913ba47ba81ef939ec87f0642faec",
-          "title": "JAY-Z、Reasonable Doubt 専用ビニール盤をターゲットと独占契約で発売へ、ボイコットの中で批判が集中"
         }
       ]
     },
