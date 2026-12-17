@@ -60,6 +60,7 @@ def _fetch_pageviews(client, days: int = LOOKBACK_DAYS, limit: int = FETCH_LIMIT
         Dimension,
         Filter,
         FilterExpression,
+          FilterExpressionList,
         Metric,
         OrderBy,
         RunReportRequest,
@@ -71,7 +72,7 @@ def _fetch_pageviews(client, days: int = LOOKBACK_DAYS, limit: int = FETCH_LIMIT
         metrics=[Metric(name="screenPageViews")],
         date_ranges=[DateRange(start_date=f"{days}daysAgo", end_date="today")],
         dimension_filter=FilterExpression(
-            or_group=FilterExpression.OrGroup(
+            or_group=FilterExpressionList(
                 expressions=[
                     FilterExpression(
                         filter=Filter(
