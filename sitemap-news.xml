@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/439913ba47ba81beb086d8201bf3788c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:30:00+00:00</news:publication_date>
+      <news:title>SpotifyのAIリミックス機能、ストリーミング以外の収益化プランを提示</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/439913ba47ba81e3ad9dc42782885cc3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:41:00+00:00</news:publication_date>
+      <news:title>俳優ヒル・ハーパーが所有する歴史的なデトロイトの大邸宅</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/439913ba47ba813aa88af87d8032db98.html</loc>
     <news:news>
       <news:publication>

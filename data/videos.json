@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T02:13:15.890149+00:00",
-  "total": 5950,
+  "generated_at": "2026-12-17T02:50:01.549923+00:00",
+  "total": 5951,
   "videos": [
     {
       "id": "h9S8yPIONKg",
@@ -81,6 +81,18 @@
       "category": "INTERVIEWS",
       "published_at": "2026-12-16T22:00:00.000+00:00",
       "thumbnail_url": "https://i2.ytimg.com/vi/eTLRBkoJIfk/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "aS2aHfjphmg",
+      "title": "The David James \"On The Radar\" Freestyle (On My Way)",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-16T21:33:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/aS2aHfjphmg/hqdefault.jpg",
       "source": "RSS自動",
       "editor_pick": false,
       "artists": [],
