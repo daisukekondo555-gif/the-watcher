@@ -269,11 +269,41 @@ def generate_sitemap(articles: list[dict], site_url: str) -> None:
         f'  <url><loc>{site_url}/watch/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>',
         f'  <url><loc>{site_url}/topics/jay-z/</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>',
     ]
-    categories = sorted({a["category"] for a in articles if a.get("category")})
+    categories = ["news", "release", "interview", "beef", "live", "business", "chart", "fashion"]
     for cat in categories:
-        cat_url = f"{site_url}/category.html?cat={quote(cat)}"
+        cat_url = f"{site_url}/category/{cat}.html"
         lines.append(
             f'  <url><loc>{cat_url}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>'
+        )
+# タグ (記事3件以上の静的ページのみ。slug化は build_taxonomy_pages.py と同じ規則)
+    tag_articles: dict[str, dict[str, dict]] = {}
+    for article in articles:
+        raw_tags = article.get("hashtags") or article.get("tags") or []
+        if isinstance(raw_tags, str):
+            raw_tags = raw_tags.replace(",", " ").replace("、", " ").split()
+        seen_slugs: set[str] = set()
+        for raw_tag in raw_tags:
+            chars = []
+            for ch in str(raw_tag).strip().lstrip("#").lower():
+                if ch.isspace() or ch == "_":
+                    chars.append("-")
+                elif ch.isalnum() or ch == "-":
+                    chars.append(ch)
+            slug = "-".join(part for part in "".join(chars).split("-") if part)
+            if slug and slug not in seen_slugs:
+                seen_slugs.add(slug)
+                tag_articles.setdefault(slug, {})[str(article.get("id"))] = article
+    tag_count = 0
+    for slug in sorted(tag_articles):
+        items = list(tag_articles[slug].values())
+        if len(items) < 3:
+            continue
+        tag_count += 1
+        lastmod = max((str(a.get("published_at") or "")[:10] for a in items), default="") or today
+        tag_url = f"{site_url}/tag/{quote(slug)}.html"
+        lines.append(
+            f'  <url><loc>{tag_url}</loc><lastmod>{lastmod}</lastmod>'
+            '<changefreq>weekly</changefreq><priority>0.6</priority></url>'
         )
     for article in articles:
         if not article.get("id"):
@@ -286,7 +316,7 @@ def generate_sitemap(articles: list[dict], site_url: str) -> None:
     lines.append("</urlset>")
     Path("sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
     logger.info(
-        f"  Saved → sitemap.xml ({len(articles)} articles, {len(categories)} categories)"
+        f"  Saved → sitemap.xml ({len(articles)} articles, {len(categories)} categories, {tag_count} tags)"
     )
 
 
