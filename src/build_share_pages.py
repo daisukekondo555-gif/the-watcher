@@ -55,7 +55,26 @@ DEFAULT_OGP_IMAGE = f"{SITE_URL}/assets/logo-mark.png"
 LOGO_URL = f"{SITE_URL}/assets/logo-mark.png"
 DESC_MAX_LEN = 120
 
-TEMPLATE_VERSION = 7
+TEMPLATE_VERSION = 8
+
+# カテゴリ静的ページ (category/<slug>.html) への対応表
+CATEGORY_SLUGS = {
+    "ニュース": "news",
+    "リリース": "release",
+    "インタビュー": "interview",
+    "ビーフ": "beef",
+    "ライブ": "live",
+    "ビジネス": "business",
+    "チャート": "chart",
+    "ファッション": "fashion",
+}
+
+
+def _category_url(category: str) -> str:
+    slug = CATEGORY_SLUGS.get((category or "").strip())
+    if slug:
+        return f"/category/{slug}.html"
+    return f"/category.html?cat={quote(category or '')}"
 HASH_MARKER_RE = re.compile(
     r"<!--\s*content_hash:\s*([0-9a-f]+(?:-hub)?)(?:\s+template_v:(\d+))?\s*-->"
 )
@@ -133,7 +152,7 @@ def _build_breadcrumb_ld(article: dict) -> str:
         items.append({
             "@type": "ListItem", "position": 2,
             "name": category,
-            "item": f"{SITE_URL}/category.html?cat={quote(category)}",
+            "item": f"{SITE_URL}{_category_url(category)}",
         })
     items.append({
         "@type": "ListItem",
@@ -698,7 +717,7 @@ footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:
 <a class="logo-wrap" href="/"><div class="logo-en"><span>THE</span><img class="logo-mark" src="/assets/logo-mark.png" alt=""><span>WATCHER</span></div><div class="logo-ja">ザ・ウォッチャー</div></a>
 </header>
 <div class="page-wrap">
-<div class="breadcrumb"><a href="/">ホーム</a><span class="breadcrumb-sep">›</span><a href="/category.html?cat={quote(category)}">{_esc(category)}</a><span class="breadcrumb-sep">›</span><span class="breadcrumb-current">{_esc(raw_title)}</span></div>
+<div class="breadcrumb"><a href="/">ホーム</a><span class="breadcrumb-sep">›</span><a href="{_category_url(category)}">{_esc(category)}</a><span class="breadcrumb-sep">›</span><span class="breadcrumb-current">{_esc(raw_title)}</span></div>
 {hero}
 <div class="ad-slot"><div class="ad-inner"><span>ADVERTISEMENT</span></div></div>
 <div class="article-wrap">
