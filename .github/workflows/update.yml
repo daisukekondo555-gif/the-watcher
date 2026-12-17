@@ -98,6 +98,7 @@ jobs:
 
       # ── Step 3: GA4 アクセスランキングを ranking.json に保存 ─────────────
       - name: Fetch GA4 ranking
+        continue-on-error: true
         env:
           GA_SERVICE_ACCOUNT_JSON: ${{ secrets.GA_SERVICE_ACCOUNT_JSON }}
         run: python src/ga4_ranking.py
