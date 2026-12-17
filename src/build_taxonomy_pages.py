@@ -25,7 +25,8 @@ SITE_URL = "https://thewatcherjp.com"
 SITE_NAME = "THE WATCHER"
 GA_ID = "G-SWZML504ND"
 ADSENSE_CLIENT = "ca-pub-8582205342495931"
-TEMPLATE_VERSION = "1"
+TEMPLATE_VERSION = "2"
+DEFAULT_OGP_IMAGE = f"{SITE_URL}/assets/logo-mark.png"
 MAX_ARTICLES = 100
 MIN_TAG_ARTICLES = 3
 HASH_PLACEHOLDER = "__TAXONOMY_HASH__"
@@ -52,31 +53,36 @@ for _slug, _ja, _en, _desc in CATEGORIES:
     CATEGORY_SLUGS[_en.lower()] = _slug
 
 CSS = """
-*{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#eee;font-family:'Noto Sans JP',sans-serif;line-height:1.7}
+:root{--navy:#0f1f38;--navy2:#1a3254;--gold:#c8a830;--gold2:#a8891f;--ink:#1a1a1a;--mut:#666;--line:#e8e4d8}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:'Noto Sans JP',sans-serif;line-height:1.7}
 a{color:inherit;text-decoration:none}
-.site-header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.95);border-bottom:1px solid #222}
-.header-inner{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
-.logo{font-family:Oswald,sans-serif;font-size:24px;font-weight:700;letter-spacing:.08em}.logo span{color:#00e5ff}
-.site-nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}.site-nav a:hover{color:#00e5ff}
-main{max-width:1100px;margin:0 auto;padding:36px 20px 64px}
-.breadcrumb{font-size:13px;color:#999;margin-bottom:24px}.breadcrumb a:hover{color:#00e5ff}
-.page-head{border-bottom:2px solid #00e5ff;padding-bottom:20px;margin-bottom:32px}
-.page-head .en{font-family:Oswald,sans-serif;color:#00e5ff;letter-spacing:.3em;font-size:13px;margin:0}
-.page-head h1{font-size:36px;margin:6px 0 8px;line-height:1.3}
-.page-head .desc{color:#bbb;margin:0}.page-head .count{color:#888;font-size:14px;margin:10px 0 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
-.card{background:#141414;border:1px solid #222;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s}
-.card:hover{border-color:#00e5ff}
-.card .thumb{aspect-ratio:16/9;background:#1c1c1c;overflow:hidden}.card .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.card .body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card .meta{font-size:12px;color:#888;display:flex;gap:12px}.card .meta .cat{color:#00e5ff}
-.card h2{font-size:17px;line-height:1.5;margin:0}
-.card .excerpt{font-size:14px;color:#aaa;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.empty{color:#999;padding:48px 0;text-align:center}
-.site-footer{border-top:1px solid #222;padding:32px 20px;text-align:center;color:#888;font-size:13px}
-.site-footer nav{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
-.site-footer a:hover{color:#00e5ff}
-@media(max-width:640px){.page-head h1{font-size:28px}.header-inner{gap:14px}}
+.site-header{background:var(--navy);color:#fff}
+.header-inner{max-width:1100px;margin:0 auto;padding:18px 20px 14px;display:flex;align-items:center;gap:32px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:.12em;line-height:1}
+.logo img{height:34px;width:auto}.logo span{color:var(--gold)}
+.site-nav{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;font-weight:500}.site-nav a{padding-bottom:2px;border-bottom:2px solid transparent}.site-nav a:hover{color:var(--gold);border-color:var(--gold)}
+main{max-width:1100px;margin:0 auto;padding:36px 20px 72px}
+.breadcrumb{font-size:13px;color:var(--mut);margin-bottom:28px}.breadcrumb a:hover{color:var(--gold2)}
+.page-head{border-bottom:3px solid var(--navy);padding-bottom:20px;margin-bottom:34px}
+.page-head .en{font-family:'Bebas Neue',sans-serif;color:var(--gold2);letter-spacing:.35em;font-size:15px;margin:0}
+.page-head h1{font-family:'Noto Serif JP',serif;font-size:38px;margin:6px 0 10px;line-height:1.3;color:var(--navy)}
+.page-head .desc{color:#444;margin:0;max-width:760px}.page-head .count{color:var(--mut);font-size:14px;margin:12px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px 24px}
+.card{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 8px 24px rgba(15,31,56,.14);transform:translateY(-2px)}
+.card .thumb{aspect-ratio:16/9;background:linear-gradient(135deg,var(--navy),var(--navy2));overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .meta{font-size:12px;color:var(--mut);display:flex;gap:12px;align-items:center}
+.card .meta .cat{color:var(--gold2);font-weight:700}
+.card h2{font-family:'Noto Serif JP',serif;font-size:18px;line-height:1.55;margin:0}
+.card:hover h2{color:var(--navy2)}
+.card .excerpt{font-size:14px;color:#555;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.empty{color:var(--mut);padding:56px 0;text-align:center}
+.site-footer{background:var(--navy);color:#cfd8e6;padding:36px 20px;text-align:center;font-size:13px}
+.site-footer nav{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+.site-footer a:hover{color:var(--gold)}
+@media(max-width:640px){.page-head h1{font-size:30px}.header-inner{gap:14px}.logo{font-size:26px}}
 """
 
 
@@ -116,6 +122,16 @@ def thumbnail(article: dict) -> str:
     return ""
 
 
+def proxy_img(url: str, w: int = 640) -> str:
+    """外部画像をプロキシ経由にする (build_share_pages.py と同じ方式)。"""
+    if not url or not url.startswith("http") or "thewatcherjp.com" in url:
+        return url
+    if "allhiphop.com" in url:
+        stripped = url.split("://", 1)[-1]
+        return f"https://i0.wp.com/{stripped}?w={w}&ssl=1"
+    return f"https://images.weserv.nl/?url={quote(url, safe='')}&w={w}&output=webp"
+
+
 def article_url(article: dict) -> str:
     return f"/articles/{quote(str(article.get('id')), safe='-_.')}.html"
 
@@ -139,7 +155,7 @@ def category_slug(article: dict) -> str:
 def extract_tags(article: dict) -> list[str]:
     raw = article.get("hashtags") or article.get("tags") or article.get("tag") or []
     if isinstance(raw, str):
-        parts = re.split(r"[\s,、]+", raw)
+        parts = [p for p in re.split(r"[\s,、]+", raw) if p.startswith("#")]
     elif isinstance(raw, (list, tuple)):
         parts = [str(p) for p in raw]
     else:
@@ -196,7 +212,7 @@ def nav_html() -> str:
 def card_html(article: dict) -> str:
     thumb = thumbnail(article)
     thumb_html = (
-        f'<div class="thumb"><img src="{esc(thumb)}" alt="{esc(article.get("title"))}" loading="lazy"></div>'
+        f'<div class="thumb"><img src="{esc(proxy_img(thumb))}" alt="{esc(article.get("title"))}" loading="lazy"></div>'
         if thumb else '<div class="thumb"></div>'
     )
     slug = category_slug(article)
@@ -222,7 +238,7 @@ def render_page(kind: str, slug: str, label: str, en_label: str,
         page_title = f"#{label} の記事一覧 | {SITE_NAME}"
         heading = f"#{label}"
     shown = articles[:MAX_ARTICLES]
-    og_image = next((thumbnail(a) for a in shown if thumbnail(a)), "")
+    og_image = next((thumbnail(a) for a in shown if thumbnail(a)), DEFAULT_OGP_IMAGE)
     og_image_html = f'<meta property="og:image" content="{esc(og_image)}">\n' if og_image else ""
     twitter_card = "summary_large_image" if og_image else "summary"
     json_ld = {
@@ -272,6 +288,8 @@ def render_page(kind: str, slug: str, label: str, en_label: str,
 <meta name="description" content="{esc(description)}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{esc(canonical)}">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<meta property="og:locale" content="ja_JP">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="{esc(page_title)}">
@@ -285,12 +303,12 @@ def render_page(kind: str, slug: str, label: str, en_label: str,
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA_ID}');</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style>
 </head>
 <body>
 <header class="site-header"><div class="header-inner">
-<a class="logo" href="/">THE <span>WATCHER</span></a>
+<a class="logo" href="/"><img src="/assets/logo-mark.png" alt="">THE <span>WATCHER</span></a>
 <nav class="site-nav">{nav_html()}</nav>
 </div></header>
 <main>
