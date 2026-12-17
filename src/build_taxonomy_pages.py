@@ -43,7 +43,7 @@ CATEGORIES = [
     ("fashion", "ファッション", "FASHION", "スニーカー、ブランド、スタイルなどヒップホップ・ファッションの記事の一覧です。"),
 ]
 # 既存ナビの並び (ニュース / リリース / ライブ / ビーフ / ビジネス)
-NAV_SLUGS = ["news", "release", "live", "beef", "business"]
+NAV_SLUGS = ["news", "business", "beef", "release", "live"]
 
 # articles.json の category 値 (日本語) と slug / 英語表記の両方を受け付ける
 CATEGORY_SLUGS: dict[str, str] = {}
@@ -203,7 +203,7 @@ def collect_tags(articles: list[dict]) -> dict[str, dict]:
 
 def nav_html() -> str:
     by_slug = {slug: ja for slug, ja, _en, _desc in CATEGORIES}
-    links = [f'<a href="/category/{slug}.html">{esc(by_slug[slug])}</a>' for slug in NAV_SLUGS]
+    links = ['<a href="/">ALL</a>'] + [f'<a href="/category/{slug}.html">{esc(by_slug[slug])}</a>' for slug in NAV_SLUGS]
     links.append('<a href="/watch/">WATCH</a>')
     links.append('<a href="/search.html">検索</a>')
     return "".join(links)
