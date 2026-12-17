@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/439913ba47ba813aa88af87d8032db98.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:36:00+00:00</news:publication_date>
+      <news:title>ロサンゼルスと中国で活躍するプロデューサー、パラシュ・デシュパンデの軌跡</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/439913ba47ba814b96b3de58c203e910.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:15:00+00:00</news:publication_date>
+      <news:title>フレド・バング、YNW・メリーの裁判での証言拒否をめぐり判断を仰ぐ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/439913ba47ba81d3b77cc19d7c264ac0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:45:00+00:00</news:publication_date>
+      <news:title>ドージャ・キャットの「Tour Ma Vie」、17公演で2100万ドルの興行収入を記録</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/439913ba47ba818b96ebdffb8e0f5693.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:16:00+00:00</news:publication_date>
+      <news:title>50 Cent、最新の偉業達成を経てEminemの新アルバムは「やばい」と絶賛</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/439913ba47ba811eb27fda8542bcb1c6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:45:00+00:00</news:publication_date>
+      <news:title>P-Valley シーズン3サウンドトラック：劇中で使用されたヒップホップ楽曲まとめ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/439913ba47ba819cbde1c5dd07ae0533.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:55:00+00:00</news:publication_date>
+      <news:title>ブルーフェイス、2022年のストリップクラブ銃撃戦で7万5千ドルの支払命令を受ける</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/439913ba47ba811b92e9ce9f12d613a6.html</loc>
     <news:news>
       <news:publication>
@@ -736,17 +802,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T03:00:00+00:00</news:publication_date>
       <news:title>カーディ・Bの影響で韓国のツナ輸出が2026年に過去最高を記録</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/437913ba47ba81e4b268deddf40ab074.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:00:00+00:00</news:publication_date>
-      <news:title>スヌープ・ドッグ、母校ロングビーチ・ポリ高校の州王座獲得でチャンピオンリングを自腹で贈ることに</news:title>
     </news:news>
   </url>
 </urlset>

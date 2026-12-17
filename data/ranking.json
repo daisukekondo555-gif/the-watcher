@@ -1,64 +1,83 @@
 {
   "weekly": [
     {
-      "path": "/article.html?id=435913ba47ba813d83f4d0ab72c184f7",
+      "path": "/articles/435913ba47ba813d83f4d0ab72c184f7.html",
+      "pageviews": 6
+    },
+    {
+      "path": "/articles/435913ba47ba81d3b1b1dfab1ea6da3e.html",
+      "pageviews": 6
+    },
+    {
+      "path": "/articles/435913ba47ba81c3b935c6c88bb57254.html",
       "pageviews": 5
     },
     {
-      "path": "/article.html?id=435913ba47ba81d3b1b1dfab1ea6da3e",
+      "path": "/articles/435913ba47ba816bad33cf4c1f96d0f7.html",
       "pageviews": 5
     },
     {
-      "path": "/article.html?id=435913ba47ba819f923ce999976286b9",
-      "pageviews": 3
-    },
-    {
-      "path": "/article.html?id=435913ba47ba81c3b935c6c88bb57254",
-      "pageviews": 3
-    },
-    {
-      "path": "/article.html?id=435913ba47ba8136b7a4ff6b07133c48",
-      "pageviews": 2
+      "path": "/articles/435913ba47ba819f923ce999976286b9.html",
+      "pageviews": 4
     }
   ],
   "by_category": {
     "ニュース": [
       {
-        "path": "/article.html?id=435913ba47ba813d83f4d0ab72c184f7",
+        "path": "/articles/435913ba47ba813d83f4d0ab72c184f7.html",
+        "pageviews": 6
+      },
+      {
+        "path": "/articles/435913ba47ba81d3b1b1dfab1ea6da3e.html",
+        "pageviews": 6
+      },
+      {
+        "path": "/articles/435913ba47ba81c3b935c6c88bb57254.html",
         "pageviews": 5
       },
       {
-        "path": "/article.html?id=435913ba47ba81d3b1b1dfab1ea6da3e",
+        "path": "/articles/435913ba47ba816bad33cf4c1f96d0f7.html",
         "pageviews": 5
       },
       {
-        "path": "/article.html?id=435913ba47ba819f923ce999976286b9",
-        "pageviews": 3
-      },
-      {
-        "path": "/article.html?id=435913ba47ba81c3b935c6c88bb57254",
-        "pageviews": 3
-      },
-      {
-        "path": "/article.html?id=38d913ba47ba813b9248d3ea4ceeddf6",
-        "pageviews": 1
+        "path": "/articles/435913ba47ba819f923ce999976286b9.html",
+        "pageviews": 4
       }
     ],
     "リリース": [
       {
-        "path": "/article.html?id=435913ba47ba819ca9d7c996365d66fe",
+        "path": "/articles/435913ba47ba819ca9d7c996365d66fe.html",
         "pageviews": 1
       }
     ],
     "ビーフ": [
       {
-        "path": "/article.html?id=389913ba47ba814d8cfdd80b28480f34",
+        "path": "/articles/389913ba47ba814d8cfdd80b28480f34.html",
         "pageviews": 1
       }
     ],
-    "ライブ": [],
-    "チャート": [],
-    "ビジネス": []
+    "ライブ": [
+      {
+        "path": "/articles/435913ba47ba814aa397ced096ee93d7.html",
+        "pageviews": 1
+      }
+    ],
+    "チャート": [
+      {
+        "path": "/articles/437913ba47ba814385c8ce31f8fa812f.html",
+        "pageviews": 2
+      },
+      {
+        "path": "/articles/437913ba47ba81bf94a2d93b185ab6e3.html",
+        "pageviews": 1
+      }
+    ],
+    "ビジネス": [
+      {
+        "path": "/articles/438913ba47ba8187a18dcf4744334906.html",
+        "pageviews": 1
+      }
+    ]
   },
-  "updated_at": "2026-12-16T02:53:31"
+  "updated_at": "2026-12-17T02:13:16"
 }
