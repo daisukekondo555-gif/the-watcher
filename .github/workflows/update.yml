@@ -109,6 +109,10 @@ jobs:
       - name: Build OGP share pages (differential)
         run: python src/build_share_pages.py
 
+      # Step 4.5: category/tag static pages (differential)
+      - name: Build taxonomy pages (category/tag static pages)
+        run: python src/build_taxonomy_pages.py
+
       # ── Step 5: IndexNow で新規記事 URL を検索エンジンに即時通知 ────────
       # git push の直前に実行し、data/indexnow_sent.json を git add data/ で
       # 永続化する。エラー時もコミット・プッシュに影響しない (continue-on-error)。
@@ -130,7 +134,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ articles/ assets/sns/ sitemap.xml sitemap-news.xml 3490238cb3a04943932db648a6af084e.txt
+          git add data/ articles/ category/ tag/ assets/sns/ sitemap.xml sitemap-news.xml 3490238cb3a04943932db648a6af084e.txt
           git diff --staged --quiet || git commit -m "chore: update articles.json [skip ci]"
           git push
 
