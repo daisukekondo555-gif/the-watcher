@@ -280,7 +280,7 @@ def generate_sitemap(articles: list[dict], site_url: str) -> None:
     for article in articles:
         raw_tags = article.get("hashtags") or article.get("tags") or []
         if isinstance(raw_tags, str):
-            raw_tags = raw_tags.replace(",", " ").replace("、", " ").split()
+            raw_tags = [t for t in raw_tags.replace(",", " ").replace("、", " ").split() if t.startswith("#")]
         seen_slugs: set[str] = set()
         for raw_tag in raw_tags:
             chars = []
