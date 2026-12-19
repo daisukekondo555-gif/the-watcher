@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/43b913ba47ba81c78684da260180bc48.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T21:00:00+00:00</news:publication_date>
+      <news:title>エア ジョーダン 1 ミッド「プラウラー」が突如発売</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/43b913ba47ba81dc8421ec90c00a36ae.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:12:00+00:00</news:publication_date>
+      <news:title>ヒップホップの歴史：スヌープ・ドッグがアルバム『Tha Last Meal』をリリース</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/43b913ba47ba81f2a123cb97f7687ff4.html</loc>
     <news:news>
       <news:publication>
@@ -428,226 +450,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T23:00:00+00:00</news:publication_date>
       <news:title>メーガン・ザ・スタリオンの水着モデル、ロック・ナエション訴訟の継続を求めて闘う</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba81e68c0ccc988724f68b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:00:00+00:00</news:publication_date>
-      <news:title>YNWメルリーの裁判期日が維持、ヤング・サグが公判に出席</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba81ef822ad6d67fae2b44.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:52:00+00:00</news:publication_date>
-      <news:title>フューチャーがドレイクのクリスマス配信に登場し、ファンが大歓喜</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba81c38020c556c1ef943d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:18:00+00:00</news:publication_date>
-      <news:title>ブランディ、南アフリカ公演での大混乱とファンからの猛反発を受けて謝罪</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba8132a968c8c4ed5d1fb2.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:54:00+00:00</news:publication_date>
-      <news:title>2026年スポーツ界を揺るがした歴史的瞬間とトピック10選</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81d196e6d127a172b8f5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:30:00+00:00</news:publication_date>
-      <news:title>ミシェル・オバマ、娘たちとの会話でバイブレーターについて学ぶ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81c5a738eef41409660e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:40:00+00:00</news:publication_date>
-      <news:title>ジョエル・エンビード、トロントの人身売買訴訟への関与を強く否定</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba819cafa5e4e3f6c984dd.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:14:00+00:00</news:publication_date>
-      <news:title>アイス・スパイス、次作アルバムの噂を流した「業界インサイダー」に反論</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81368776dce79b1344b5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T20:00:00+00:00</news:publication_date>
-      <news:title>リル・ウェインの出演契約巡る人種差別訴訟、裁判所が棄却申し立てを却下</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81788973d1e98495bf51.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T20:00:00+00:00</news:publication_date>
-      <news:title>ヤング・サグ、NasよりJAY-Zになりたい理由を語る</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81258e05ee1507ace8b4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:30:00+00:00</news:publication_date>
-      <news:title>YFNルッチがリル・ベイビーのチームを破りユースフットボールで優勝</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81298b67effb29b78b82.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:19:00+00:00</news:publication_date>
-      <news:title>ディディの刑務所でのクリスマス・メニューが明らかに</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba813bbfd7c0c355960598.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:31:00+00:00</news:publication_date>
-      <news:title>バスタ・ライムスが発見したJ・ディラとディアンジェロの未発表曲をめぐる真相</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81f28dead96b71c0e930.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:17:00+00:00</news:publication_date>
-      <news:title>エイフェックス・ツインの公認伝記が来年発売決定</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81c19a9dcffb74820e8d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:26:00+00:00</news:publication_date>
-      <news:title>HBCUの学生が喜ぶホリデーギフトのアイデア</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba818094b0c3e8173f0763.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T15:22:00+00:00</news:publication_date>
-      <news:title>ビッグ30、音楽活動再開のため自宅軟禁の緩和と外出禁止令を裁判所に要請</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81b49e32c4f7e544815e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T15:20:00+00:00</news:publication_date>
-      <news:title>ビヨンセがスーパーボウルのハーフタイムショーでJAY-Zと共演か</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba817da07af31f23793c20.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T13:03:00+00:00</news:publication_date>
-      <news:title>ドレイク、困難な2026年を過ごしたファンへモチベーションのメッセージを贈る</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81a3815accdeb6c2ea10.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:56:00+00:00</news:publication_date>
-      <news:title>LLクールJ、成功の裏側を描くBETのドキュメンタリー『Blessed』でホストを務める</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba813094bcec49aca7289a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:52:00+00:00</news:publication_date>
-      <news:title>クイーン・ラティファ、2027年のアメリカン・ミュージック・アワードで司会に復帰</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/439913ba47ba81a38d1ef6fdfc3eb8a6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:20:00+00:00</news:publication_date>
-      <news:title>50セントとリーボックがGユニットG6スニーカーのホリデーモデルを発表</news:title>
     </news:news>
   </url>
 </urlset>

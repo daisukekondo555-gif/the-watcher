@@ -50,12 +50,7 @@
         "pageviews": 1
       }
     ],
-    "ビーフ": [
-      {
-        "path": "/articles/389913ba47ba814d8cfdd80b28480f34.html",
-        "pageviews": 1
-      }
-    ],
+    "ビーフ": [],
     "ライブ": [
       {
         "path": "/articles/435913ba47ba814aa397ced096ee93d7.html",
@@ -79,5 +74,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-19T11:49:31"
+  "updated_at": "2026-12-19T22:36:25"
 }
