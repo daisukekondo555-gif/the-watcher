@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-19T02:50:47.172547+00:00",
-  "total": 6015,
+  "generated_at": "2026-12-19T11:49:30.580185+00:00",
+  "total": 6017,
   "videos": [
+    {
+      "id": "RlGEH-6cp6s",
+      "title": "Joe Budden's BRUTALLY HONEST Avengers: Doomsday Review (SPOILERS)",
+      "channel_name": "Joe Budden TV",
+      "category": "PODCASTS",
+      "published_at": "2026-12-19T10:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/RlGEH-6cp6s/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "mFcinukluE8",
+      "title": "OTR Rewind: The Kanii Freestyle",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-19T04:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/mFcinukluE8/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "Vlagw05LTZA",
       "title": "GVLLI3 \"GIMME BRAIN AGAIN\" | On The Radar Performance",
@@ -55199,16 +55223,16 @@
       ],
       "related_articles": [
         {
+          "id": "43b913ba47ba81e0ad2fc9c93007cc8a",
+          "title": "サンノゼ・シャークス、6ix9ineをロッカールームへ招待したことを謝罪"
+        },
+        {
           "id": "437913ba47ba81338bd4f2439da2a342",
           "title": "2026年ワースト・ラップ・ソング5選"
         },
         {
           "id": "372913ba47ba81c1a95dfd0a6de0a023",
           "title": "6ix9ine、Top5を“Drake D*ck Rider”以外に何も成し得ずと非難"
-        },
-        {
-          "id": "36a913ba47ba819db90cfb682ff850ba",
-          "title": "6ix9ine、Adin Rossへ“クリス・ブラウンから女の子を遠ざけろ”と発言 ブランドリスクイベントで"
         }
       ]
     },
