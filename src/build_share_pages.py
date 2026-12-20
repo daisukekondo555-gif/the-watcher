@@ -799,9 +799,12 @@ def _update_index_static_links(articles: list[dict], max_items: int = 20) -> Non
         )
     block = (
         "<!-- STATIC_LATEST_START -->\n"
-        '<nav aria-label="最新記事" style="position:absolute;width:1px;height:1px;'
-        'overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">'
-        f"<ul>{''.join(items)}</ul></nav>\n"
+        '<details style="margin:1em auto;max-width:70rem;padding:0 1rem"><summary>特集・カテゴリ・最新記事</summary>'
+        '<nav aria-label="記事案内"><h2>編集部の特集</h2><a href="/topics/jay-z/">JAY-Z 入門</a><ul>'
+        + ''.join(f'<li><a href="/articles/{aid}.html">{_esc(reason)}</a></li>' for aid, reason in TOPIC_HUBS[0]["articles"][:3])
+        + '</ul><h2>カテゴリ</h2><ul>'
+        + ''.join(f'<li><a href="/category/{slug}.html">{label}</a></li>' for label, slug in CATEGORY_SLUGS.items())
+        + f"</ul><h2>最新記事</h2><ul>{''.join(items)}</ul></nav></details>\n"
         "<!-- STATIC_LATEST_END -->"
     )
     html_text = index_path.read_text(encoding="utf-8")
