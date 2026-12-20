@@ -280,6 +280,14 @@ def render_page(kind: str, slug: str, label: str, en_label: str,
     json_ld_text = json.dumps(json_ld, ensure_ascii=False).replace("</", "<\\/")
     cards = "\n".join(card_html(a) for a in shown)
     listing = f'<div class="grid">\n{cards}\n</div>' if shown else '<p class="empty">記事はまだありません。</p>'
+    if kind == "category":
+        older = [a for a in articles[MAX_ARTICLES:] if not a.get("_noindex")]
+        months = defaultdict(list)
+        for a in older:
+            months[article_date(a)[:7]].append(a)
+        for month, entries in months.items():
+            links = ''.join(f'<li><a href="{esc(article_url(a))}">{esc(a["title"])}</a></li>' for a in entries)
+            listing += f'<details><summary>{esc(month)} の過去記事（{len(entries)}件）</summary><ul>{links}</ul></details>'
     count_note = f"全{total}件" + (f"（最新{len(shown)}件を表示）" if total > len(shown) else "")
     content = f"""<!DOCTYPE html>
 <!-- taxonomy-hash:{HASH_PLACEHOLDER} -->
@@ -365,6 +373,13 @@ def prune(directory: Path, expected: set[str]) -> int:
 
 def main() -> None:
     articles = load_articles()
+    if __package__:
+        from .build_share_pages import excluded_archive
+    else:
+        from build_share_pages import excluded_archive
+    excluded = excluded_archive(articles)
+    for article in articles:
+        article["_noindex"] = article["id"] in excluded
     stats: Counter = Counter()
 
     by_category: dict[str, list[dict]] = defaultdict(list)
@@ -388,6 +403,10 @@ def main() -> None:
             continue
         name = entry["name"]
         description = f"「{name}」に関するヒップホップ記事を新しい順に紹介します。"
+        if len(items) >= INDEX_TAG_ARTICLES:
+            cats = Counter(str(a.get("category") or "") for a in items if a.get("category"))
+            themes = "・".join(cat for cat, _ in cats.most_common(2))
+            description += f" 掲載期間は{date_label(items[-1])}〜{date_label(items[0])}。主な分類は{themes}です。" if themes else ""
         content = render_page("tag", slug, name, "TAG", description, items, len(items))
         stats[write_page(TAG_DIR / f"{slug}.html", content)] += 1
         expected_tags.add(f"{slug}.html")
