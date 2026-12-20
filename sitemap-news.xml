@@ -332,17 +332,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba81c2ba03cc6b9d04c540.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:29:00+00:00</news:publication_date>
-      <news:title>大学不合格を隠すため黒人による暴行を捏造した男が逮捕</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/43a913ba47ba813d92a3fafbb1a528a7.html</loc>
     <news:news>
       <news:publication>
@@ -428,39 +417,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T15:02:00+00:00</news:publication_date>
       <news:title>キース・リーが明かす、バイラル名声を現実のインパクトに変えた方法</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba819cad79cd0d16b80d1a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:00:00+00:00</news:publication_date>
-      <news:title>マックルモア、Kneecapの2026年ツアーファイナルであるダブリン公演にサプライズ出演</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba8189939eeb697a061984.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T05:30:00+00:00</news:publication_date>
-      <news:title>ビッグ・ショーンとアッシャーが若手クリエイター支援へ500万ドルを拠出</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba8101a916cbf139ec89e1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T04:13:00+00:00</news:publication_date>
-      <news:title>ドン・キッドマンのアルバムがビルボードでチャートイン</news:title>
     </news:news>
   </url>
 </urlset>
