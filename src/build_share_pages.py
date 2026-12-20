@@ -37,6 +37,11 @@ import sys
 from pathlib import Path
 from urllib.parse import quote, urlencode
 
+if __package__:
+    from .build_taxonomy_pages import MIN_TAG_ARTICLES, collect_tags, slugify_tag
+else:
+    from build_taxonomy_pages import MIN_TAG_ARTICLES, collect_tags, slugify_tag
+
 logger = logging.getLogger(__name__)
 logging.basicConfig(
     level=logging.INFO,
@@ -55,7 +60,7 @@ DEFAULT_OGP_IMAGE = f"{SITE_URL}/assets/logo-mark.png"
 LOGO_URL = f"{SITE_URL}/assets/logo-mark.png"
 DESC_MAX_LEN = 120
 
-TEMPLATE_VERSION = 8
+TEMPLATE_VERSION = 9
 
 # カテゴリ静的ページ (category/<slug>.html) への対応表
 CATEGORY_SLUGS = {
@@ -203,13 +208,12 @@ def _build_json_ld(article: dict) -> str:
     return json.dumps(ld, ensure_ascii=False, separators=(",", ":"))
 
 
-def _build_hashtag_links(hashtags: str) -> str:
-    tags = [t.strip() for t in (hashtags or "").split() if t.startswith("#")]
-    if not tags:
-        return _esc(hashtags or "")
+def _build_hashtag_links(hashtags: str, static_tags: set[str]) -> str:
+    tags = [t for t in (hashtags or "").split() if t.startswith("#")]
     return " ".join(
-        f'<a href="/tag.html?tag={quote(t)}">{_esc(t)}</a>' for t in tags
-    )
+        f'<a href="/tag/{quote(slug)}.html">{_esc(t)}</a>'
+        if (slug := slugify_tag(t)) in static_tags else _esc(t) for t in tags
+    ) if tags else _esc(hashtags or "")
 
 
 def _build_share_buttons(title: str, article_id: str) -> str:
@@ -574,7 +578,7 @@ def _build_topic_hubs(articles: list[dict]) -> None:
 
 # ── Main template ────────────────────────────────────────────────────────
 
-def _render_article_page(article: dict, articles: list[dict], idx: int, related_map: dict | None = None) -> str:
+def _render_article_page(article: dict, articles: list[dict], idx: int, related_map: dict | None, static_tags: set[str]) -> str:
     aid = article["id"]
     raw_title = article.get("title", SITE_NAME)
     full_title = f"{raw_title} — {SITE_NAME}"
@@ -588,6 +592,9 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
     hashtags = article.get("hashtags", "")
     content_hash = article.get("content_hash", "")
     hub = HUB_BY_ARTICLE.get(aid)
+    if content_hash:
+        links = _build_hashtag_links(hashtags, static_tags)
+        content_hash = hashlib.sha256((content_hash + links).encode()).hexdigest()
     marker_hash = content_hash + "-hub" if hub and content_hash else content_hash
     hub_backlink = (
         f'<div class="hub-backlink"><a href="/topics/{hub["slug"]}/">{_esc(hub["backlink_text"])} →</a></div>'
@@ -621,7 +628,7 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
         hero = '<div class="article-hero-placeholder">THE WATCHER</div>'
 
     body_html = f'<div class="article-text">{_esc(summary)}</div>' if summary else ""
-    hashtag_html = f'<div class="article-hashtags">{_build_hashtag_links(hashtags)}</div>' if hashtags else ""
+    hashtag_html = f'<div class="article-hashtags">{_build_hashtag_links(hashtags, static_tags)}</div>' if hashtags else ""
 
     return f"""<!doctype html>
 <!-- content_hash: {marker_hash} template_v:{TEMPLATE_VERSION} -->
@@ -821,6 +828,7 @@ def build() -> dict:
 
     OUTPUT_DIR.mkdir(exist_ok=True)
 
+    static_tags = {k for k, v in collect_tags(articles).items() if len(v["articles"]) >= MIN_TAG_ARTICLES}
     related_map = _related_map(articles)
     _update_index_static_links(articles)
     _build_topic_hubs(articles)
@@ -835,6 +843,9 @@ def build() -> dict:
         valid_ids.add(aid)
 
         current_hash = article.get("content_hash", "")
+        if current_hash:
+            links = _build_hashtag_links(article.get("hashtags", ""), static_tags)
+            current_hash = hashlib.sha256((current_hash + links).encode()).hexdigest()
         if aid in HUB_ARTICLE_IDS and current_hash:
             current_hash += "-hub"
         out_path = OUTPUT_DIR / f"{aid}.html"
@@ -850,7 +861,7 @@ def build() -> dict:
             continue
 
         out_path.write_text(
-            _render_article_page(article, articles, idx, related_map), encoding="utf-8"
+            _render_article_page(article, articles, idx, related_map, static_tags), encoding="utf-8"
         )
         generated += 1
 
