@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-19T22:36:24.325074+00:00",
-  "total": 6038,
+  "generated_at": "2026-12-20T04:11:03.096827+00:00",
+  "total": 6041,
   "videos": [
+    {
+      "id": "8Vper3ZcmMY",
+      "title": "Ciza | On The Radar DJ Set",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-20T01:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/8Vper3ZcmMY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "ueoUUtslXbY",
+      "title": "PHILLY VS SEA | GILLIE ON SPORTS",
+      "channel_name": "Million Dollaz Worth of Game",
+      "category": "PODCASTS",
+      "published_at": "2026-12-20T00:55:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/ueoUUtslXbY/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "ApQX7GpGk0A",
+      "title": "We are live TOMORROW 7PM EST with the OTR Staff! Submit your music to OTRISLIVE.COM",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-20T00:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/ApQX7GpGk0A/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "S3-gNcSl8vE",
       "title": "PHILLY VS SEA | GILLIE ON SPORTS",
@@ -9565,16 +9601,16 @@
       ],
       "related_articles": [
         {
+          "id": "43c913ba47ba817ebeeef154d9e57317",
+          "title": "DMXの父親、フィラデルフィアでの夜遊びについて語る"
+        },
+        {
           "id": "43a913ba47ba812793f5f00271fd6220",
           "title": "ヒップホップのアイコン、DMXの誕生日を祝して名曲トップ10を発表"
         },
         {
           "id": "435913ba47ba81c3b935c6c88bb57254",
           "title": "マイク・タイソン、ハトのライブ配信に関する訴訟で勝訴"
-        },
-        {
-          "id": "385913ba47ba8198b96ee3b76ec75882",
-          "title": "Swizz Beatz、DMXの“Party Up”未払いロイヤリティ巡りノースカロライナの夜’クラブ”を提訴"
         }
       ]
     },
@@ -20931,16 +20967,16 @@
       ],
       "related_articles": [
         {
+          "id": "43c913ba47ba817ebeeef154d9e57317",
+          "title": "DMXの父親、フィラデルフィアでの夜遊びについて語る"
+        },
+        {
           "id": "43a913ba47ba815292f2c723202e9d28",
           "title": "ヤング・サグ、JAY-ZとNasならJAY-Zになりたいと語る"
         },
         {
           "id": "43a913ba47ba812793f5f00271fd6220",
           "title": "ヒップホップのアイコン、DMXの誕生日を祝して名曲トップ10を発表"
-        },
-        {
-          "id": "43a913ba47ba8109bd8efdafca079707",
-          "title": "メーガン・ザ・スタリオンの水着モデル、ロック・ナエション訴訟の継続を求めて闘う"
         }
       ]
     },
@@ -24906,16 +24942,16 @@
       ],
       "related_articles": [
         {
+          "id": "43c913ba47ba817ebeeef154d9e57317",
+          "title": "DMXの父親、フィラデルフィアでの夜遊びについて語る"
+        },
+        {
           "id": "43a913ba47ba812793f5f00271fd6220",
           "title": "ヒップホップのアイコン、DMXの誕生日を祝して名曲トップ10を発表"
         },
         {
           "id": "435913ba47ba81c3b935c6c88bb57254",
           "title": "マイク・タイソン、ハトのライブ配信に関する訴訟で勝訴"
-        },
-        {
-          "id": "385913ba47ba8198b96ee3b76ec75882",
-          "title": "Swizz Beatz、DMXの“Party Up”未払いロイヤリティ巡りノースカロライナの夜’クラブ”を提訴"
         }
       ]
     },
@@ -73151,16 +73187,16 @@
       ],
       "related_articles": [
         {
+          "id": "43c913ba47ba817ebeeef154d9e57317",
+          "title": "DMXの父親、フィラデルフィアでの夜遊びについて語る"
+        },
+        {
           "id": "43a913ba47ba812793f5f00271fd6220",
           "title": "ヒップホップのアイコン、DMXの誕生日を祝して名曲トップ10を発表"
         },
         {
           "id": "435913ba47ba81c3b935c6c88bb57254",
           "title": "マイク・タイソン、ハトのライブ配信に関する訴訟で勝訴"
-        },
-        {
-          "id": "385913ba47ba8198b96ee3b76ec75882",
-          "title": "Swizz Beatz、DMXの“Party Up”未払いロイヤリティ巡りノースカロライナの夜’クラブ”を提訴"
         }
       ]
     },
