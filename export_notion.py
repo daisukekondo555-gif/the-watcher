@@ -275,28 +275,12 @@ def generate_sitemap(articles: list[dict], site_url: str) -> None:
         lines.append(
             f'  <url><loc>{cat_url}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>'
         )
-# タグ (記事3件以上の静的ページのみ。slug化は build_taxonomy_pages.py と同じ規則)
-    tag_articles: dict[str, dict[str, dict]] = {}
-    for article in articles:
-        raw_tags = article.get("hashtags") or article.get("tags") or []
-        if isinstance(raw_tags, str):
-            raw_tags = [t for t in raw_tags.replace(",", " ").replace("、", " ").split() if t.startswith("#")]
-        seen_slugs: set[str] = set()
-        for raw_tag in raw_tags:
-            chars = []
-            for ch in str(raw_tag).strip().lstrip("#").lower():
-                if ch.isspace() or ch == "_":
-                    chars.append("-")
-                elif ch.isalnum() or ch == "-":
-                    chars.append(ch)
-            slug = "-".join(part for part in "".join(chars).split("-") if part)
-            if slug and slug not in seen_slugs:
-                seen_slugs.add(slug)
-                tag_articles.setdefault(slug, {})[str(article.get("id"))] = article
+    from src.build_taxonomy_pages import collect_tags, INDEX_TAG_ARTICLES
+    tag_articles = collect_tags(articles)
     tag_count = 0
     for slug in sorted(tag_articles):
-        items = list(tag_articles[slug].values())
-        if len(items) < 3:
+        items = tag_articles[slug]["articles"]
+        if len(items) < INDEX_TAG_ARTICLES:
             continue
         tag_count += 1
         lastmod = max((str(a.get("published_at") or "")[:10] for a in items), default="") or today

@@ -29,6 +29,9 @@ TEMPLATE_VERSION = "2"
 DEFAULT_OGP_IMAGE = f"{SITE_URL}/assets/logo-mark.png"
 MAX_ARTICLES = 100
 MIN_TAG_ARTICLES = 3
+INDEX_TAG_ARTICLES = 5
+# Verified spellings of A$AP Rocky; keep legacy URLs accessible.
+TAG_ALIASES = {"aaprocky": "asaprocky", "aasaprocky": "asaprocky"}
 HASH_PLACEHOLDER = "__TAXONOMY_HASH__"
 
 # (slug, 日本語ラベル, 英語ラベル, 説明文)
@@ -177,7 +180,7 @@ def slugify_tag(tag: str) -> str:
     slug = re.sub(r"[\s_]+", "-", tag.strip().lstrip("#").lower())
     slug = "".join(ch for ch in slug if ch.isalnum() or ch == "-")
     slug = re.sub(r"-+", "-", slug).strip("-")
-    return slug
+    return TAG_ALIASES.get(slug, slug)
 
 
 def collect_tags(articles: list[dict]) -> dict[str, dict]:
@@ -286,7 +289,7 @@ def render_page(kind: str, slug: str, label: str, en_label: str,
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{esc(page_title)}</title>
 <meta name="description" content="{esc(description)}">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="{'noindex' if kind == 'tag' and total < INDEX_TAG_ARTICLES else 'index'}, follow">
 <link rel="canonical" href="{esc(canonical)}">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <meta property="og:locale" content="ja_JP">
@@ -388,6 +391,12 @@ def main() -> None:
         content = render_page("tag", slug, name, "TAG", description, items, len(items))
         stats[write_page(TAG_DIR / f"{slug}.html", content)] += 1
         expected_tags.add(f"{slug}.html")
+        for alias, target in TAG_ALIASES.items():
+            if slug == target:
+                alias_page = content.replace('content="index, follow"', 'content="noindex, follow"')
+                alias_page = alias_page.replace("taxonomy-hash:", "taxonomy-hash:0")
+                stats[write_page(TAG_DIR / f"{alias}.html", alias_page)] += 1
+                expected_tags.add(f"{alias}.html")
     stats["deleted"] += prune(TAG_DIR, expected_tags)
 
     print(
