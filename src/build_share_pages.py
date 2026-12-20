@@ -38,8 +38,10 @@ from pathlib import Path
 from urllib.parse import quote, urlencode
 
 if __package__:
+    from .archive_policy import archive_decisions
     from .build_taxonomy_pages import MIN_TAG_ARTICLES, collect_tags, slugify_tag
 else:
+    from archive_policy import archive_decisions
     from build_taxonomy_pages import MIN_TAG_ARTICLES, collect_tags, slugify_tag
 
 logger = logging.getLogger(__name__)
@@ -439,6 +441,15 @@ HUB_ARTICLE_IDS = {aid for hub in TOPIC_HUBS for aid, _ in hub["articles"]}
 HUB_BY_ARTICLE = {aid: hub for hub in TOPIC_HUBS for aid, _ in hub["articles"]}
 
 
+def excluded_archive(articles):
+    hub_ids = set(HUB_ARTICLE_IDS)
+    for hub in TOPIC_HUBS:
+        matches = (a['id'] for a in articles if a['id'] not in HUB_ARTICLE_IDS and re.search(hub['related_match'], a['title']))
+        from itertools import islice
+        hub_ids.update(islice(matches, 6))
+    return archive_decisions(articles, hub_ids)
+
+
 def _hub_card(article: dict, reason: str = "") -> str:
     date = _fmt_date_ja(article.get("published_at", ""))[:12]
     reason_html = f'<div class="hub-reason">{_esc(reason)}</div>' if reason else ""
@@ -594,7 +605,7 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
     hub = HUB_BY_ARTICLE.get(aid)
     if content_hash:
         links = _build_hashtag_links(hashtags, static_tags)
-        content_hash = hashlib.sha256((content_hash + links).encode()).hexdigest()
+        content_hash = hashlib.sha256((content_hash + links + ("noindex" if article.get("_noindex") else "")).encode()).hexdigest()
     marker_hash = content_hash + "-hub" if hub and content_hash else content_hash
     hub_backlink = (
         f'<div class="hub-backlink"><a href="/topics/{hub["slug"]}/">{_esc(hub["backlink_text"])} →</a></div>'
@@ -644,7 +655,7 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
 <title>{t}</title>
 <meta name="description" content="{d}">
 <link rel="canonical" href="{_esc(canonical)}">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="{'noindex' if article.get('_noindex') else 'index'},follow">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{_esc(SITE_NAME)}">
 <meta property="og:title" content="{t}">
@@ -831,6 +842,9 @@ def build() -> dict:
 
     OUTPUT_DIR.mkdir(exist_ok=True)
 
+    excluded = excluded_archive(articles)
+    for article in articles:
+        article["_noindex"] = article["id"] in excluded
     static_tags = {k for k, v in collect_tags(articles).items() if len(v["articles"]) >= MIN_TAG_ARTICLES}
     related_map = _related_map(articles)
     _update_index_static_links(articles)
@@ -848,7 +862,7 @@ def build() -> dict:
         current_hash = article.get("content_hash", "")
         if current_hash:
             links = _build_hashtag_links(article.get("hashtags", ""), static_tags)
-            current_hash = hashlib.sha256((current_hash + links).encode()).hexdigest()
+            current_hash = hashlib.sha256((current_hash + links + ("noindex" if article.get("_noindex") else "")).encode()).hexdigest()
         if aid in HUB_ARTICLE_IDS and current_hash:
             current_hash += "-hub"
         out_path = OUTPUT_DIR / f"{aid}.html"

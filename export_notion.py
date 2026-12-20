@@ -289,8 +289,10 @@ def generate_sitemap(articles: list[dict], site_url: str) -> None:
             f'  <url><loc>{tag_url}</loc><lastmod>{lastmod}</lastmod>'
             '<changefreq>weekly</changefreq><priority>0.6</priority></url>'
         )
+    from src.build_share_pages import excluded_archive
+    excluded = excluded_archive(articles)
     for article in articles:
-        if not article.get("id"):
+        if not article.get("id") or article["id"] in excluded:
             continue
         art_url = f'{site_url}/articles/{article["id"]}.html'
         lastmod = (article.get("published_at") or today)[:10]
