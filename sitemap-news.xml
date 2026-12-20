@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/43c913ba47ba812f8594e48b119325d4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:18:00+00:00</news:publication_date>
+      <news:title>【今週のまとめ】2026/12/14〜12/20のヒップホップ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/43c913ba47ba81228241cfe5cefbeb28.html</loc>
     <news:news>
       <news:publication>
@@ -255,17 +266,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/43b913ba47ba81f795aec7dd05e31234.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:49:00+00:00</news:publication_date>
-      <news:title>「デューン」と「アベンジャーズ」：「デューンズデイ」のベストミーム集</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/43b913ba47ba817a8f80f6d8425ca226.html</loc>
     <news:news>
       <news:publication>
@@ -285,50 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T01:30:00+00:00</news:publication_date>
       <news:title>フロイド・メイウェザーのボクシング復帰戦が相次ぐ訴訟の壁に直面</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba819a9b4bce2e978a8869.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:01:00+00:00</news:publication_date>
-      <news:title>MIKEが新アルバム『Hang in There, It Gets Worse』のリリースを発表</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba8189aed8f1655bf06860.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:20:00+00:00</news:publication_date>
-      <news:title>DJ Akademiks、法的措置をちらつかせたジョエル・エンビードのチームに反論</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba81cfa1e0f6f5d228e7cc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:16:00+00:00</news:publication_date>
-      <news:title>ジャスティン・ティンバーレイク、幼少期の性的虐待被害を告白</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba815292f2c723202e9d28.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T13:00:00+00:00</news:publication_date>
-      <news:title>ヤング・サグ、JAY-ZとNasならJAY-Zになりたいと語る</news:title>
     </news:news>
   </url>
   <url>
@@ -384,39 +340,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T17:16:00+00:00</news:publication_date>
       <news:title>ヒップホップのアイコン、DMXの誕生日を祝して名曲トップ10を発表</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba81d38b12fce5de5a3a7a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:01:00+00:00</news:publication_date>
-      <news:title>イェラ・ビージーが陪審員の不正を主張し、正式に新裁判を請求</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba81c6a2f9c81d3bf2e398.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:51:00+00:00</news:publication_date>
-      <news:title>文化とレガシーを称える最高のHBCUホリデーギフト</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43a913ba47ba81dcb32dfdad0eb08362.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:02:00+00:00</news:publication_date>
-      <news:title>キース・リーが明かす、バイラル名声を現実のインパクトに変えた方法</news:title>
     </news:news>
   </url>
 </urlset>
