@@ -21,6 +21,7 @@ from src.duplicate_checker import deduplicate, filter_against_history
 from src.topic_filter import is_jpop_off_topic
 from src.translator import process_articles
 from src.notion_writer import save_all
+from src.publication_budget import slots, prioritize
 
 # Windows では標準出力が cp932 になるため UTF-8 に統一する
 if hasattr(sys.stdout, "reconfigure"):
@@ -113,9 +114,9 @@ def main() -> None:
                 if u:
                     known_urls.add(u)
     except FileNotFoundError:
-        logger.info("  data/articles.json 不在 → 全件を新規として扱う")
+        raise RuntimeError("Cannot enforce publication limit without import history")
     except Exception as e:
-        logger.warning(f"  data/articles.json 読み込み失敗 (全件処理続行): {e}")
+        raise RuntimeError("Cannot read publication history") from e
 
     # off_topic ブロックリストも統合 (翻訳済み + 非関連 = 二度と処理しない URL)
     blocked = _load_off_topic_urls()
@@ -182,7 +183,11 @@ def main() -> None:
         logger.warning(f"  name_mapping.json 読み込み失敗: {e}")
 
     logger.info("STEP 5 / 6 - Translating & categorising with Gemini Flash-Lite")
-    articles = process_articles(articles, gemini_key, name_mapping=name_mapping)
+    capacity = slots(past_articles)
+    if not capacity:
+        logger.info("本日の時間帯別公開枠を消化済み。収集のみ。")
+        return
+    articles = process_articles(prioritize(articles)[:capacity + 2], gemini_key, name_mapping=name_mapping)
 
     # 翻訳失敗した記事を除外 — 英語のまま公開されるのを防ぐ。
     # translation_failed=True の記事は URL フィルタ (STEP 2) に登録されないため
@@ -214,7 +219,7 @@ def main() -> None:
 
     # ── Step 6: Save to Notion ───────────────────────────────────────────────
     logger.info("STEP 6 / 6 - Saving to Notion")
-    saved = save_all(articles, notion_key, notion_db)
+    saved = save_all(articles[:capacity], notion_key, notion_db)
 
     logger.info("=" * 50)
     logger.info(f" Done. {saved} new article(s) saved to Notion.")
