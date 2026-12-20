@@ -38,9 +38,11 @@ from pathlib import Path
 from urllib.parse import quote, urlencode
 
 if __package__:
+    from .reader_note import reader_note
     from .archive_policy import archive_decisions
     from .build_taxonomy_pages import MIN_TAG_ARTICLES, collect_tags, slugify_tag
 else:
+    from reader_note import reader_note
     from archive_policy import archive_decisions
     from build_taxonomy_pages import MIN_TAG_ARTICLES, collect_tags, slugify_tag
 
@@ -605,7 +607,7 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
     hub = HUB_BY_ARTICLE.get(aid)
     if content_hash:
         links = _build_hashtag_links(hashtags, static_tags)
-        content_hash = hashlib.sha256((content_hash + links + ("noindex" if article.get("_noindex") else "")).encode()).hexdigest()
+        content_hash = hashlib.sha256((content_hash + links + article.get("_reader_note", "") + ("noindex" if article.get("_noindex") else "")).encode()).hexdigest()
     marker_hash = content_hash + "-hub" if hub and content_hash else content_hash
     hub_backlink = (
         f'<div class="hub-backlink"><a href="/topics/{hub["slug"]}/">{_esc(hub["backlink_text"])} →</a></div>'
@@ -751,7 +753,7 @@ footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:
 {_build_share_buttons(raw_title, aid)}
 <div class="article-divider"></div>
 {body_html}
-{hashtag_html}
+{article.get("_reader_note", "")}{hashtag_html}
 {_build_source_block(source_urls, source_names)}
 {hub_backlink}
 {_build_article_nav(articles, idx)}
@@ -846,6 +848,8 @@ def build() -> dict:
     for article in articles:
         article["_noindex"] = article["id"] in excluded
     static_tags = {k for k, v in collect_tags(articles).items() if len(v["articles"]) >= MIN_TAG_ARTICLES}
+    for article in articles:
+        article["_reader_note"] = reader_note(article, articles)
     related_map = _related_map(articles)
     _update_index_static_links(articles)
     _build_topic_hubs(articles)
@@ -862,7 +866,7 @@ def build() -> dict:
         current_hash = article.get("content_hash", "")
         if current_hash:
             links = _build_hashtag_links(article.get("hashtags", ""), static_tags)
-            current_hash = hashlib.sha256((current_hash + links + ("noindex" if article.get("_noindex") else "")).encode()).hexdigest()
+            current_hash = hashlib.sha256((current_hash + links + article.get("_reader_note", "") + ("noindex" if article.get("_noindex") else "")).encode()).hexdigest()
         if aid in HUB_ARTICLE_IDS and current_hash:
             current_hash += "-hub"
         out_path = OUTPUT_DIR / f"{aid}.html"
