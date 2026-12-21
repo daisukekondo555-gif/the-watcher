@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/43d913ba47ba810dae47f58e7cb36c1e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:30:00+00:00</news:publication_date>
+      <news:title>シーホークス、イーグルス戦勝利後にミーク・ミルの楽曲を再生</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/43c913ba47ba812f8594e48b119325d4.html</loc>
     <news:news>
       <news:publication>
@@ -142,50 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T19:12:00+00:00</news:publication_date>
       <news:title>ヒップホップの歴史：スヌープ・ドッグがアルバム『Tha Last Meal』をリリース</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43b913ba47ba81f2a123cb97f7687ff4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T11:00:00+00:00</news:publication_date>
-      <news:title>マネーバッグ・ヨーとウェビーのコロンバス公演がMLK週末に変更</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43b913ba47ba81e0ad2fc9c93007cc8a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T10:00:00+00:00</news:publication_date>
-      <news:title>サンノゼ・シャークス、6ix9ineをロッカールームへ招待したことを謝罪</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43b913ba47ba812b8264ff61674c18b7.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T09:00:00+00:00</news:publication_date>
-      <news:title>ダン・ジ・オートメイター、古いドラムマシンを蘇らせるソフトウェアを開発</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43b913ba47ba817faa32f326add4b674.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:27:00+00:00</news:publication_date>
-      <news:title>ドレイク、Kickのライブ配信で2度の大勝利を達成</news:title>
     </news:news>
   </url>
 </urlset>
