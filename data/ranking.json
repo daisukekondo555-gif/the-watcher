@@ -1,10 +1,6 @@
 {
   "weekly": [
     {
-      "path": "/articles/437913ba47ba819cb9ccca2a340aa5b6.html",
-      "pageviews": 3
-    },
-    {
       "path": "/articles/436913ba47ba8199a4e3cf1b65a73bbe.html",
       "pageviews": 2
     },
@@ -19,14 +15,14 @@
     {
       "path": "/articles/437913ba47ba815890bddc0a03c01470.html",
       "pageviews": 1
+    },
+    {
+      "path": "/articles/438913ba47ba81459608ed1cd426a9b4.html",
+      "pageviews": 1
     }
   ],
   "by_category": {
     "ニュース": [
-      {
-        "path": "/articles/437913ba47ba819cb9ccca2a340aa5b6.html",
-        "pageviews": 3
-      },
       {
         "path": "/articles/438913ba47ba8125b37dfb17e0d911bd.html",
         "pageviews": 2
@@ -41,6 +37,10 @@
       },
       {
         "path": "/articles/438913ba47ba8153828bd4867739da56.html",
+        "pageviews": 1
+      },
+      {
+        "path": "/articles/43b913ba47ba81e0ad2fc9c93007cc8a.html",
         "pageviews": 1
       }
     ],
@@ -64,5 +64,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-22T11:49:47"
+  "updated_at": "2026-12-22T22:35:09"
 }

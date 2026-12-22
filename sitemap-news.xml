@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/43e913ba47ba81c180acfc559724d8fb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:47:00+00:00</news:publication_date>
+      <news:title>マライア・キャリーの名曲、ダブルダイヤモンド認定</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/43e913ba47ba81cba26ccba5fff86c39.html</loc>
     <news:news>
       <news:publication>
@@ -87,17 +98,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T03:30:00+00:00</news:publication_date>
       <news:title>シーホークス、イーグルス戦勝利後にミーク・ミルの楽曲を再生</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43c913ba47ba812f8594e48b119325d4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T16:18:00+00:00</news:publication_date>
-      <news:title>【今週のまとめ】2026/12/14〜12/20のヒップホップ</news:title>
     </news:news>
   </url>
 </urlset>
