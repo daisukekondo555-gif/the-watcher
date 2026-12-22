@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-22T02:49:44.414427+00:00",
-  "total": 6070,
+  "generated_at": "2026-12-22T11:49:46.484233+00:00",
+  "total": 6073,
   "videos": [
+    {
+      "id": "N8ZMml1xr14",
+      "title": "OTR Rewind: The Hanumankind Freestyle",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-22T03:00:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/N8ZMml1xr14/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "uP4RZTkEhb4",
+      "title": "Goldy \"What Do I Know\" & \"Come Home\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-22T02:54:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/uP4RZTkEhb4/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "PvXzMc4gS_Y",
       "title": "ReedBeatz | On The Radar DJ Set (Bounce, Juke, Miami Bass)",
@@ -9,6 +33,18 @@
       "category": "PERFORMANCES",
       "published_at": "2026-12-22T02:00:00.000+00:00",
       "thumbnail_url": "https://i1.ytimg.com/vi/PvXzMc4gS_Y/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "QcKgyduwOaQ",
+      "title": "Laura Golde \"Official\" & \"Karma\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-22T01:41:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/QcKgyduwOaQ/hqdefault.jpg",
       "source": "RSS自動",
       "editor_pick": false,
       "artists": [],
