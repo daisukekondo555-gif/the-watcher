@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/43e913ba47ba818bbdbdfe13de220384.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T02:30:00+00:00</news:publication_date>
+      <news:title>デヴィッド・バナー、HBCUオナーズのオープニングでボウイ州立大学のマーチングバンドと共演</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/43d913ba47ba81f6a863d34298c66620.html</loc>
     <news:news>
       <news:publication>
@@ -65,72 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T03:00:00+00:00</news:publication_date>
       <news:title>ジャッキー法案、重大な交通機関での犯罪における青年犯罪者ステータスを禁止へ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43c913ba47ba816e8571f5fdd0d89879.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T01:45:00+00:00</news:publication_date>
-      <news:title>クリシャン・ロックが脅迫疑惑で8000ドルの訴訟に直面</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43c913ba47ba81ff875ada66df2b279b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T01:15:00+00:00</news:publication_date>
-      <news:title>キング・タット、2パック銃撃時のアリバイを主張</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43c913ba47ba8115bbd5d22fea9bdce8.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T23:00:00+00:00</news:publication_date>
-      <news:title>MF DOOMの妻、マーベルの映画『Doomsday』における家族へのトリビュートに感謝</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43c913ba47ba81be9feadf369acc3ebe.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T00:30:00+00:00</news:publication_date>
-      <news:title>T.I.がクリスマスの集まりでアトランタの若者たちと対話</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43c913ba47ba8139b968d7561f40e4a4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T01:42:00+00:00</news:publication_date>
-      <news:title>レイ・スレマードのDJ、ジェイ・スレムが銃撃され病院に搬送</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43c913ba47ba817ebeeef154d9e57317.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T01:30:00+00:00</news:publication_date>
-      <news:title>DMXの父親、フィラデルフィアでの夜遊びについて語る</news:title>
     </news:news>
   </url>
 </urlset>
