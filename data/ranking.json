@@ -5,64 +5,46 @@
       "pageviews": 2
     },
     {
-      "path": "/articles/437913ba47ba814385c8ce31f8fa812f.html",
-      "pageviews": 2
-    },
-    {
-      "path": "/articles/438913ba47ba8125b37dfb17e0d911bd.html",
-      "pageviews": 2
-    },
-    {
-      "path": "/articles/437913ba47ba815890bddc0a03c01470.html",
+      "path": "/articles/43b913ba47ba81e0ad2fc9c93007cc8a.html",
       "pageviews": 1
     },
     {
-      "path": "/articles/438913ba47ba81459608ed1cd426a9b4.html",
+      "path": "/articles/43d913ba47ba81f6a863d34298c66620.html",
+      "pageviews": 1
+    },
+    {
+      "path": "/articles/43e913ba47ba81cba26ccba5fff86c39.html",
+      "pageviews": 1
+    },
+    {
+      "path": "/articles/43f913ba47ba815aabc3e552f8718dea.html",
       "pageviews": 1
     }
   ],
   "by_category": {
     "ニュース": [
       {
-        "path": "/articles/438913ba47ba8125b37dfb17e0d911bd.html",
-        "pageviews": 2
-      },
-      {
-        "path": "/articles/437913ba47ba815890bddc0a03c01470.html",
-        "pageviews": 1
-      },
-      {
-        "path": "/articles/438913ba47ba81459608ed1cd426a9b4.html",
-        "pageviews": 1
-      },
-      {
-        "path": "/articles/438913ba47ba8153828bd4867739da56.html",
-        "pageviews": 1
-      },
-      {
         "path": "/articles/43b913ba47ba81e0ad2fc9c93007cc8a.html",
+        "pageviews": 1
+      },
+      {
+        "path": "/articles/43d913ba47ba81f6a863d34298c66620.html",
+        "pageviews": 1
+      },
+      {
+        "path": "/articles/43e913ba47ba81cba26ccba5fff86c39.html",
+        "pageviews": 1
+      },
+      {
+        "path": "/articles/43f913ba47ba815aabc3e552f8718dea.html",
         "pageviews": 1
       }
     ],
     "リリース": [],
     "ビーフ": [],
     "ライブ": [],
-    "チャート": [
-      {
-        "path": "/articles/437913ba47ba814385c8ce31f8fa812f.html",
-        "pageviews": 2
-      },
-      {
-        "path": "/articles/437913ba47ba81bf94a2d93b185ab6e3.html",
-        "pageviews": 1
-      }
-    ],
-    "ビジネス": [
-      {
-        "path": "/articles/438913ba47ba8187a18dcf4744334906.html",
-        "pageviews": 1
-      }
-    ]
+    "チャート": [],
+    "ビジネス": []
   },
-  "updated_at": "2026-12-23T11:50:03"
+  "updated_at": "2026-12-23T22:34:50"
 }
