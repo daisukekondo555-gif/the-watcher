@@ -100,15 +100,4 @@
       <news:title>オフセット、自身の死についてラップしない理由を語る</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43e913ba47ba81c180acfc559724d8fb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T17:47:00+00:00</news:publication_date>
-      <news:title>マライア・キャリーの名曲、ダブルダイヤモンド認定</news:title>
-    </news:news>
-  </url>
 </urlset>
