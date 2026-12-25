@@ -39,7 +39,7 @@ from typing import Optional
 # (python src/build_weekly_summary.py で実行されると sys.path[0] = src/)
 from notion_writer import save_article
 
-from google import genai
+from publication_budget import Gemini
 from google.genai import types
 from dateutil import parser as dateparser
 
@@ -253,8 +253,8 @@ def generate_intro(top5, hot_topics, category_highlights) -> str:
     )
 
     try:
-        client = genai.Client(api_key=api_key)
-        resp = client.models.generate_content(
+        client = Gemini(api_key)
+        resp = client.generate("weekly",
             model=INTRO_MODEL,
             contents=prompt,
             config=types.GenerateContentConfig(

@@ -91,7 +91,7 @@ def _build_properties(article: dict) -> dict:
     title_ja = (article.get("title_ja") or article.get("title") or "")[:MAX_TITLE]
     summary_ja = article.get("summary_ja") or ""
     category = article.get("category") or "ニュース"
-    url_field = (article.get("url") or "")[:MAX_RICH_TEXT]
+    url_field = article.get("url") or ""
     source_names = (article.get("source_names") or article.get("source_name") or "")[:MAX_RICH_TEXT]
     image_url = article.get("image_url") or None
     published_iso = _to_utc_iso(article.get("published"))
@@ -109,7 +109,7 @@ def _build_properties(article: dict) -> dict:
             "select": {"name": category}
         },
         "元記事URL": {
-            "rich_text": [{"text": {"content": url_field}}]
+            "rich_text": _rich_text_chunks(url_field)
         },
         "ソースサイト名": {
             "rich_text": [{"text": {"content": source_names}}]
@@ -201,6 +201,7 @@ def save_article(api_key: str, database_id: str, article: dict) -> bool:
     primary_url = (article.get("url") or "").split(",")[0].strip()
 
     if _article_exists(api_key, database_id, primary_url):
+        article["already_exists"] = True
         logger.info(f"Skip (already in Notion): {article.get('title_ja', article.get('title', ''))[:60]}")
         return False
 
@@ -218,6 +219,7 @@ def save_article(api_key: str, database_id: str, article: dict) -> bool:
         resp.raise_for_status()
         logger.info(f"Saved: {article.get('title_ja', article.get('title', ''))[:60]}")
 
+        article["page_id"] = resp.json()["id"].replace("-", "")
         _patch_sns_with_url(api_key, resp.json()["id"], article)
         return True
 

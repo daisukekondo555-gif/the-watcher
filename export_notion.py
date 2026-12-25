@@ -449,6 +449,13 @@ def main() -> None:
         reverse=True,
     )
 
+    # Join after reconciliation so full and incremental exports retain scores.
+    scores = Path("data/editorial/scores.json")
+    if scores.exists():
+        by_page = json.loads(scores.read_text(encoding="utf-8"))
+        for article in articles:
+            article.update(by_page.get(article["id"], {}))
+
     # articles.json 書き出し
     Path("data").mkdir(exist_ok=True)
     output = {

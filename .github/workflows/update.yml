@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       skip_rss:
-        description: "RSS取得＋Claude翻訳をスキップ（Notion手動編集の即反映用）"
+        description: "RSS取得＋Gemini翻訳をスキップ（Notion手動編集の即反映用）"
         type: boolean
         default: false
 
@@ -25,7 +25,7 @@ jobs:
   update:
     name: Fetch, translate, export & deploy
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
 
     steps:
       - name: Checkout repository
@@ -54,6 +54,15 @@ jobs:
           NOTION_API_KEY:     ${{ secrets.NOTION_API_KEY }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
         run: python main.py
+
+      - name: Persist request ledger, scores and encrypted backlog before export
+        if: always() && hashFiles('data/editorial/**') != '' && github.event.inputs.skip_rss != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/editorial/ data/off_topic_urls.json
+          git diff --staged --quiet || git commit -m "chore: checkpoint editorial run [skip ci]"
+          git push
 
       # Notion API の eventual consistency 対策:
       # main.py が POST /pages で保存した新規ページが database query に
