@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/441913ba47ba8104a389ceb23d6d89f1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:00:00+00:00</news:publication_date>
+      <news:title>アントニオ・ブラウンがマサチューセッツ州でコメディアンとしてデビュー</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/441913ba47ba81c59cbce38aa5453847.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T09:00:00+00:00</news:publication_date>
+      <news:title>キラー・マイク、名曲「リック・フレア」ヒット前の引退危機を回想</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/441913ba47ba8192ac33d22565017e3e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:00:00+00:00</news:publication_date>
+      <news:title>ボクシング・デイに買うべき5足のスニーカー</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/441913ba47ba815c98add2e0a5a91a3d.html</loc>
     <news:news>
       <news:publication>
@@ -87,50 +120,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T15:15:00+00:00</news:publication_date>
       <news:title>プー・シースティの誘拐裁判が2027年9月に延期</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43f913ba47ba81609f3ff3f4c0430d75.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T10:00:00+00:00</news:publication_date>
-      <news:title>ララ・アンソニー、再婚に前向きになった理由を明かす</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43f913ba47ba81f3922df8ad578f8283.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T07:00:00+00:00</news:publication_date>
-      <news:title>ブラック・ミュージック・アクション・コアリションとRIAAがフェイク再生数の販売者に法的賠償を要求</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43f913ba47ba815aabc3e552f8718dea.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T05:00:00+00:00</news:publication_date>
-      <news:title>ジル・スコット、CBSのインタビュー報道を受けパートナーの存在を明かす</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/43f913ba47ba814591a2f30c733873cc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:30:00+00:00</news:publication_date>
-      <news:title>オフセット、自身の死についてラップしない理由を語る</news:title>
     </news:news>
   </url>
 </urlset>

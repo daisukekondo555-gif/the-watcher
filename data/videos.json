@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-25T02:49:54.735411+00:00",
-  "total": 6127,
+  "generated_at": "2026-12-25T11:49:59.922577+00:00",
+  "total": 6130,
   "videos": [
+    {
+      "id": "_TZqQgEG1A0",
+      "title": "King Nova | On The Radar Christmas Cypher (2026 EDITION)",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-25T03:00:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/_TZqQgEG1A0/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "19CSL99LDR8",
+      "title": "OTR Rewind: The Kodak Black Freestyle",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-25T03:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/19CSL99LDR8/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [
+        "Kodak Black"
+      ],
+      "related_articles": [
+        {
+          "id": "378913ba47ba8113b9a1dd02d891d71b",
+          "title": "コダック・ブラック、新アルバム『Kodak The Blessing』を近作 dropping soon（リリース間近）"
+        },
+        {
+          "id": "364913ba47ba81d6b9ddc7c990cd9c8a",
+          "title": "コダック・ブラック、2月の交通停止での逮捕詳細が判明—内容は衝撃的"
+        },
+        {
+          "id": "362913ba47ba8164bd01f69920d28b42",
+          "title": "コダック・ブラック、逃走罪で保釈 弁護士が検察を批判"
+        }
+      ]
+    },
     {
       "id": "3h_Q79MPGRM",
       "title": "Jacob Santana | On The Radar Christmas Cypher (2026 EDITION)",
@@ -9,6 +48,18 @@
       "category": "PERFORMANCES",
       "published_at": "2026-12-25T01:00:00.000+00:00",
       "thumbnail_url": "https://i4.ytimg.com/vi/3h_Q79MPGRM/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "qDnsEAXVVsI",
+      "title": "WHY OMAR GOODING & CUBA GOODING JR NEVER DID A MOVIE TOGETHER?!!",
+      "channel_name": "Math Hoffa",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-25T00:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/qDnsEAXVVsI/hqdefault.jpg",
       "source": "RSS自動",
       "editor_pick": false,
       "artists": [],
