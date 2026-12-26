@@ -147,8 +147,18 @@ jobs:
           git diff --staged --quiet || git commit -m "chore: update articles.json [skip ci]"
           git push
 
+      # Buffer owns both channels on 2026-12-26 JST; keep slide generation above.
+      - name: Check direct publishing window
+        id: direct
+        run: |
+          day=$(TZ=Asia/Tokyo date +%F)
+          if [[ "$day" != 2026-12-26 ]]; then
+            echo 'allowed=true' >> "$GITHUB_OUTPUT"
+          fi
+
       # ── Step 7: Threads に記事ごと投稿（1日約10本） ──────────────────────
       - name: Post new articles to Threads
+        if: steps.direct.outputs.allowed == 'true'
         continue-on-error: true
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
@@ -158,6 +168,7 @@ jobs:
 
       # ── Step 8: Instagram 夜まとめカルーセル投稿 ─────────────────────────
       - name: Post Instagram digest carousel
+        if: steps.direct.outputs.allowed == 'true'
         continue-on-error: true
         env:
           IG_MODE:                       post
