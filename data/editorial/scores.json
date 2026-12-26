@@ -163,5 +163,80 @@
   },
   "score_reason": "Lunizのメンバーであるナムスカルが1995年のヒット曲「I Got 5 on It」の制作秘話を回顧。",
   "follow_up": false
+ },
+ "442913ba47ba817f85cdd9e3776c7def": {
+  "score": 44,
+  "score_breakdown": {
+   "fame": 8,
+   "heat": 7,
+   "japan": 3,
+   "freshness": 5,
+   "photo": 7,
+   "legend": 10,
+   "underground": 1,
+   "society": 3
+  },
+  "score_reason": "故フランキー・ヴァリの最後のNo.1曲「Grease」についてのビルボード回顧特集の第2弾。",
+  "follow_up": false
+ },
+ "442913ba47ba8129bf26e91713ac2e4d": {
+  "score": 43,
+  "score_breakdown": {
+   "fame": 8,
+   "heat": 7,
+   "japan": 3,
+   "freshness": 8,
+   "photo": 5,
+   "legend": 7,
+   "underground": 2,
+   "society": 3
+  },
+  "score_reason": "クループとハス・キングピンのコラボ作でドクター・ドレとエミネムが制作・参加した話題。",
+  "follow_up": false
+ },
+ "442913ba47ba817e8c63c6a8968a7f36": {
+  "score": 41,
+  "score_breakdown": {
+   "fame": 7,
+   "heat": 7,
+   "japan": 3,
+   "freshness": 8,
+   "photo": 7,
+   "legend": 4,
+   "underground": 1,
+   "society": 4
+  },
+  "score_reason": "ノア・カハンのライブアルバム『Live From the Great Divide』がチャート首位を獲得。",
+  "follow_up": false
+ },
+ "442913ba47ba81d29bd7ed0b6a46f002": {
+  "score": 40,
+  "score_breakdown": {
+   "fame": 4,
+   "heat": 8,
+   "japan": 2,
+   "freshness": 9,
+   "photo": 3,
+   "legend": 3,
+   "underground": 4,
+   "society": 7
+  },
+  "score_reason": "ポッドキャストホストのJ・フード（ロビー・ロス）らが230万ドルの強盗事件で重罪起訴された件。",
+  "follow_up": false
+ },
+ "442913ba47ba810684eae6ed3a2bd87d": {
+  "score": 35,
+  "score_breakdown": {
+   "fame": 5,
+   "heat": 6,
+   "japan": 3,
+   "freshness": 6,
+   "photo": 7,
+   "legend": 3,
+   "underground": 2,
+   "society": 3
+  },
+  "score_reason": "黒人家庭の間で流行している「エルフ・オン・ザ・シェルフ」のユーモラスな悪ふざけ文化の紹介。",
+  "follow_up": false
  }
 }
