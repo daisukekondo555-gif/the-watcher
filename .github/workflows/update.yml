@@ -131,7 +131,7 @@ jobs:
 
       # ── Step 5.5: Instagram 夜まとめカルーセルのスライド生成 ─────────────
       # 20:45 実行時のみ生成（コード側で判定）。スライドは Step 6 で
-      # push され、Pages 公開後に Step 8 が投稿する。
+      # push する。Threads・Instagram の投稿は Buffer 予約のみ。Actions からは投稿しない。
       - name: Generate Instagram digest slides
         continue-on-error: true
         run: |
@@ -146,44 +146,3 @@ jobs:
           git add index.html topics/ data/ articles/ category/ tag/ assets/sns/ sitemap.xml sitemap-news.xml 3490238cb3a04943932db648a6af084e.txt
           git diff --staged --quiet || git commit -m "chore: update articles.json [skip ci]"
           git push
-
-      # Buffer owns both channels on 2026-12-26 JST; keep slide generation above.
-      - name: Check direct publishing window
-        id: direct
-        run: |
-          day=$(TZ=Asia/Tokyo date +%F)
-          if [[ "$day" != 2026-12-26 ]]; then
-            echo 'allowed=true' >> "$GITHUB_OUTPUT"
-          fi
-
-      # ── Step 7: Threads に記事ごと投稿（1日約10本） ──────────────────────
-      - name: Post new articles to Threads
-        if: steps.direct.outputs.allowed == 'true'
-        continue-on-error: true
-        env:
-          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-          THREADS_USER_ID:      ${{ secrets.THREADS_USER_ID }}
-          SNS_STATE_KEY:        ${{ secrets.SNS_STATE_KEY }}
-        run: python src/threads_poster.py
-
-      # ── Step 8: Instagram 夜まとめカルーセル投稿 ─────────────────────────
-      - name: Post Instagram digest carousel
-        if: steps.direct.outputs.allowed == 'true'
-        continue-on-error: true
-        env:
-          IG_MODE:                       post
-          INSTAGRAM_ACCESS_TOKEN:        ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
-        run: python src/instagram_poster.py
-
-      # ── Step 9: SNS 投稿状態（重複防止・更新トークン）を永続化 ───────────
-      - name: Commit SNS state
-        if: always()
-        run: |
-          if [ -f data/sns_state.json ]; then
-            git add data/sns_state.json
-            git diff --staged --quiet || git commit -m "chore: update sns state [skip ci]"
-            git push
-          else
-            echo "data/sns_state.json not present (SNS secrets not set) - skip"
-          fi
