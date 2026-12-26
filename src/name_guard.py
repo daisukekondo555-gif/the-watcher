@@ -1,4 +1,4 @@
-"""翻訳時と Notion 再取り込み時に同じ人名チェックを行う。"""
+"""翻訳時と Notion 再取り込み時に人名・地名・ブランド・作品名などの混在表記チェックを行う。"""
 import logging
 import re
 
@@ -26,9 +26,53 @@ REPAIRS = (
     ('ジェフ・ホリット', 'ji', 'ジェフ・ホーウィッツ'),
     ('アル', 'onzo', 'アロンゾ'),
     ('ドリズ', 'zy', 'ドリジー'),
+    # 固有名詞と一般語。曖昧な断片は前後の語を含めて限定する。
+    ('ニ', 'ike', 'Nike'),
+    ('タ', 'ampa', 'タンパ'),
+    ('スパ', 'urs', 'スパーズ'),
+    ('ティ', 'imberwolves', 'ティンバーウルブズ'),
+    ('コ', 'mpton', 'コンプトン'),
+    ('ハイ', 'undai', 'ヒョンデ'),
+    ('ヒ', 'arris County Jail', 'ハリス郡拘置所'),
+    ('アトム・イ', 'ats', 'アトム・イーツ'),
+    ('ビッグボーイズ・ネ', 'ighborhood', 'ビッグボーイズ・ネイバーフッド'),
+    ('ジ', 'ine', 'ジン'),
+    ('プランティング・トマト', 'oes', 'Planting Tomatoes'),
+    ('ロック', 'in・アラウント・ザ・クリスマス・ツリー', 'ロッキン・アラウンド・ザ・クリスマス・ツリー'),
+    ('ジ', 'ingle Bell Rock', 'Jingle Bell Rock'),
+    ('アルバム', 'you seem pretty sad for a girl so in love', 'アルバム『you seem pretty sad for a girl so in love』'),
+    ('グラミーノ', 'ominations', 'グラミー賞ノミネート'),
+    ('プロ', 'gressive', 'プログレッシブ'),
+    ('ミクスチ', 'ape', 'ミックステープ'),
+    ('バ', 'angers', 'バンガー'),
+    ('ホラーム', 'ovie', 'ホラー映画'),
+    ('スピ', 'oken word', 'スポークンワード'),
+    ('アート', 'installation', 'アート作品'),
+    ('グランドジャ', 'ury', '大陪審'),
+    ('ワイヤーフ', 'raud', '通信詐欺'),
+    ('セ', 'aling', '非公開申請'),
+    ('プリズン', 'aband', '収監中'),
+    ('フ', 'ustration', 'いら立ち'),
+    ('プロビデ', 'entes級の浮遊ティキバー', 'プロビデンシアレス島沖の水上ティキバー'),
+    ('ビッグ', 'gest of All Time', 'Biggest of All Time'),
+    ('スパ', 'ankし、叩きつける', '強烈なインパクトを与える'),
+    ('“ピンプ', 'peria”', '巧みな立ち回り'),
+    ('1ドル', 'million', '100万ドル'),
+    ('ベテランウィ', 'ide WR', 'ベテランのワイドレシーバー'),
+    ('vir', 'アル', 'バイラル'),
+    ('ライブ', 'Nation', 'Live Nation'),
+    ('タンパ', 'Jewish Federation', 'Tampa Jewish Federation'),
+    ('コ', 'Leading', '共同リード'),
+    ('band', 'フォール', 'バンドのフォール'),
 )
 _NAMES = {kana + tail: name for kana, tail, name in REPAIRS}
-_KNOWN = re.compile('(?:' + '|'.join(map(re.escape, _NAMES)) + r')(?![A-Za-z])')
+# 英数字から始まる補正は、別の単語や金額の末尾に一致させない。
+def _pattern(key: str) -> str:
+    boundary = r'(?<![0-9.,])' if key[0].isdigit() else r'(?<![A-Za-z0-9])' if key[0].isascii() else ''
+    return boundary + re.escape(key)
+
+
+_KNOWN = re.compile('(?:' + '|'.join(map(_pattern, _NAMES)) + r')(?![A-Za-z])')
 _MIXED = re.compile(r'[ァ-ヺー]+[a-z]+')
 
 
