@@ -546,6 +546,8 @@ h2{{font-family:'Noto Serif JP',serif;font-size:20px;font-weight:900;border-bott
 .hub-reason{{font-size:13px;color:#555;margin-top:4px;line-height:1.8}}
 footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:0 24px;height:58px;display:flex;align-items:center;justify-content:flex-end}}
 </style>
+<link rel="stylesheet" href="/assets/interaction.css">
+<script src="/assets/interaction.js"></script>
 </head>
 <body>
 <header>
@@ -730,6 +732,8 @@ footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:
 </style>
 <script type="application/ld+json">{_build_json_ld(article)}</script>
 <script type="application/ld+json">{_build_breadcrumb_ld(article)}</script>
+<link rel="stylesheet" href="/assets/interaction.css">
+<script src="/assets/interaction.js"></script>
 </head>
 <body style="background:#fff">
 <div style="background:#fff;min-height:100vh">
@@ -767,7 +771,7 @@ footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:
 <a href="/contact.html" style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-decoration:none">お問い合わせ</a>
 <div style="font-size:10px;color:rgba(255,255,255,.25);letter-spacing:1px">© 2026 THE WATCHER</div>
 </div></div></footer>
-<button class="back-to-top" id="backToTop" aria-label="ページトップへ" onclick="window.scrollTo({{top:0,behavior:'smooth'}})">
+<button class="back-to-top" id="backToTop" aria-label="ページトップへ" onclick="window.scrollTo({{top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}})">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M12 4L4 12h5v8h6v-8h5L12 4z"/></svg>
 </button>
 <script>window.addEventListener('scroll',function(){{var b=document.getElementById('backToTop');if(window.scrollY>200)b.classList.add('visible');else b.classList.remove('visible')}},{{passive:true}})</script>

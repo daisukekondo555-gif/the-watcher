@@ -316,6 +316,8 @@ def render_page(kind: str, slug: str, label: str, en_label: str,
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style>
+<link rel="stylesheet" href="/assets/interaction.css">
+<script src="/assets/interaction.js"></script>
 </head>
 <body>
 <header class="site-header"><div class="header-inner">

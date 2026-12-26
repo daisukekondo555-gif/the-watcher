@@ -92,6 +92,8 @@
   footer { background: #0f1f38; border-top: 2px solid #c8a830; }
   .footer-inner { padding: 0 24px; height: 58px; display: flex; align-items: center; justify-content: flex-end; }
 </style>
+<link rel="stylesheet" href="/assets/interaction.css">
+<script src="/assets/interaction.js"></script>
 </head>
 <body style="background:#ffffff;">
 <div style="background:#ffffff;min-height:100vh;">
@@ -403,7 +405,7 @@
   }
 
   function scrollToTop() {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth' });
   }
 
   window.addEventListener('scroll', function() {

@@ -1,0 +1,17 @@
+/* Keep the same layout during both halves of the drawer spring. */
+.mobile-nav.watcher-menu { display:flex; flex-wrap:wrap; padding:12px 20px; gap:10px; }
+.mobile-nav.watcher-menu a { display:flex; align-items:center; min-height:44px; }
+:is(a,button,[onclick],.rank-tab,.menu-btn):focus-visible { outline:3px solid #c8a830; outline-offset:2px; }
+:is(a,button,[onclick],.rank-tab,.menu-btn).watcher-pressed {
+  filter:brightness(.82); opacity:.8; transition:none !important;
+}
+@media (prefers-reduced-motion:no-preference) {
+  :is(a,button,[onclick],.rank-tab,.menu-btn)[style*="--press-scale"] { scale:var(--press-scale); }
+}
+@media (hover:none) {
+  .card:hover,.news-card:hover,.rank-row:hover .rank-thumb img { transform:none !important; box-shadow:none !important; }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { transition:none !important; animation:none !important; scroll-behavior:auto !important; }
+  .card:hover,.news-card:hover,.news-card:hover img,.rank-row:hover .rank-thumb img { transform:none !important; }
+}

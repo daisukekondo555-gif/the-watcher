@@ -79,11 +79,6 @@
     .best5-dots { gap: 15px; }
     .best5-dot:not(.is-active)::before { inset: -10px -8px; }
     .best5-slideshow img, #categoryRanking img { -webkit-user-drag: none; }
-    @media (prefers-reduced-motion: no-preference) {
-      .settling > .best5-slide, #categoryRanking.settling > .rank-col {
-        transition: transform 320ms cubic-bezier(.2,.75,.25,1);
-      }
-    }
     @media (prefers-reduced-motion: reduce) {
       .best5-dot, .rank-tab, .rank-thumb img { transition: none; }
     }
@@ -168,7 +163,7 @@
   /* CATEGORY RANKING — タブ切り替え（全画面共通） */
   .rank-tabs-wrap { position: relative; }
   .rank-tabs-wrap::after { content: ''; position: absolute; top: 0; right: 0; bottom: 0; width: 48px; background: linear-gradient(to right, transparent, rgba(255,255,255,0.95)); pointer-events: none; z-index: 2; }
-  .rank-tabs { display: flex; background: #fff; border-bottom: 2px solid #e0e0e0; padding: 0 12px; overflow-x: auto; scrollbar-width: none; touch-action: pan-x; overscroll-behavior-x: contain; }
+  .rank-tabs { display: flex; background: #fff; border-bottom: 2px solid #e0e0e0; padding: 0 12px; overflow-x: auto; scrollbar-width: none; touch-action: auto; overscroll-behavior-x: contain; }
   .rank-tabs::-webkit-scrollbar { display: none; }
   .rank-tab { font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 2px; color: #aaa; padding: 12px 16px 9px; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; transition: color 0.15s, border-color 0.15s; user-select: none; white-space: nowrap; flex-shrink: 0; }
   .rank-tab:hover { color: #0f1f38; }
@@ -257,6 +252,8 @@
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"THE WATCHER","url":"https://thewatcherjp.com","potentialAction":{"@type":"SearchAction","target":"https://thewatcherjp.com/search.html?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"THE WATCHER","url":"https://thewatcherjp.com","logo":{"@type":"ImageObject","url":"https://thewatcherjp.com/assets/logo-mark.png"},"sameAs":["https://x.com/THEWATCHER_JP","https://www.threads.com/@thewatcherjp"]}</script>
+<link rel="stylesheet" href="/assets/interaction.css">
+<script src="/assets/interaction.js"></script>
 </head>
 <body style="background:#ffffff;">
 <div style="background:#ffffff;min-height:100vh;">
@@ -537,20 +534,29 @@
     let drag = null, blockClick = false;
     const current = () => panels.findIndex(panel => panel.classList.contains('is-active'));
 
+    const spring = watcherSpring(-current() * root.clientWidth, x => {
+      root.style.setProperty('--offset', x + 'px');
+    });
     function sync(animate = true) {
       drag = null;
-      root.classList.toggle('settling', mobilePager.matches && animate);
-      root.style.setProperty('--offset', -100 * current() + '%');
+      const target = -current() * root.clientWidth;
+      if (animate && mobilePager.matches) spring.to(target);
+      else spring.set(target);
       panels.forEach(panel => { panel.inert = !panel.classList.contains('is-active'); });
     }
+    let width = root.clientWidth;
+    new ResizeObserver(() => {
+      if (width !== root.clientWidth) { width = root.clientWidth; sync(false); }
+    }).observe(root);
     mobilePager.addEventListener('change', () => sync(false));
     sync(false);
 
     root.addEventListener('pointerdown', e => {
       if (!e.isPrimary || e.button !== 0 || !mobilePager.matches || last < 1) return;
       blockClick = false;
+      spring.stop();
       drag = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp,
-               prev: e.clientX, velocity: 0, index: current(), active: false };
+               start: spring.x, width: root.clientWidth, active: false };
     });
     root.addEventListener('pointermove', e => {
       if (!drag || e.pointerId !== drag.id) return;
@@ -558,39 +564,36 @@
       if (!drag.active) {
         const dy = e.clientY - drag.y;
         if (Math.max(Math.abs(dx), Math.abs(dy)) < 6) return;
-        if (Math.abs(dy) >= Math.abs(dx)) { drag = null; return; }
+        if (Math.abs(dy) >= Math.abs(dx)) return sync();
         root.setPointerCapture(e.pointerId);
         drag.active = blockClick = true;
-        // Grab a moving slide at its actual position, not its destination.
-        drag.start = panels[0].getBoundingClientRect().left - root.getBoundingClientRect().left;
-        drag.width = root.clientWidth;
-        root.classList.remove('settling');
       }
-      const dt = e.timeStamp - drag.t;
-      if (dt > 0) {
-        drag.velocity = (e.clientX - drag.prev) / dt;
-        drag.prev = e.clientX;
-        drag.t = e.timeStamp;
-      }
-      const x = drag.start + dx;
-      const bound = Math.min(0, Math.max(-last * drag.width, x));
-      const extra = x - bound;
-      const resisted = extra / (3 + Math.abs(extra) / (drag.width * .15));
-      root.style.setProperty('--offset', (bound + resisted) + 'px');
+      const min = -last * drag.width;
+      const clamp = x => Math.max(min, Math.min(0, x));
+      // Invert existing resistance when grabbing a rebounding edge.
+      const edge = clamp(drag.start), extra = drag.start - edge;
+      const limit = drag.width * .15;
+      const raw = edge + 3 * extra / Math.max(.01, 1 - Math.abs(extra) / limit) + dx;
+      const spill = raw - clamp(raw);
+      const x = clamp(raw) + spill / (3 + Math.abs(spill) / limit);
+      const dt = Math.max(1, e.timeStamp - drag.t);
+      const v = Math.max(-2200, Math.min(2200, (x - spring.x) * 1000 / dt));
+      spring.set(x, v);
+      drag.t = e.timeStamp;
     });
     function finish(e) {
-      // Ignore capture transferred from an image or row to the pager.
       if (e.type === 'lostpointercapture' && e.target !== root) return;
       if (!drag || e.pointerId !== drag.id) return;
       const d = drag;
       drag = null;
-      if (!d.active) return;
+      if (!d.active) return sync();
+      if (e.type !== 'pointerup' || e.timeStamp - d.t > 80) spring.set(spring.x);
       if (e.type === 'pointerup') {
-        const speed = e.timeStamp - d.t < 80 && !reduceMotion.matches ? d.velocity : 0;
-        const projected = e.clientX - d.x + Math.max(-1, Math.min(1, speed)) * 160;
+        const base = Math.max(0, Math.min(last, Math.round(-d.start / d.width)));
+        const projected = spring.x + base * d.width + (reduceMotion.matches ? 0 : spring.velocity * .09);
         const step = Math.abs(projected) > d.width * .23 ? -Math.sign(projected) : 0;
-        const next = Math.max(0, Math.min(last, d.index + step));
-        if (next !== d.index) select(next);
+        const next = Math.max(0, Math.min(last, base + step));
+        if (next !== current()) return select(next);
       }
       sync();
     }
@@ -605,6 +608,7 @@
 
   let syncDrops, syncRanking;
   mobilePager.addEventListener('change', best5StartTimer);
+  reduceMotion.addEventListener('change', best5StartTimer);
 
   var best5Articles = [];
   var best5Idx = 0;
@@ -699,7 +703,7 @@
   function best5StartTimer() {
     clearInterval(best5Timer);
     clearTimeout(best5ResumeTimer);
-    if (mobilePager.matches || best5Articles.length < 2) return;
+    if (reduceMotion.matches || mobilePager.matches || best5Articles.length < 2) return;
     best5Timer = setInterval(function() {
       best5GoTo((best5Idx + 1) % best5Articles.length, false);
     }, BEST5_INTERVAL);
@@ -985,7 +989,7 @@
 
   // ページトップへスムーズスクロール
   function scrollToTop() {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth' });
   }
   (function() {
     var btn = document.getElementById('backToTop');

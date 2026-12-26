@@ -85,6 +85,8 @@ footer{background:#0f1f38;border-top:2px solid #c8a830}.footer-inner{padding:0 2
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"マストドン、死去した前ヴォーカル Brent Hinds を追悼する新曲発表 — THE WATCHER","description":"2000年に共同設立したバンドを去ってから5カ月後に事故死したBrent Hindsを追悼するマストドンの新曲が公開された。ベーシストのトロイ・サンダースとドラマーのBrann Dailorがボーカルを分担して歌う「Your Ghost…","image":"https://media.pitchfork.com/photos/6a202c7bfeb7e53a02bec039/16:9/w_1280,c_limit/Mastodon_credit-Deathcats.jpg","datePublished":"2026-06-03T13:40:00.000+00:00","dateModified":"2026-06-03T22:39:00.000Z","author":{"@type":"Organization","name":"THE WATCHER編集部","url":"https://thewatcherjp.com/about.html"},"publisher":{"@type":"NewsMediaOrganization","name":"THE WATCHER","url":"https://thewatcherjp.com","logo":{"@type":"ImageObject","url":"https://thewatcherjp.com/assets/logo-mark.png"}},"mainEntityOfPage":"https://thewatcherjp.com/articles/374913ba47ba8131a5b1db5152d75df1.html","inLanguage":"ja","isBasedOn":"https://pitchfork.com/news/mastodon-release-first-song-since-death-of-brent-hinds/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://thewatcherjp.com/"},{"@type":"ListItem","position":2,"name":"ライブ","item":"https://thewatcherjp.com/category/live.html"},{"@type":"ListItem","position":3,"name":"マストドン、死去した前ヴォーカル Brent Hinds を追悼する新曲発表"}]}</script>
+<link rel="stylesheet" href="/assets/interaction.css">
+<script src="/assets/interaction.js"></script>
 </head>
 <body style="background:#fff">
 <div style="background:#fff;min-height:100vh">
@@ -129,7 +131,7 @@ LINE</a>
 <a href="/contact.html" style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-decoration:none">お問い合わせ</a>
 <div style="font-size:10px;color:rgba(255,255,255,.25);letter-spacing:1px">© 2026 THE WATCHER</div>
 </div></div></footer>
-<button class="back-to-top" id="backToTop" aria-label="ページトップへ" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+<button class="back-to-top" id="backToTop" aria-label="ページトップへ" onclick="window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M12 4L4 12h5v8h6v-8h5L12 4z"/></svg>
 </button>
 <script>window.addEventListener('scroll',function(){var b=document.getElementById('backToTop');if(window.scrollY>200)b.classList.add('visible');else b.classList.remove('visible')},{passive:true})</script>
