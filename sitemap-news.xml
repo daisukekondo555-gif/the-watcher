@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/442913ba47ba810684eae6ed3a2bd87d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T11:12:00+00:00</news:publication_date>
+      <news:title>ブラック・ペアレントたちのユーモラスな「エルフ・オン・ザ・シェルフ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/442913ba47ba81d29bd7ed0b6a46f002.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T20:00:00+00:00</news:publication_date>
+      <news:title>J・フッドが230万ドルの強盗事件で複数の重罪で起訴</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/442913ba47ba8129bf26e91713ac2e4d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T20:21:00+00:00</news:publication_date>
+      <news:title>クループとハス・キングピンが新作でエミネムとDr.ドレーの役割を交替</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/442913ba47ba817f85cdd9e3776c7def.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:12:00+00:00</news:publication_date>
+      <news:title>フォーエバー・No.1：フランキー・ヴァリと映画『グリース』</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/442913ba47ba817095b0ea872fea8aeb.html</loc>
     <news:news>
       <news:publication>
@@ -43,17 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T05:00:00+00:00</news:publication_date>
       <news:title>ミーク・ミルがDJアカデミクスへのディス曲「AK-47」を発表</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/441913ba47ba81ef8725efb5ae7e28b6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:09:00+00:00</news:publication_date>
-      <news:title>DJサブリナ・ザ・ティーンエイジ・DJが新作3時間アルバムをリリース</news:title>
     </news:news>
   </url>
   <url>
