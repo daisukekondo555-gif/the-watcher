@@ -21,6 +21,7 @@ import re
 import time
 from typing import Optional
 
+from .name_guard import check_names
 from .publication_budget import Gemini, Exhausted
 from google.genai import types
 
@@ -223,7 +224,7 @@ def _apply_name_replacements(text: str, name_mapping: dict) -> str:
         return text
     for wrong, right in CORRECTIONS.items():
         text = text.replace(wrong, right)
-    return text
+    return check_names(text, 'translation')
 
 
 # --- Core helpers ------------------------------------------------------------

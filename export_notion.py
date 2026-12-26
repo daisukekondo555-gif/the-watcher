@@ -31,6 +31,8 @@ from pathlib import Path
 
 import requests
 
+from src.name_guard import check_names
+
 NOTION_VERSION = "2022-06-28"
 NOTION_BASE = "https://api.notion.com/v1"
 
@@ -181,8 +183,8 @@ def _page_to_article(page: dict) -> dict:
 
     article = {
         "id":           page["id"].replace("-", ""),
-        "title":        _text(p.get("タイトル", {})),
-        "summary":      _text(p.get("本文", {})),
+        "title":        check_names(_text(p.get("タイトル", {})), page["id"] + ':title'),
+        "summary":      check_names(_text(p.get("本文", {})), page["id"] + ':summary'),
         "category":     _select(p.get("カテゴリ", {})),
         "image_url":    image_url,
         "source_urls":  _text(p.get("元記事URL", {})),
