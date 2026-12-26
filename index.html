@@ -286,16 +286,6 @@
 <!-- AD SLOT -->
 <div class="ad-slot"><div class="ad-inner"><span>ADVERTISEMENT</span></div></div>
 
-<!-- TOPIC GUIDE -->
-<div class="sec-label"><span>TOPIC GUIDE</span></div>
-<div style="background:#0f1f38;padding:24px;">
-<a href="/topics/jay-z/" style="text-decoration:none;color:#ffffff;display:block;">
-<div style="font-family:'Bebas Neue',sans-serif;letter-spacing:3px;font-size:12px;color:#c8a830;margin-bottom:6px;">JAY-Z GUIDE</div>
-<div style="font-family:'Noto Serif JP',serif;font-size:20px;font-weight:900;line-height:1.6;">JAY-Z（ジェイ・Z）入門｜名盤・代表曲と2027年スーパーボウル</div>
-<div style="font-size:13px;color:rgba(255,255,255,.75);margin-top:6px;line-height:1.8;">まず聴く名盤2枚と3曲、出演の確定情報、背景を読む記事をまとめました →</div>
-</a>
-</div>
-
 <!-- LATEST NEWS -->
 <div class="sec-label"><span>LATEST NEWS</span></div>
 <div class="news-grid" id="latestGrid"></div>
@@ -305,6 +295,9 @@
 
 <!-- AD SLOT -->
 <div class="ad-slot"><div class="ad-inner"><span>ADVERTISEMENT</span></div></div>
+
+<!-- CATEGORY SECTIONS: CATEGORY_SECTIONS の順に動的生成 -->
+<div id="categorySections"></div>
 
 <!-- WATCH SECTION -->
 <div class="sec-label"><span>WATCH</span></div>
@@ -316,8 +309,15 @@
 <!-- AD SLOT -->
 <div class="ad-slot"><div class="ad-inner"><span>ADVERTISEMENT</span></div></div>
 
-<!-- CATEGORY SECTIONS: JS で動的生成 (ニュース / リリース / ビーフ / ライブ / チャート / ビジネス) -->
-<div id="categorySections"></div>
+<!-- TOPIC GUIDE -->
+<div class="sec-label"><span>TOPIC GUIDE</span></div>
+<div style="background:#0f1f38;padding:24px;">
+<a href="/topics/jay-z/" style="text-decoration:none;color:#ffffff;display:block;">
+<div style="font-family:'Bebas Neue',sans-serif;letter-spacing:3px;font-size:12px;color:#c8a830;margin-bottom:6px;">JAY-Z GUIDE</div>
+<div style="font-family:'Noto Serif JP',serif;font-size:20px;font-weight:900;line-height:1.6;">JAY-Z（ジェイ・Z）入門｜名盤・代表曲と2027年スーパーボウル</div>
+<div style="font-size:13px;color:rgba(255,255,255,.75);margin-top:6px;line-height:1.8;">まず聴く名盤2枚と3曲、出演の確定情報、背景を読む記事をまとめました →</div>
+</a>
+</div>
 
 <!-- RANKING -->
 <div class="sec-label"><span>RANKING</span></div>
@@ -655,11 +655,11 @@
 
   // ── カテゴリ別セクション動的生成 ──────────────────────────────────
   var CATEGORY_SECTIONS = [
+    { key: 'チャート',   label: 'CHART',    btnLabel: 'MORE CHART' },
     { key: 'リリース',   label: 'RELEASE',  btnLabel: 'MORE RELEASES' },
     { key: 'ビーフ',     label: 'BEEF',     btnLabel: 'MORE BEEF' },
     { key: 'ライブ',     label: 'LIVE',     btnLabel: 'MORE LIVE' },
     { key: 'ビジネス',   label: 'BUSINESS', btnLabel: 'MORE BUSINESS' },
-    { key: 'チャート',   label: 'CHART',    btnLabel: 'MORE CHART' },
   ];
 
   function renderCategorySections(allArticles) {
