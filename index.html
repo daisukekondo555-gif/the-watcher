@@ -61,6 +61,19 @@
   }
 
   @media (max-width: 767px) {
+    /* Keep the photo area dark during elastic overscroll, not the text below. */
+    .best5-slideshow {
+      --photo-height: 260px;
+      background: linear-gradient(#0f1f38 var(--photo-height), #fff var(--photo-height));
+    }
+    .best5-img-wrap { height: var(--photo-height); }
+    /* A swipe starts as a press. Don't dim or scale the translated slide. */
+    #best5Slideshow > .best5-slide {
+      scale: none;
+      filter: none;
+      opacity: 1;
+      -webkit-tap-highlight-color: transparent;
+    }
     .best5-slideshow, #categoryRanking {
       display: flex;
       overflow: clip;
