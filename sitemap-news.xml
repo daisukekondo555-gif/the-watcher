@@ -188,26 +188,4 @@
       <news:title>パティ・ラベルがアトランタのチャリティで370万ドル以上を調達</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/440913ba47ba817d81c2f99a840e59d9.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T01:00:00+00:00</news:publication_date>
-      <news:title>ジョーダン 6 リングス「ジョージタウン」の公式画像が2027年向けに公開</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/440913ba47ba8191b549e9c207a3b215.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T00:00:00+00:00</news:publication_date>
-      <news:title>アンドレ3000、BTSのシンガポール公演バックステージで「Hey Ya!」ダンスに笑顔</news:title>
-    </news:news>
-  </url>
 </urlset>

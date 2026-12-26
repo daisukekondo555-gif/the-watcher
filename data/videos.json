@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-25T22:37:02.631306+00:00",
-  "total": 6138,
+  "generated_at": "2026-12-26T02:48:34.732323+00:00",
+  "total": 6142,
   "videos": [
+    {
+      "id": "5C06xjBx0O4",
+      "title": "Trey Eighty | On The Radar Christmas Cypher (2026 EDITION)",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-26T02:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/5C06xjBx0O4/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "Svz12pNbiCo",
+      "title": "Lena X | On The Radar Christmas Cypher (2026 EDITION)",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-26T01:00:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/Svz12pNbiCo/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "obU25twcqG0",
+      "title": "\"PUT ME ON!!!!\" OMAR GOODING CALLS OUT 50 CENT",
+      "channel_name": "Math Hoffa",
+      "category": "INTERVIEWS",
+      "published_at": "2026-12-26T00:00:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/obU25twcqG0/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "qovrAJkl248",
+      "title": "IMNOTARAPPER. | On The Radar Christmas Cypher (2026 EDITION)",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-25T23:00:00.000+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/qovrAJkl248/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "PkiLCYo5yCs",
       "title": "\"BET MADE BABY BOY A CULT CLASSIC!!!\" OMAR GOODING ON SWEETPEA",
