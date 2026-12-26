@@ -58,6 +58,37 @@
     .best5-img-wrap img { object-fit: contain; object-position: center center; }
   }
 
+  @media (max-width: 767px) {
+    .best5-slideshow, #categoryRanking {
+      display: flex;
+      overflow: clip;
+      touch-action: pan-y pinch-zoom;
+    }
+    .best5-slide, #categoryRanking .rank-col {
+      display: block;
+      box-sizing: border-box;
+      flex: 0 0 100%;
+      min-width: 0;
+      opacity: 1;
+      transition: none;
+      transform: translateX(var(--offset, 0%));
+      overflow-wrap: anywhere;
+    }
+    .best5-dot::before { content: ''; position: absolute; inset: -9px -4px; }
+    .best5-dot { position: relative; }
+    .best5-dots { gap: 15px; }
+    .best5-dot:not(.is-active)::before { inset: -10px -8px; }
+    .best5-slideshow img, #categoryRanking img { -webkit-user-drag: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .settling > .best5-slide, #categoryRanking.settling > .rank-col {
+        transition: transform 320ms cubic-bezier(.2,.75,.25,1);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .best5-dot, .rank-tab, .rank-thumb img { transition: none; }
+    }
+  }
+
   /* DROPS DATE */
   .drops-date { font-family: 'Noto Sans JP', sans-serif !important; font-size: 13px !important; letter-spacing: 1px !important; color: #888 !important; font-weight: 400; white-space: nowrap; }
 
@@ -149,7 +180,8 @@
   }
 
   /* パネル（タブ選択で切り替え） */
-  #categoryRanking .rank-col { display: none; padding: 20px 20px; }
+  #categoryRanking .rank-col { padding: 20px; }
+  @media (min-width: 768px) { #categoryRanking .rank-col { display: none; } }
   #categoryRanking .rank-col.is-active { display: block; }
   #categoryRanking .rank-col-header { display: none; }
 
@@ -495,6 +527,85 @@
   }
 
   // TODAY'S DROPS — スライドショー (既存カルーセル UI を流用)
+  const mobilePager = matchMedia('(max-width: 767px)');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Keep native vertical scrolling and pinch zoom. Translate all panels together.
+  function bindPager(root, select) {
+    const panels = Array.from(root.children);
+    const last = panels.length - 1;
+    let drag = null, blockClick = false;
+    const current = () => panels.findIndex(panel => panel.classList.contains('is-active'));
+
+    function sync(animate = true) {
+      drag = null;
+      root.classList.toggle('settling', mobilePager.matches && animate);
+      root.style.setProperty('--offset', -100 * current() + '%');
+      panels.forEach(panel => { panel.inert = !panel.classList.contains('is-active'); });
+    }
+    mobilePager.addEventListener('change', () => sync(false));
+    sync(false);
+
+    root.addEventListener('pointerdown', e => {
+      if (!e.isPrimary || e.button !== 0 || !mobilePager.matches || last < 1) return;
+      blockClick = false;
+      drag = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp,
+               prev: e.clientX, velocity: 0, index: current(), active: false };
+    });
+    root.addEventListener('pointermove', e => {
+      if (!drag || e.pointerId !== drag.id) return;
+      const dx = e.clientX - drag.x;
+      if (!drag.active) {
+        const dy = e.clientY - drag.y;
+        if (Math.max(Math.abs(dx), Math.abs(dy)) < 6) return;
+        if (Math.abs(dy) >= Math.abs(dx)) { drag = null; return; }
+        root.setPointerCapture(e.pointerId);
+        drag.active = blockClick = true;
+        // Grab a moving slide at its actual position, not its destination.
+        drag.start = panels[0].getBoundingClientRect().left - root.getBoundingClientRect().left;
+        drag.width = root.clientWidth;
+        root.classList.remove('settling');
+      }
+      const dt = e.timeStamp - drag.t;
+      if (dt > 0) {
+        drag.velocity = (e.clientX - drag.prev) / dt;
+        drag.prev = e.clientX;
+        drag.t = e.timeStamp;
+      }
+      const x = drag.start + dx;
+      const bound = Math.min(0, Math.max(-last * drag.width, x));
+      const extra = x - bound;
+      const resisted = extra / (3 + Math.abs(extra) / (drag.width * .15));
+      root.style.setProperty('--offset', (bound + resisted) + 'px');
+    });
+    function finish(e) {
+      // Ignore capture transferred from an image or row to the pager.
+      if (e.type === 'lostpointercapture' && e.target !== root) return;
+      if (!drag || e.pointerId !== drag.id) return;
+      const d = drag;
+      drag = null;
+      if (!d.active) return;
+      if (e.type === 'pointerup') {
+        const speed = e.timeStamp - d.t < 80 && !reduceMotion.matches ? d.velocity : 0;
+        const projected = e.clientX - d.x + Math.max(-1, Math.min(1, speed)) * 160;
+        const step = Math.abs(projected) > d.width * .23 ? -Math.sign(projected) : 0;
+        const next = Math.max(0, Math.min(last, d.index + step));
+        if (next !== d.index) select(next);
+      }
+      sync();
+    }
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(type => root.addEventListener(type, finish));
+    root.addEventListener('click', e => {
+      if (!blockClick || !e.detail) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    }, true);
+    return sync;
+  }
+
+  let syncDrops, syncRanking;
+  mobilePager.addEventListener('change', best5StartTimer);
+
   var best5Articles = [];
   var best5Idx = 0;
   var best5Timer = null;
@@ -534,6 +645,7 @@
     }).join('');
 
     best5Idx = 0;
+    syncDrops = bindPager(el, i => best5GoTo(i, true));
     best5StartTimer();
     renderBest5Cards(articles);
   }
@@ -576,7 +688,8 @@
       dot.classList.toggle('is-active', parseInt(dot.dataset.idx) === best5Idx);
     });
 
-    if (manual) {
+    syncDrops();
+    if (manual && !mobilePager.matches) {
       clearInterval(best5Timer);
       clearTimeout(best5ResumeTimer);
       best5ResumeTimer = setTimeout(best5StartTimer, BEST5_PAUSE);
@@ -585,6 +698,8 @@
 
   function best5StartTimer() {
     clearInterval(best5Timer);
+    clearTimeout(best5ResumeTimer);
+    if (mobilePager.matches || best5Articles.length < 2) return;
     best5Timer = setInterval(function() {
       best5GoTo((best5Idx + 1) % best5Articles.length, false);
     }, BEST5_INTERVAL);
@@ -748,16 +863,23 @@
         (rows || '<div style="font-size:12px;color:#ccc;padding:8px 0;">記事なし</div>') +
       '</div>';
     }).join('');
+    syncRanking = bindPager(document.getElementById('categoryRanking'), i => switchRankTab(cats[i]));
   }
 
-  // タブ切り替え（デスクトップ）
+  // タブとスワイプの選択状態を同期
   function switchRankTab(cat) {
     document.querySelectorAll('#categoryRanking .rank-col').forEach(function(el) {
       el.classList.toggle('is-active', el.dataset.cat === cat);
     });
     document.querySelectorAll('#rankTabs .rank-tab').forEach(function(el) {
       el.classList.toggle('is-active', el.textContent === cat);
+      if (mobilePager.matches && el.textContent === cat) {
+        const tabs = el.parentElement;
+        tabs.scrollTo({ left: el.offsetLeft - (tabs.clientWidth - el.offsetWidth) / 2,
+                        behavior: reduceMotion.matches ? 'instant' : 'smooth' });
+      }
     });
+    syncRanking();
   }
 
   // TRENDING TAGS（ハッシュタグ出現頻度集計）
