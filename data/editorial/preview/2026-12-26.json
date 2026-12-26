@@ -291,7 +291,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "SOURCE SPORTS: Rob Manfred Responds To Congress, Claims MLB Has Lost Money For 7 Straight Seasons Without Providing Requested Financial Records",
@@ -316,7 +316,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Bad Bunny’s Un Verano Sin Ti Crosses 25 Billion Spotify Streams",
@@ -341,32 +341,23 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Future Accused Of Rape In New Sexual Assault Lawsuit",
    "url": "https://www.hotnewhiphop.com/1018942-future-rape-allegations-new-lawsuit",
    "source_name": "HotNewHipHop",
-   "score": 45,
-   "breakdown": {
-    "fame": 8,
-    "heat": 7,
-    "japan": 5,
-    "freshness": 6,
-    "photo": 6,
-    "legend": 6,
-    "underground": 3,
-    "society": 4
-   },
-   "quality": 7,
-   "reason": "Details on the sexual assault lawsuit filed against Future by Brittni Mealy.",
-   "change": "",
-   "days_delayed": null,
-   "matched_title": "フューチャー、元恋人から性的暴行やDVなどで提訴される",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
    "page_id": null,
    "title_ja": null,
-   "decision": "duplicate",
-   "detail": "published within 7 days"
+   "decision": "deferred",
+   "detail": "scoring unavailable"
   },
   {
    "title": "Meek Mill Delivers Brutal Disses Against DJ Akademiks On “AK-47”",
@@ -391,7 +382,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Blue Nile’s Robert Bell Dies at 74",
@@ -416,7 +407,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
@@ -441,7 +432,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’",
@@ -466,7 +457,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jake Paul Promised To Retire If He Lost… So What Happened?",
@@ -516,7 +507,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut",
@@ -541,7 +532,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Forever No. 1: Frankie Valli, ‘Grease’",
@@ -566,7 +557,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "2 Chainz Reveals Two Albums Are Coming In 2027",
@@ -591,7 +582,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "How To Watch The NBA’s Christmas Day Games: Schedule, Start Times & TV Channels",
@@ -616,7 +607,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "J Hood Faces Felony Charges In $2.3M Burglary Case",
@@ -641,7 +632,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Best Netflix Shows and Movies for the Holidays Right Now",
@@ -666,7 +657,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Inside Black Parents’ Hilarious New ‘Elf on the Shelf’ Era",
@@ -691,7 +682,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "What Happened to the Black Pastor? 30 Years After ‘The Preacher’s Wife,’ We Need to Talk",
@@ -716,7 +707,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: Fat Joe’s Defamation Suit Prompts Judge To Seek Counsel For Ex-Hypeman",
@@ -741,7 +732,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "translation failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Root Exclusive: How Two Guinean Immigrants Built a Beverage Empire From Their Kitchen",
@@ -766,7 +757,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "White Classic Christmas Movies Black People Can’t Help But Love!",
@@ -791,32 +782,23 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "How Marco Robinson Built a Three-Decade Track Record on Documented Results",
    "url": "https://thesource.com/2026/12/25/how-marco-robinson-built-a-three-decade-track-record-on-documented-results/",
    "source_name": "The Source",
-   "score": 28,
-   "breakdown": {
-    "fame": 3,
-    "heat": 3,
-    "japan": 2,
-    "freshness": 5,
-    "photo": 4,
-    "legend": 4,
-    "underground": 3,
-    "society": 4
-   },
-   "quality": 5,
-   "reason": "起業家マルコ・ロビンソンの3年間の実績を紹介するプレスリリース風記事。",
-   "change": "",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
    "days_delayed": null,
    "matched_title": null,
    "page_id": null,
    "title_ja": null,
    "decision": "excluded",
-   "detail": "off topic"
+   "detail": "off topic / J-POP"
   },
   {
    "title": "Books Every Black Reader Should Have On Their Bookshelf",
@@ -841,41 +823,192 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Alchemist Museum Of Sound – EP by The Alchemist",
    "url": "https://www.hotnewhiphop.com/1018924-the-alchemist-museum-of-sound",
    "source_name": "HotNewHipHop",
-   "score": 26,
-   "breakdown": {
-    "fame": 4,
-    "heat": 3,
-    "japan": 3,
-    "freshness": 4,
-    "photo": 2,
-    "legend": 5,
-    "underground": 3,
-    "society": 2
-   },
-   "quality": 5,
-   "reason": "ザ・アルケミストの新作ミュージアム・オブ・サウンドEPの紹介だが著者紹介で途切れている。",
-   "change": "",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
    "days_delayed": null,
    "matched_title": null,
    "page_id": null,
    "title_ja": null,
    "decision": "excluded",
-   "detail": "off topic"
+   "detail": "off topic / J-POP"
+  },
+  {
+   "title": "6ix9ine Locker Room Photo Has NHL’s Youngest Active Captain Apologizing",
+   "url": "https://allhiphop.com/news/6ix9ine-macklin-celebrini-sharks-apology/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Nelly Brings Christmas Eve Gifts To Children At St. Louis Hospital",
+   "url": "https://allhiphop.com/news/nelly-brings-christmas-eve-gifts-to-children-at-st-louis-hospital/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Cardi B, Gucci Mane & Quavo Lead Hip-Hop’s Christmas Gift Roundup",
+   "url": "https://allhiphop.com/news/cardi-b-gucci-mane-quavo-lead-hip-hops-christmas-gift-roundup/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Chance The Rapper Predicts Chicago Shop Owners Could Finance New Labels",
+   "url": "https://allhiphop.com/news/chance-the-rapper-chicago-trade-businesses-record-labels/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "6ix9ine’s Sharks Locker Room Visit Draws Rebuke From Alternate Captain & Wife",
+   "url": "https://allhiphop.com/news/6ix9ine-sharks-alexander-wennberg-felicia-locker-room/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "50 Cent Plots Floyd Mayweather Doc Bigger Than Diddy Doc",
+   "url": "https://allhiphop.com/rumors/50-cent-floyd-mayweather-the-goat-documentary-diddy-feud/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Shyne Thinks Hip-Hop Has Yet To Hear His Best Work",
+   "url": "https://allhiphop.com/news/shyne-hip-hop-has-yet-to-hear-his-best-work/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "50 Cent Unveils Floyd Mayweather Documentary “The GOAT” Amid Their Legal Battle",
+   "url": "https://allhiphop.com/news/50-cent-unveils-floyd-mayweather-documentary-the-goat-amid-their-legal-battle/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Metta World Peace Says Diddy Never Delivered His Promised Rolex",
+   "url": "https://allhiphop.com/news/metta-world-peace-diddy-rolex-rucker-park/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Lamar Odom Invokes His Celebrity During DUI Stop In Newly Released Footage",
+   "url": "https://allhiphop.com/news/lamar-odom-las-vegas-dui-bodycam-video/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
   }
  ],
  "usage": {
   "day_pt": "2026-12-25",
-  "selection": 2,
+  "selection": 3,
   "translation": 38,
   "sns": 29,
   "weekly": 0,
-  "used": 69,
-  "remaining": 431
+  "used": 70,
+  "remaining": 430
  }
 }
