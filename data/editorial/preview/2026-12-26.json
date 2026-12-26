@@ -226,27 +226,27 @@
    "detail": "new"
   },
   {
-   "title": "EXCLUSIVE: Finesse2Tymes Faces January Hearing On Two Texas Felony Charges",
-   "url": "https://allhiphop.com/news/finesse2tymes-rusk-county-january14-felony-hearing/",
+   "title": "Numskull Recalls Two-And-A-Half-Year Wait For ‘I Got 5 On It’",
+   "url": "https://allhiphop.com/news/numskull-luniz-i-got-5-on-it-delay/",
    "source_name": "AllHipHop",
-   "score": 27,
+   "score": 33,
    "breakdown": {
-    "fame": 4,
+    "fame": 6,
     "heat": 4,
-    "japan": 2,
+    "japan": 3,
     "freshness": 5,
     "photo": 4,
-    "legend": 3,
-    "underground": 3,
+    "legend": 8,
+    "underground": 1,
     "society": 2
    },
-   "quality": 6,
-   "reason": "Finesse2Tymes faces January pretrial hearing on Texas felony charges.",
+   "quality": 7,
+   "reason": "Lunizのメンバーであるナムスカルが1995年のヒット曲「I Got 5 on It」の制作秘話を回顧。",
    "change": "",
    "days_delayed": null,
    "matched_title": null,
-   "page_id": "441913ba47ba81df800dd45aab5e9d38",
-   "title_ja": "フィネス2タイムズ、テキサス州での2件の重罪に関する公判前審理が2027年1月に決定",
+   "page_id": "442913ba47ba817095b0ea872fea8aeb",
+   "title_ja": "ナムスキル、「アイ・ガット・5・オン・イット」の発売まで2年半かかったと回想",
    "decision": "accepted",
    "detail": "new"
   }
@@ -357,7 +357,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Meek Mill Delivers Brutal Disses Against DJ Akademiks On “AK-47”",
@@ -855,7 +855,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nelly Brings Christmas Eve Gifts To Children At St. Louis Hospital",
@@ -871,7 +871,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Cardi B, Gucci Mane & Quavo Lead Hip-Hop’s Christmas Gift Roundup",
@@ -887,7 +887,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Chance The Rapper Predicts Chicago Shop Owners Could Finance New Labels",
@@ -903,7 +903,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "6ix9ine’s Sharks Locker Room Visit Draws Rebuke From Alternate Captain & Wife",
@@ -919,7 +919,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "50 Cent Plots Floyd Mayweather Doc Bigger Than Diddy Doc",
@@ -935,7 +935,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Shyne Thinks Hip-Hop Has Yet To Hear His Best Work",
@@ -951,7 +951,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "50 Cent Unveils Floyd Mayweather Documentary “The GOAT” Amid Their Legal Battle",
@@ -967,7 +967,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Metta World Peace Says Diddy Never Delivered His Promised Rolex",
@@ -983,7 +983,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lamar Odom Invokes His Celebrity During DUI Stop In Newly Released Footage",
@@ -999,16 +999,91 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "Jacky Liang’s Killing Draws $25 Million For Victim Support & Subway Safety",
+   "url": "https://allhiphop.com/news/jacky-liang-asian-american-safety-fund/",
+   "source_name": "AllHipHop",
+   "score": 45,
+   "breakdown": {
+    "fame": 5,
+    "heat": 7,
+    "japan": 6,
+    "freshness": 8,
+    "photo": 5,
+    "legend": 3,
+    "underground": 3,
+    "society": 8
+   },
+   "quality": 8,
+   "reason": "ジャッキー・リャン殺害事件に関する大きな進展であり、大規模な資金拠出と安全対策の新イニシアチブを報じている。",
+   "change": "ジャッキー・リャンの事件に関連し、被害者支援や地下鉄の安全性向上に向けて2,500万ドルの民間基金が立ち上げられた。",
+   "days_delayed": 1,
+   "matched_title": "ジャッキー法案、重大な交通機関での犯罪における青年犯罪者ステータスを禁止へ",
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Mariah Carey Loses Nine-Year Christmas Eve Spotify Streak To Wham!",
+   "url": "https://allhiphop.com/news/mariah-carey-loses-nine-year-christmas-eve-spotify-streak-to-wham/",
+   "source_name": "AllHipHop",
+   "score": 42,
+   "breakdown": {
+    "fame": 8,
+    "heat": 6,
+    "japan": 4,
+    "freshness": 8,
+    "photo": 5,
+    "legend": 7,
+    "underground": 1,
+    "society": 3
+   },
+   "quality": 8,
+   "reason": "マライアのクリスマス記録に関する続報だが、Wham!に1位を奪われた新たな事実を伝えている。",
+   "change": "マライア・キャリーがホリデーシーズンのSpotifyデイリーチャート1位をWham!に奪われ、9年間の連続記録が途切れた。",
+   "days_delayed": 1,
+   "matched_title": "マライア・キャリーの名曲、ダブルダイヤモンド認定",
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Jon Batiste Describes Emotional Studio Sessions With Michael B. Jordan",
+   "url": "https://allhiphop.com/news/jon-batiste-michael-b-jordan-thomas-crown-affair-score/",
+   "source_name": "AllHipHop",
+   "score": 35,
+   "breakdown": {
+    "fame": 7,
+    "heat": 4,
+    "japan": 3,
+    "freshness": 7,
+    "photo": 6,
+    "legend": 5,
+    "underground": 1,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "ジョン・バティステとマイケル・B・ジョーダンの映画音楽制作におけるエモーショナルなスタジオセッションについて。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
   }
  ],
  "usage": {
-  "day_pt": "2026-12-25",
-  "selection": 3,
-  "translation": 38,
-  "sns": 29,
+  "day_pt": "2026-12-26",
+  "selection": 1,
+  "translation": 5,
+  "sns": 4,
   "weekly": 0,
-  "used": 70,
-  "remaining": 430
+  "used": 10,
+  "remaining": 490
  }
 }
