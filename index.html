@@ -44,6 +44,8 @@
 
   /* TODAY'S DROPS SLIDESHOW */
   .best5-slideshow { display: grid; overflow: hidden; background: #fff; border-bottom: 2px solid #0f1f38; cursor: pointer; min-height: 440px; }
+  .best5-slideshow { user-select: none; -webkit-user-select: none; touch-action: pan-y pinch-zoom; }
+  .best5-slideshow img { -webkit-user-drag: none; }
   .best5-slide { grid-area: 1 / 1; width: 100%; opacity: 0; transition: opacity 0.55s ease; pointer-events: none; }
   .best5-slide.is-active { opacity: 1; pointer-events: auto; }
   .best5-img-wrap { position: relative; width: 100%; height: 260px; overflow: hidden; background: linear-gradient(135deg, #0f1f38 0%, #1c3060 100%); }
@@ -78,7 +80,7 @@
     .best5-dot { position: relative; }
     .best5-dots { gap: 15px; }
     .best5-dot:not(.is-active)::before { inset: -10px -8px; }
-    .best5-slideshow img, #categoryRanking img { -webkit-user-drag: none; }
+    #categoryRanking img { -webkit-user-drag: none; }
     @media (prefers-reduced-motion: reduce) {
       .best5-dot, .rank-tab, .rank-thumb img { transition: none; }
     }
@@ -528,7 +530,7 @@
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
   // Keep native vertical scrolling and pinch zoom. Translate all panels together.
-  function bindPager(root, select) {
+  function bindPager(root, select, { desktop = false, onDrag } = {}) {
     const panels = Array.from(root.children);
     const last = panels.length - 1;
     let drag = null, blockClick = false;
@@ -538,6 +540,7 @@
       root.style.setProperty('--offset', x + 'px');
     });
     function sync(animate = true) {
+      if (drag && onDrag) onDrag(false);
       drag = null;
       const target = -current() * root.clientWidth;
       if (animate && mobilePager.matches) spring.to(target);
@@ -552,7 +555,8 @@
     sync(false);
 
     root.addEventListener('pointerdown', e => {
-      if (!e.isPrimary || e.button !== 0 || !mobilePager.matches || last < 1) return;
+      if (!e.isPrimary || e.button !== 0 || (!desktop && !mobilePager.matches) || last < 1) return;
+      if (onDrag) onDrag(true);
       blockClick = false;
       spring.stop();
       drag = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp,
@@ -585,7 +589,6 @@
       if (e.type === 'lostpointercapture' && e.target !== root) return;
       if (!drag || e.pointerId !== drag.id) return;
       const d = drag;
-      drag = null;
       if (!d.active) return sync();
       if (e.type !== 'pointerup' || e.timeStamp - d.t > 80) spring.set(spring.x);
       if (e.type === 'pointerup') {
@@ -597,7 +600,9 @@
       }
       sync();
     }
-    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(type => root.addEventListener(type, finish));
+    // A mouse can leave the pager before horizontal capture starts.
+    ['pointerup', 'pointercancel'].forEach(type => window.addEventListener(type, finish));
+    root.addEventListener('lostpointercapture', finish);
     root.addEventListener('click', e => {
       if (!blockClick || !e.detail) return;
       e.preventDefault();
@@ -607,13 +612,12 @@
   }
 
   let syncDrops, syncRanking;
-  mobilePager.addEventListener('change', best5StartTimer);
-  reduceMotion.addEventListener('change', best5StartTimer);
+  reduceMotion.addEventListener('change', () => best5StartTimer());
 
   var best5Articles = [];
   var best5Idx = 0;
   var best5Timer = null;
-  var best5ResumeTimer = null;
+  var best5Dragging = false;
   var BEST5_INTERVAL = 4500;
   var BEST5_PAUSE    = 8000;
 
@@ -649,7 +653,13 @@
     }).join('');
 
     best5Idx = 0;
-    syncDrops = bindPager(el, i => best5GoTo(i, true));
+    syncDrops = bindPager(el, i => best5GoTo(i, true), {
+      desktop: true,
+      onDrag(active) {
+        best5Dragging = active;
+        best5StartTimer(BEST5_PAUSE);
+      }
+    });
     best5StartTimer();
     renderBest5Cards(articles);
   }
@@ -679,6 +689,7 @@
   }
 
   function best5GoTo(idx, manual) {
+    if (manual) best5StartTimer(BEST5_PAUSE);
     if (!best5Articles.length || idx === best5Idx) return;
     var slides = document.querySelectorAll('.best5-slide');
     if (!slides[idx]) return;
@@ -693,20 +704,15 @@
     });
 
     syncDrops();
-    if (manual && !mobilePager.matches) {
-      clearInterval(best5Timer);
-      clearTimeout(best5ResumeTimer);
-      best5ResumeTimer = setTimeout(best5StartTimer, BEST5_PAUSE);
-    }
+    if (!manual) best5StartTimer();
   }
 
-  function best5StartTimer() {
-    clearInterval(best5Timer);
-    clearTimeout(best5ResumeTimer);
-    if (reduceMotion.matches || mobilePager.matches || best5Articles.length < 2) return;
-    best5Timer = setInterval(function() {
+  function best5StartTimer(delay = BEST5_INTERVAL) {
+    clearTimeout(best5Timer);
+    if (best5Dragging || reduceMotion.matches || best5Articles.length < 2) return;
+    best5Timer = setTimeout(function() {
       best5GoTo((best5Idx + 1) % best5Articles.length, false);
-    }, BEST5_INTERVAL);
+    }, delay);
   }
 
   // ニュースカード HTML 生成（画像上・タイトル下グリッド型）
