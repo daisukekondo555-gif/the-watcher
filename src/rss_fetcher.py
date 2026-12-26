@@ -250,6 +250,27 @@ def _extract_image_from_html(soup: BeautifulSoup) -> Optional[str]:
     return None
 
 
+_BIO_HEADING = re.compile(
+    r"(?:^|\n)\s*(?:about (?:the |our )?(?:author|writer)|author bio(?:graphy)?|著者紹介|筆者紹介)\s*(?=[:：\n]|$)", re.I
+)
+_PROFILE = re.compile(
+    r"^.{1,75}?\bis (?:currently )?(?:the |an? )?(?:current |senior |staff |freelance |managing )*"
+    r"(?:editor(?:[- ]in[- ]chief)?|writer|journalist|reporter|contributor) (?:of|at|for|with)\b",
+    re.I,
+)
+
+
+def _article_text(text: str) -> str:
+    """Keep the story before an author block; reject standalone bios and interstitials."""
+    text = _BIO_HEADING.split(text, maxsplit=1)[0].strip()
+    if _PROFILE.match(text) or re.match(
+        r"(?:please enable javascript|enable javascript and cookies|verify you are human|"
+        r"just a moment\.\.\.|subscribe to (?:continue reading|unlock)|access denied\b)", text, re.I
+    ):
+        return ""
+    return text
+
+
 def _enrich_content(article: dict, html: str) -> None:
     """RSS content が短い場合、trafilatura でページ本文を補完する。
     trafilatura 結果が RSS より短ければ RSS をそのまま維持 (フォールバック)。"""
@@ -268,6 +289,12 @@ def _enrich_content(article: dict, html: str) -> None:
         logger.debug(f"trafilatura failed for {article.get('url','')}: {e}")
         return
 
+    page_text = _article_text(page_text)
+    if not page_text:
+        # Song pages often have only a short description plus a long author card.
+        meta = BeautifulSoup(html, "html.parser").select_one('meta[name="description"], meta[property="og:description"]')
+        if meta and not current:
+            page_text = _article_text(meta.get("content", ""))
     if len(page_text) > len(current):
         article["content"] = page_text[:8000]
 
@@ -359,8 +386,11 @@ def _parse_date(entry) -> str:
 
 def _clean_text(html: str) -> str:
     """Strip HTML tags and normalise whitespace."""
-    text = BeautifulSoup(html, "html.parser").get_text(separator=" ", strip=True)
-    return re.sub(r"\s{2,}", " ", text)
+    soup = BeautifulSoup(html, "html.parser")
+    for node in soup.select('.author-bio, .author-box, .author-profile, .about-author, [itemprop="author"]'):
+        node.decompose()
+    text = _article_text(soup.get_text(separator="\n", strip=True))
+    return " ".join(text.split())
 
 
 def _fetch_source(source: dict, max_articles: int, max_age_hours: int) -> list[dict]:
@@ -537,5 +567,6 @@ def fetch_all(sources: list[dict], max_articles: int = 20, max_age_hours: int = 
         a.pop("_rss_entry", None)
 
     # Sort newest-first
+    all_articles = [a for a in all_articles if a.get("content", "").strip()]
     all_articles.sort(key=lambda a: a["published"], reverse=True)
     return all_articles

@@ -169,6 +169,51 @@ def _load_existing_articles() -> list[dict]:
 
 
 # ── Notion fetch ─────────────────────────────────────────────────────────
+# HNHH music pages imported as the author card. Only replace the bad Notion
+# version; a subsequent human edit to the story must take precedence.
+_MUSIC_REPAIRS = {
+    "441913ba47ba8132855cf192bbba27e1": (
+        "ミーク・ミルがDJアカデミクスへのディス曲「AK-47」を発表",
+        "ミーク・ミル（Meek Mill）が2026年12月25日、DJアカデミクス（DJ Akademiks）に向けたディス曲「AK-47」を発表した。\n"
+        "HotNewHipHopはクリスマス当日に新曲を紹介。曲名には「DJ Akademiks Diss」と添えられ、ミークが誰に向けてラップしているのかを明示している。",
+        "#MeekMill #DJAkademiks #HipHopNews",
+    ),
+    "439913ba47ba81278f9de9e5c5ac3d7c": (
+        "Sk8starが『After The Gala』収録曲「Celine」を発表",
+        "Sk8starが2026年12月16日に新曲「Celine」を発表した。収録作は『After The Gala』。HotNewHipHopは、アンダーグラウンドで存在感を増すSk8starの実力が伝わる一曲として紹介している。",
+        "#Sk8star #Celine #AfterTheGala",
+    ),
+    "438913ba47ba813cae30d0154e1382b8": (
+        "CZARFACEのアルバム『Feature Presentation』がストリーミング解禁",
+        "CZARFACEが2026年11月27日に発表したアルバム『Feature Presentation』が、12月16日にストリーミング配信を開始した。収録曲には「Steppin’ With The Steppers」「Rhyme Scheme」のほか、Frankie Pulitzerが参加した「Hello Hello」が並ぶ。",
+        "#CZARFACE #FeaturePresentation #FrankiePulitzer",
+    ),
+    "437913ba47ba81479108c6e02361aeb3": (
+        "ティー・グリズリーが新曲「Merry Christmas」を発表",
+        "ティー・グリズリー（Tee Grizzley）が2026年12月15日、新曲「Merry Christmas」を発表した。クリスマスを題材にしたヒップホップ曲で、HotNewHipHopは祝日から緩やかに着想を得た作品と紹介している。",
+        "#TeeGrizzley #MerryChristmas #HipHop",
+    ),
+    "437913ba47ba81b39256e0abad8813a9": (
+        "Loe Shimmyがシングル「Off The Ground」をリリース",
+        "Loe Shimmyが2026年12月14日に新たなシングル「Off The Ground」をリリースした。HotNewHipHopは、Loe Shimmyが活躍を続けた一年の締めくくりに届いた新曲として取り上げている。",
+        "#LoeShimmy #OffTheGround #HipHop",
+    ),
+    "436913ba47ba811aa62ac0dd233af8db": (
+        "マシン・ガン・ケリーとDoe Boyが「06 Cleveland」で共演",
+        "マシン・ガン・ケリー（Machine Gun Kelly）とDoe Boyが、2026年12月11日にコラボ曲「06 Cleveland」を発表した。HotNewHipHopは、クリーブランドの名をタイトルに掲げた2人の共演がラップシーンで好評を得ていると伝えている。",
+        "#MachineGunKelly #DoeBoy #06Cleveland",
+    ),
+}
+
+
+def _repair_author_card(article: dict) -> None:
+    repair = _MUSIC_REPAIRS.get(article["id"])
+    intro = article["summary"][:150]
+    if repair and "編集長" in intro and ("Alexander Cole" in intro or "アレクサンダー・コール" in intro):
+        article["title"], article["summary"], article["hashtags"] = repair
+        article["category"] = "リリース"
+
+
 def _page_to_article(page: dict) -> dict:
     p = page.get("properties", {})
     image_url = _url(p.get("画像URL", {}))
@@ -195,6 +240,7 @@ def _page_to_article(page: dict) -> dict:
     }
     if warning:
         article["translation_warning"] = warning
+    _repair_author_card(article)
     return article
 
 

@@ -24,6 +24,30 @@ def item(i):
                 content=f"Only fact {i}", published=NOW.isoformat())
 
 
+class BodyExtractionTests(unittest.TestCase):
+    def test_author_card_does_not_replace_rss(self):
+        from src.rss_fetcher import _enrich_content
+        article = {"content": "A new single."}
+        bio = "About The Author\nExample Name is the current editor-in-chief of Example."
+        with patch("src.rss_fetcher.trafilatura.extract", return_value=bio):
+            _enrich_content(article, "<div>profile</div>")
+        self.assertEqual(article["content"], "A new single.")
+
+    def test_author_only_page_uses_description(self):
+        from src.rss_fetcher import _enrich_content
+        article = {"content": ""}
+        with patch("src.rss_fetcher.trafilatura.extract", return_value="Jane Doe is a staff writer for Example."):
+            _enrich_content(article, '<meta name="description" content="A new single.">')
+        self.assertEqual(article["content"], "A new single.")
+
+    def test_keep_story_without_footer(self):
+        from src.rss_fetcher import _clean_text, _article_text
+        self.assertEqual(_clean_text('<p>Story.</p><div class="author-bio">Bio</div>'), "Story.")
+        self.assertEqual(_article_text("Story.\nAbout the author\nBio"), "Story.")
+        self.assertEqual(_article_text("Verify you are human"), "")
+        self.assertEqual(_article_text("The editor announced a new album."), "The editor announced a new album.")
+
+
 class EditorialTests(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
