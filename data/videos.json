@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T22:37:05.943951+00:00",
-  "total": 6149,
+  "generated_at": "2026-12-27T02:49:49.341305+00:00",
+  "total": 6150,
   "videos": [
     {
       "id": "dkZbcKEyxtA",
@@ -3486,6 +3486,18 @@
       "category": "INTERVIEWS",
       "published_at": "2026-12-14T18:00:00.000+00:00",
       "thumbnail_url": "https://i3.ytimg.com/vi/F2Kr5S93zkc/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "XVTXDe6lRFk",
+      "title": "Cruel Santino - Bomberman | A COLORS MOMENT",
+      "channel_name": "COLORS",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-14T17:41:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/XVTXDe6lRFk/hqdefault.jpg",
       "source": "RSS自動",
       "editor_pick": false,
       "artists": [],
