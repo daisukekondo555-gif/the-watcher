@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/443913ba47ba818fb14df2ad25ef4e8d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T17:30:00+00:00</news:publication_date>
+      <news:title>【今週のまとめ】2026/12/21〜12/27のヒップホップ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/443913ba47ba81d69fcad7e05ac2f126.html</loc>
     <news:news>
       <news:publication>
@@ -57,17 +68,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/442913ba47ba817f85cdd9e3776c7def.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T15:12:00+00:00</news:publication_date>
-      <news:title>フォーエバー・No.1：フランキー・ヴァリと映画『グリース』</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/442913ba47ba817095b0ea872fea8aeb.html</loc>
     <news:news>
       <news:publication>
@@ -90,17 +90,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/441913ba47ba8152ad1af2f8739717b6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T14:00:00+00:00</news:publication_date>
-      <news:title>聴くべきヒップホップのクリスマス・アルバム5選</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/441913ba47ba81be80a1e67857f4c58b.html</loc>
     <news:news>
       <news:publication>
@@ -120,28 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T19:57:00+00:00</news:publication_date>
       <news:title>アイス・T、ビッグ・バブを迎えた新曲MVで男の現実を描く</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/441913ba47ba817fb469fb7e66d7b2a1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T17:00:00+00:00</news:publication_date>
-      <news:title>今すぐ買えるクリスマス仕様のスニーカーベスト6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/441913ba47ba818cb7acfbd3ebbbf8c2.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:00:00+00:00</news:publication_date>
-      <news:title>NFLのクリスマスゲーム視聴方法：スケジュールと配信情報</news:title>
     </news:news>
   </url>
   <url>
