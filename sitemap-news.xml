@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/443913ba47ba81d69fcad7e05ac2f126.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:00:00+00:00</news:publication_date>
+      <news:title>ラッセルのクリスマス支援募金、351世帯に向けて8万2,000ドルを達成</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/443913ba47ba813da6ded5e6910d1942.html</loc>
     <news:news>
       <news:publication>
@@ -21,17 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T01:00:00+00:00</news:publication_date>
       <news:title>ディオン・サンダース、恋人カルーチェ・トランに黒毛の馬をクリスマスプレゼント</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/442913ba47ba810684eae6ed3a2bd87d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T11:12:00+00:00</news:publication_date>
-      <news:title>ブラック・ペアレントたちのユーモラスな「エルフ・オン・ザ・シェルフ」</news:title>
     </news:news>
   </url>
   <url>
@@ -101,17 +101,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/441913ba47ba8132855cf192bbba27e1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T05:00:00+00:00</news:publication_date>
-      <news:title>ミーク・ミルがDJアカデミクスへのディス曲「AK-47」を発表</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/441913ba47ba81be80a1e67857f4c58b.html</loc>
     <news:news>
       <news:publication>
@@ -175,39 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T20:06:00+00:00</news:publication_date>
       <news:title>Travis Scottが公開した新MVが実写版GTA映画の可能性を感じさせる</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/441913ba47ba8104a389ceb23d6d89f1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:00:00+00:00</news:publication_date>
-      <news:title>アントニオ・ブラウンがマサチューセッツ州でコメディアンとしてデビュー</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/441913ba47ba81c59cbce38aa5453847.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T09:00:00+00:00</news:publication_date>
-      <news:title>キラー・マイク、名曲「リック・フレア」ヒット前の引退危機を回想</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/441913ba47ba8192ac33d22565017e3e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:00:00+00:00</news:publication_date>
-      <news:title>ボクシング・デイに買うべき5足のスニーカー</news:title>
     </news:news>
   </url>
 </urlset>
