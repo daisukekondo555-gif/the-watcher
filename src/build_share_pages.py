@@ -382,9 +382,52 @@ def _build_source_block(source_urls: str, source_names: str) -> str:
 # content_hash マーカーの "-hub" サフィックスで差分判定するため、
 # 選定の追加・削除では該当記事だけが再生成される（全件再生成なし）。
 
+JAY_Z_RANKING = """<section class="hub-ranking" style="overflow-wrap:anywhere">
+<h2>もっと深く聴く：Okayplayer選 JAY-Z全30曲ベスト</h2>
+<p>『Reasonable Doubt』の発売30周年に合わせ、Okayplayerが「30年で30曲」を選びました。評価の基準はパフォーマンス、革新性、音楽性、文化的影響、歴史的重要性、そして内容。客演バースやフリースタイルは対象外です。</p>
+<p style="margin-top:1em">まず聴く3曲の次に、どこから掘るか。そんなときの地図になるのが、このランキングです。「Empire State of Mind」と「Izzo (H.O.V.A.)」は、どちらも30位以内に入っていません。</p>
+<ol style="padding-left:2.4em;line-height:2">
+<li class="hub-pick"><h3>Public Service Announcement (Interlude)（2003）</h3><p>人物描写、格好つけ、音の気持ちよさがそろい、世代を問わず歌える。そのすべてを同時にやっている曲は他にない、というのが1位の理由です。</p></li>
+<li class="hub-pick"><h3>Can I Live（1996）</h3><p>貧困とハッスルの矛盾を最も濃く描いた、『Reasonable Doubt』の核心。</p></li>
+<li class="hub-pick"><h3>Dead Presidents II（1996）</h3><p>映画のような情景描写と、危険さえ魅力的に見せてしまう危うさ。</p></li>
+<li class="hub-pick"><h3>Big Pimpin' feat. UGK（1999）</h3><p>TimbalandのビートにUGKを迎え、商業的な頂点の一つを築いた曲。</p></li>
+<li class="hub-pick"><h3>Hard Knock Life (Ghetto Anthem)（1998）</h3><p>『Annie』のサンプリングを機に、マフィア路線から白TとTimbsの地に足のついた姿へ。</p></li>
+<li class="hub-pick"><h3>Where I'm From（1997）</h3><p>ニューヨーク賛歌の裏側にあるMarcyの現実を、最も正確に描いた曲。</p></li>
+<li class="hub-pick"><h3>Streets Is Watching（1997）</h3><p>ドラッグゲームの危険を描く手引書のような曲。Biggieが繰り返し聴いたという逸話も。</p></li>
+<li class="hub-pick"><h3>Can't Knock the Hustle feat. Mary J. Blige（1996）</h3><p>デビューアルバムの冒頭で、その後のすべてを予告した滑らかさ。</p></li>
+<li class="hub-pick"><h3>Otis with Kanye West（2011）</h3><p>Otis Reddingのフリップに乗せて、二人が互角に渡り合った瞬間。</p></li>
+<li class="hub-pick" style="margin-bottom:14px"><h3>U Don't Know（2001）</h3><p>Just Blazeのチップマンク・ソウルと、普段はクールなJAY-Zが見せる熱量。</p></li>
+<li>What More Can I Say（2003）</li>
+<li>99 Problems（2003）</li>
+<li>Takeover（2001）</li>
+<li>Never Change（2001）</li>
+<li>D'Evils（1996）</li>
+<li>Song Cry（2001）</li>
+<li>Dirt Off Your Shoulder（2003）</li>
+<li>Hovi Baby（2002）</li>
+<li>Imaginary Players（1997）</li>
+<li>I Just Wanna Love U (Give It 2 Me)（2000）</li>
+<li>Renegade feat. Eminem（2001）</li>
+<li>Intro（2000）</li>
+<li>N—a What, N—a Who (Originator 99) feat. Big Jaz &amp; Amil（1998）</li>
+<li>Fallin'（2007）</li>
+<li>So Ghetto（1999）</li>
+<li>Smile feat. Gloria Carter（2017）</li>
+<li>Marcy Me（2017）</li>
+<li>A Week Ago feat. Too Short（1998）</li>
+<li>Ghost of Soulja Slim with Jay Electronica（2020）</li>
+<li>A Million and One Questions (DJ Premier Extended Remix)（1998）</li>
+</ol>
+<div class="hub-pick"><p>29位の「Ghost of Soulja Slim」は例外です。Okayplayerは、JAY-ZがJay Electronicaのアルバム全10曲中8曲にクレジットなしで参加しているため、実質的なコラボとみなしたと説明しています。</p></div>
+<p style="margin-top:14px;font-size:13px;color:#444">出典：Okayplayer（Peter A. Berry、Dash Lewis、Abe Beame、John Kennedy、andre gee）<br>
+<a href="https://x.com/okayplayer/status/2070206711542272040" target="_blank" rel="noopener" style="color:#0f1f38">The Actual 30 Best JAY-Z Songs of All Time, Ranked ↗</a></p>
+</section>
+"""
+
 TOPIC_HUBS = [
     {
         "slug": "jay-z",
+        "ranking_html": JAY_Z_RANKING,
         "title": "JAY-Z（ジェイ・Z）入門｜名盤・代表曲と2027年スーパーボウル",
         "description": "JAY-Zの名盤2枚とまず聴く3曲、2027年スーパーボウル ハーフタイム出演の確定情報、背景を読む関連記事をまとめた入門ページ。",
         "intro": (
@@ -568,7 +611,7 @@ footer{{background:#0f1f38;border-top:2px solid #c8a830}}.footer-inner{{padding:
 {albums_html}
 <h2>まず聴く3曲</h2>
 {songs_html}
-<h2>背景を読む記事</h2>
+{hub.get('ranking_html', '')}<h2>背景を読む記事</h2>
 {cards_html}
 <h2>更新された関連記事</h2>
 {related_html}
