@@ -238,5 +238,35 @@
   },
   "score_reason": "黒人家庭の間で流行している「エルフ・オン・ザ・シェルフ」のユーモラスな悪ふざけ文化の紹介。",
   "follow_up": false
+ },
+ "443913ba47ba813da6ded5e6910d1942": {
+  "score": 43,
+  "score_breakdown": {
+   "fame": 8,
+   "heat": 7,
+   "japan": 6,
+   "freshness": 8,
+   "photo": 4,
+   "legend": 6,
+   "underground": 1,
+   "society": 3
+  },
+  "score_reason": "ドラスキの番組でドウェイン・ジョンソンがNワードを使用したことが話題に。",
+  "follow_up": false
+ },
+ "443913ba47ba816fa459c34f9d30d772": {
+  "score": 36,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 5,
+   "japan": 3,
+   "freshness": 8,
+   "photo": 6,
+   "legend": 5,
+   "underground": 1,
+   "society": 2
+  },
+  "score_reason": "ディオン・サンダースが恋人カルーシェ・トランに馬をクリスマスプレゼントとして贈った話題。",
+  "follow_up": false
  }
 }
