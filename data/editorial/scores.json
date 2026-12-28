@@ -538,5 +538,20 @@
   },
   "score_reason": "Hurricane Wisdomの新曲リリース情報の定型告知。",
   "follow_up": false
+ },
+ "444913ba47ba819aa952e3cee9674128": {
+  "score": 23,
+  "score_breakdown": {
+   "fame": 5,
+   "heat": 3,
+   "japan": 3,
+   "freshness": 5,
+   "photo": 3,
+   "legend": 2,
+   "underground": 1,
+   "society": 1
+  },
+  "score_reason": "PヤンギンがNBAヤングボーイとの現在の関係について明言を避けた件の報道。",
+  "follow_up": false
  }
 }
