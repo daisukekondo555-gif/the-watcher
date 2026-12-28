@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/444913ba47ba81f884ddd64e8b2db4a5.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:30:00+00:00</news:publication_date>
+      <news:title>2027年のベストAIソングジェネレーター：主要ツール比較</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/444913ba47ba8135b57fd46fe951343b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T05:00:00+00:00</news:publication_date>
+      <news:title>ドージャ・キャット、偽リンクの被害を認めスクウェア・エニックスに謝罪</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/444913ba47ba817f98effe6d1b9afb5b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T07:00:00+00:00</news:publication_date>
+      <news:title>リック・ロス、ガーナ訪問に続きベナンでのWeLovEyaフェスに出演</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/444913ba47ba81268299ec4a5ccf9a2d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:30:00+00:00</news:publication_date>
+      <news:title>メソッド・マン、ペイトリオッツ戦の勝利を祝う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/444913ba47ba819aa952e3cee9674128.html</loc>
     <news:news>
       <news:publication>
@@ -68,17 +112,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba8101810fd92cc45e611d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:36:00+00:00</news:publication_date>
-      <news:title>ブラック女性が愛する魅力的な白人俳優たち</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/443913ba47ba8166930ecee65df747b9.html</loc>
     <news:news>
       <news:publication>
@@ -109,17 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T20:48:00+00:00</news:publication_date>
       <news:title>ウエストサイド・ガン、新年の抱負はフレディ・ギブスとのビーフ終結</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba81908720d52e289c97ed.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T11:00:00+00:00</news:publication_date>
-      <news:title>マライア・キャリー、Spotifyのクリスマス・イヴ首位記録が9年で途絶える</news:title>
     </news:news>
   </url>
   <url>
@@ -164,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T01:00:00+00:00</news:publication_date>
       <news:title>ディオン・サンダース、恋人カルーチェ・トランに黒毛の馬をクリスマスプレゼント</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/442913ba47ba817095b0ea872fea8aeb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:30:00+00:00</news:publication_date>
-      <news:title>ナムスキル、「アイ・ガット・5・オン・イット」の発売まで2年半かかったと回想</news:title>
     </news:news>
   </url>
 </urlset>
