@@ -553,5 +553,65 @@
   },
   "score_reason": "PヤンギンがNBAヤングボーイとの現在の関係について明言を避けた件の報道。",
   "follow_up": false
+ },
+ "444913ba47ba81268299ec4a5ccf9a2d": {
+  "score": 33,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 4,
+   "japan": 3,
+   "freshness": 4,
+   "photo": 4,
+   "legend": 7,
+   "underground": 3,
+   "society": 2
+  },
+  "score_reason": "Method Man celebrates the Jets' shutout victory after serving as a guest social media admin.",
+  "follow_up": false
+ },
+ "444913ba47ba817f98effe6d1b9afb5b": {
+  "score": 31,
+  "score_breakdown": {
+   "fame": 7,
+   "heat": 3,
+   "japan": 2,
+   "freshness": 4,
+   "photo": 4,
+   "legend": 6,
+   "underground": 3,
+   "society": 2
+  },
+  "score_reason": "Rick Ross follows his Ghana trip with a performance at Benin's WeLovEya festival.",
+  "follow_up": false
+ },
+ "444913ba47ba8135b57fd46fe951343b": {
+  "score": 31,
+  "score_breakdown": {
+   "fame": 7,
+   "heat": 4,
+   "japan": 2,
+   "freshness": 4,
+   "photo": 4,
+   "legend": 5,
+   "underground": 3,
+   "society": 2
+  },
+  "score_reason": "Doja Cat apologizes to Square Enix after falling victim to a phishing scam.",
+  "follow_up": false
+ },
+ "444913ba47ba81f884ddd64e8b2db4a5": {
+  "score": 23,
+  "score_breakdown": {
+   "fame": 3,
+   "heat": 2,
+   "japan": 2,
+   "freshness": 5,
+   "photo": 4,
+   "legend": 2,
+   "underground": 2,
+   "society": 3
+  },
+  "score_reason": "A comprehensive comparison of AI song generators heading into 2027.",
+  "follow_up": false
  }
 }

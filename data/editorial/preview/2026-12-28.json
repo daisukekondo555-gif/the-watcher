@@ -1791,7 +1791,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Snoop Dogg Gifts Shante Broadus A Luxury Car For Christmas",
@@ -1816,7 +1816,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "JID Teases New Album On Christmas Day",
@@ -1841,7 +1841,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jaidyn Alexis Blocks Blueface And His Mother After Christmas Fight",
@@ -1866,7 +1866,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Papoose Surprises Claressa Shields With A Christmas Ring",
@@ -1891,7 +1891,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Boosie Badazz Faces Backlash Over Alleged Spit Threat In Walmart Dispute",
@@ -1916,7 +1916,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Finesse2Tymes’ Chattanooga Show Postponed As Girlfriend Cites His Health",
@@ -1941,16 +1941,166 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "Cardi B’s Holiday Video Prompts Nesbeth To Revisit Vybz Kartel’s Win",
+   "url": "https://allhiphop.com/news/cardi-bs-holiday-video-prompts-nesbeth-to-revisit-vybz-kartels-win/",
+   "source_name": "AllHipHop",
+   "score": 34,
+   "breakdown": {
+    "fame": 7,
+    "heat": 3,
+    "japan": 3,
+    "freshness": 4,
+    "photo": 6,
+    "legend": 6,
+    "underground": 3,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "Cardi B's holiday video prompts Nesbeth to revisit a past awards snub.",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Taraji P. Henson Explains Why She Wants To Stop Depending On Acting",
+   "url": "https://allhiphop.com/news/taraji-p-henson-explains-why-she-wants-to-stop-depending-on-acting/",
+   "source_name": "AllHipHop",
+   "score": 31,
+   "breakdown": {
+    "fame": 6,
+    "heat": 3,
+    "japan": 2,
+    "freshness": 4,
+    "photo": 5,
+    "legend": 6,
+    "underground": 3,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "Taraji P. Henson explains her financial strategy to step back from acting around age 60.",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Kandi Burruss Reveals Why Her Divorce-Inspired Show Changed Course",
+   "url": "https://allhiphop.com/news/kandi-burruss-reveals-why-her-divorce-inspired-show-changed-course/",
+   "source_name": "AllHipHop",
+   "score": 31,
+   "breakdown": {
+    "fame": 6,
+    "heat": 4,
+    "japan": 2,
+    "freshness": 4,
+    "photo": 4,
+    "legend": 6,
+    "underground": 3,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "Kandi Burruss discusses how her divorce-inspired show changed course during negotiations.",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Mike Epps Apologizes To T.D. Jakes Over Druski’s Church Satire",
+   "url": "https://allhiphop.com/news/mike-epps-apologizes-to-t-d-jakes-over-druskis-church-satire/",
+   "source_name": "AllHipHop",
+   "score": 30,
+   "breakdown": {
+    "fame": 6,
+    "heat": 4,
+    "japan": 2,
+    "freshness": 4,
+    "photo": 4,
+    "legend": 5,
+    "underground": 3,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "Mike Epps issues a personal apology to T.D. Jakes over Druski's church satire.",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Boosie Badazz & Webbie Bring Southern Rap To Texas With An Orchestra",
+   "url": "https://allhiphop.com/news/boosie-badazz-webbie-bring-southern-rap-to-texas-with-an-orchestra/",
+   "source_name": "AllHipHop",
+   "score": 30,
+   "breakdown": {
+    "fame": 5,
+    "heat": 4,
+    "japan": 2,
+    "freshness": 4,
+    "photo": 4,
+    "legend": 6,
+    "underground": 3,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "Boosie Badazz and Webbie perform with an orchestra in Texas for an upscale experience.",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Hell Rell Says New Diplomats Album Is In The Works Without Cam’ron",
+   "url": "https://allhiphop.com/news/hell-rell-says-new-diplomats-album-is-in-the-works-without-camron/",
+   "source_name": "AllHipHop",
+   "score": 29,
+   "breakdown": {
+    "fame": 5,
+    "heat": 4,
+    "japan": 2,
+    "freshness": 4,
+    "photo": 3,
+    "legend": 7,
+    "underground": 3,
+    "society": 1
+   },
+   "quality": 7,
+   "reason": "Hell Rell reveals a new Diplomats album without Cam'ron, showing internal group dynamics.",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
    "detail": "Notion save failed"
   }
  ],
  "usage": {
-  "day_pt": "2026-12-27",
-  "selection": 7,
-  "translation": 79,
-  "sns": 65,
-  "weekly": 1,
-  "used": 152,
-  "remaining": 348
+  "day_pt": "2026-12-28",
+  "selection": 1,
+  "translation": 15,
+  "sns": 10,
+  "weekly": 0,
+  "used": 26,
+  "remaining": 474
  }
 }
