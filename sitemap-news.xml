@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/444913ba47ba819aa952e3cee9674128.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T00:01:00+00:00</news:publication_date>
+      <news:title>P・ヤンジン、ヤングボーイ・ネヴァー・ブローク・アゲインとの関係について沈黙</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/443913ba47ba81bc84b4e3eaa5bac6a5.html</loc>
     <news:news>
       <news:publication>
@@ -65,39 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T09:36:00+00:00</news:publication_date>
       <news:title>ブラック女性が愛する魅力的な白人俳優たち</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba8198a6d0cd9ea4155197.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T02:00:00+00:00</news:publication_date>
-      <news:title>チャンス・ザ・ラッパー、シカゴの店舗経営者が将来のインディーズレーベルを支援すると予測</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba8196b8fafd643cdf7e92.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T01:00:00+00:00</news:publication_date>
-      <news:title>6ix9ineのロッカールーム訪問にNHL選手や妻が猛反発、チーム側も謝罪</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba8162aa60e101a8da61b1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T00:30:00+00:00</news:publication_date>
-      <news:title>シャイン、自身の最高傑作はまだ聴かれていないと語る</news:title>
     </news:news>
   </url>
   <url>
