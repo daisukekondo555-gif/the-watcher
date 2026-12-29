@@ -2685,7 +2685,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "French Rapper Tiakola Cancels African Tour After Crowd Crush Kills 21",
@@ -2710,7 +2710,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Ice Cube Reveals Dodgers Gave Him A Championship Ring",
@@ -2735,7 +2735,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "IShowSpeed & LNGSHOT Turn Seoul Livestream Into New Year’s Eve Stage Collaboration",
@@ -2760,7 +2760,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Iman Shumpert Completely Unleashes On Kevin Durant",
@@ -2785,7 +2785,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "translation failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tragedy Khadafi’s Family Says It Hasn’t Authorized Fundraisers",
@@ -2810,7 +2810,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "GloRilla Puts Her Own Money Behind GloVerse Beauty Marketplace",
@@ -2835,7 +2835,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Blueface’s Ex Nevaeh Akira Confronts Ashley Nic And Throws Belongings On Livestream",
@@ -2885,7 +2885,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "translation failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Todd Tucker Claims Kandi Burruss Resisted Difficult Conversations About Their Split",
@@ -2910,16 +2910,176 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "Jay-Z Super Bowl Halftime Casting Calls For 5-Foot-9 Performers At $18.47 An Hour",
+   "url": "https://allhiphop.com/news/jay-z-super-bowl-halftime-casting-calls-for-5-foot-9-performers-at-18-47-an-hour/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Wizkid’s Wedding Announcement Has Lagos Ready To Party",
+   "url": "https://allhiphop.com/rumors/wizkid-lagos-wedding-announcement-jada-pollock/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Doechii, Lady Gaga And Bruno Mars Would Share One Oscar If “Runway” Wins",
+   "url": "https://allhiphop.com/news/doechii-lady-gaga-and-bruno-mars-would-share-one-oscar-if-runway-wins/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Madvillain’s “All Caps” Leaps 31 Places On U.K. Hip-Hop Sales Chart",
+   "url": "https://allhiphop.com/news/madvillains-all-caps-leaps-31-places-on-u-k-hip-hop-sales-chart/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Kojey Radical Explains Why He Might Release A Deluxe Album",
+   "url": "https://allhiphop.com/news/kojey-radical-explains-why-he-might-release-a-deluxe-album/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Dave and Tems’ “Raindance” Passes 1 Billion Spotify Streams",
+   "url": "https://allhiphop.com/news/dave-and-tems-raindance-passes-1-billion-spotify-streams/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Viral Clip Claims Nevaeh Akira Pooped Outside Blueface’s Home",
+   "url": "https://allhiphop.com/news/viral-clip-claims-nevaeh-akira-pooped-outside-bluefaces-home/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Khleo Thomas Explains Why Classic Def Jam Fighting Games Might Not Return",
+   "url": "https://allhiphop.com/news/khleo-thomas-explains-why-classic-def-jam-fighting-games-might-not-return/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Syleena Johnson Reflects On The Personal Cost Of “R&B Divas: Atlanta”",
+   "url": "https://allhiphop.com/news/syleena-johnson-reflects-on-the-personal-cost-of-rb-divas-atlanta/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Yaya Mayweather Predicts Coi Leray’s Album Will Flop As Feud Escalates Over Hair, NBA Youngboy",
+   "url": "https://allhiphop.com/news/yaya-mayweather-predicts-coi-lerays-album-will-flop-as-feud-escalates-over-hair-nba-youngboy/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
   }
  ],
  "usage": {
   "day_pt": "2026-12-29",
-  "selection": 0,
+  "selection": 1,
   "translation": 0,
   "sns": 0,
   "weekly": 0,
-  "used": 0,
-  "remaining": 500
+  "used": 1,
+  "remaining": 499
  }
 }
