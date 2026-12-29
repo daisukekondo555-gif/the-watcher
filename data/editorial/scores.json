@@ -838,5 +838,50 @@
   },
   "score_reason": "RaloがLil Babyからの5万ドルギフトとそのプロモ支援の価値について語る。",
   "follow_up": false
+ },
+ "445913ba47ba81ca90bdd48500b7031c": {
+  "score": 40,
+  "score_breakdown": {
+   "fame": 7,
+   "heat": 6,
+   "japan": 3,
+   "freshness": 8,
+   "photo": 4,
+   "legend": 3,
+   "underground": 3,
+   "society": 6
+  },
+  "score_reason": "フロイド・メイウェザーの試合を巡る1億ドル規模の訴訟にWynn Recordsが追加された件",
+  "follow_up": false
+ },
+ "445913ba47ba81399906f6d010e7389c": {
+  "score": 38,
+  "score_breakdown": {
+   "fame": 7,
+   "heat": 3,
+   "japan": 3,
+   "freshness": 7,
+   "photo": 8,
+   "legend": 5,
+   "underground": 3,
+   "society": 2
+  },
+  "score_reason": "次期エアジョーダン6のリーク情報に関するスニーカーニュース",
+  "follow_up": false
+ },
+ "445913ba47ba81a5bdbfc14a5f0a45e3": {
+  "score": 31,
+  "score_breakdown": {
+   "fame": 5,
+   "heat": 4,
+   "japan": 3,
+   "freshness": 7,
+   "photo": 6,
+   "legend": 2,
+   "underground": 2,
+   "society": 2
+  },
+  "score_reason": "CeeDee LambがKehlaniとの交際報道を否定した話題",
+  "follow_up": false
  }
 }
