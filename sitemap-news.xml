@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba81628587c6c278db15d2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:48:00+00:00</news:publication_date>
+      <news:title>ナイン・ヴィシャスが新曲「In Love With Quagen」をリリース</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba81ec913def64e154ce95.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:46:00+00:00</news:publication_date>
+      <news:title>ヤング・マイアミが結婚願望とさらなる子どもを望む理由を明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba811d8458fffe2a5ddbb8.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:00:00+00:00</news:publication_date>
+      <news:title>カーディ・B、「GTA 6」のシングルでリズム・ラジオの首位を獲得</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba81989f2acc2cfb993da1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:30:00+00:00</news:publication_date>
+      <news:title>アレックス・ウォーレンの「オーディナリー」、アダルト・コンテンポラリー・チャートで歴代最多首位記録を更新</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba81e3a3e2d65103a8684b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:36:00+00:00</news:publication_date>
+      <news:title>ピート・ヘグセス米国防長官がノリシャス・B.I.G.の名言を引用</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba813fac38c2d49791e3fa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:27:00+00:00</news:publication_date>
+      <news:title>ドージャ・キャット、Twitchの配信で整形疑惑を否定</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba819995dcff3bdb75ea2b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:18:00+00:00</news:publication_date>
+      <news:title>JAY-Z、スーパーボウル・ハーフタイムショーの出演者に厳しい条件を設定</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/44a17f4fe9734b6b9f086683ead7d622.html</loc>
     <news:news>
       <news:publication>
@@ -57,28 +134,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/444913ba47ba81fa8a5ec8cb3cdcc9df.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T17:28:00+00:00</news:publication_date>
-      <news:title>ラロ、リル・ベイビーからの5万ドルより重要なのは支援だったと語る</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/444913ba47ba816799e6e7e36cd93c4d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T21:00:00+00:00</news:publication_date>
-      <news:title>ダベイビー、シャーロットの自身のレストランが初月で50万ドルを売り上げたと明かす</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/444913ba47ba819980ade545939422bc.html</loc>
     <news:news>
       <news:publication>
@@ -109,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T04:00:00+00:00</news:publication_date>
       <news:title>ブーシー・バダズとウェビーがオーケストラと共演</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/444913ba47ba815d91f1e05f74d9d770.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T19:00:00+00:00</news:publication_date>
-      <news:title>ビヨンセの子供たちがヒューストンの住民に靴や冷蔵庫を寄付</news:title>
     </news:news>
   </url>
   <url>
@@ -186,17 +230,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T00:01:00+00:00</news:publication_date>
       <news:title>P・ヤンジン、ヤングボーイ・ネヴァー・ブローク・アゲインとの関係について沈黙</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba818fb14df2ad25ef4e8d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T17:30:00+00:00</news:publication_date>
-      <news:title>【今週のまとめ】2026/12/21〜12/27のヒップホップ</news:title>
     </news:news>
   </url>
 </urlset>
