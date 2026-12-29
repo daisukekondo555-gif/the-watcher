@@ -6337,5 +6337,44 @@
    "used": 0,
    "remaining": 500
   }
+ },
+ {
+  "time": "2026-12-29T20:29:28.885268+09:00",
+  "candidates": [
+   {
+    "title": "Abominable - Jeezy",
+    "url": "https://music.apple.com/us/album/abominable/6848496869",
+    "source_name": "Apple Music",
+    "score": 40,
+    "breakdown": {
+     "fame": 9,
+     "heat": 6,
+     "japan": 4,
+     "freshness": 2,
+     "photo": 7,
+     "legend": 10,
+     "underground": 0,
+     "society": 2
+    },
+    "quality": null,
+    "reason": "初の長編共作と歴史性を評価。発売から日数が経ち、速報性は低い。",
+    "change": "",
+    "days_delayed": 0,
+    "matched_title": null,
+    "page_id": "44a17f4fe9734b6b9f086683ead7d622",
+    "title_ja": "JeezyとMetro Boomin、初のフルレングス共作『Abominable』をリリース　客演なしの全10曲",
+    "decision": "accepted",
+    "detail": "manual"
+   }
+  ],
+  "usage": {
+   "day_pt": "2026-12-29",
+   "selection": 0,
+   "translation": 0,
+   "sns": 0,
+   "weekly": 0,
+   "used": 0,
+   "remaining": 500
+  }
  }
 ]

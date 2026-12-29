@@ -898,5 +898,20 @@
   },
   "score_reason": "JAY-Zがライブの一節で年間首位に。Drakeとの対比に話題性があり、若手や地下勢にも光を当てた米Billboardのスタッフ選。画像は独自制作の文字ビジュアル。",
   "follow_up": false
+ },
+ "44a17f4fe9734b6b9f086683ead7d622": {
+  "score": 40,
+  "score_breakdown": {
+   "fame": 9,
+   "heat": 6,
+   "japan": 4,
+   "freshness": 2,
+   "photo": 7,
+   "legend": 10,
+   "underground": 0,
+   "society": 2
+  },
+  "score_reason": "初の長編共作と歴史性を評価。発売から日数が経ち、速報性は低い。",
+  "follow_up": false
  }
 }
