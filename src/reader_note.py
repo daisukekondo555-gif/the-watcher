@@ -19,8 +19,12 @@ def reader_note(a, archive):
     except (KeyError, ValueError, AttributeError):
         return ''
     note = next((v for k, v in NOTES if re.search(k, a['title'] + a.get('summary', ''), re.I)), '')
-    if not note:
-        note = f'原報の掲載日時は日本時間で{dt.month}月{dt.day}日{dt.hour}時{dt.minute:02d}分です。記事中の出来事が起きた時刻とは異なります。'
+    published = f'原報掲載：{dt.month}月{dt.day}日{dt.hour}:{dt.minute:02d}（日本時間）'
+    date_row = f'<p>{published}</p>'
+    if note:
+        date_row = (f'<details><summary style="cursor:pointer">{published}</summary>'
+                    f'{escape(note)}</details>')
+
     def tags(row):
         return set((row.get('hashtags') or '').lower().split()) - {'#hiphopnews', '#hiphop', '#rap', '#music', '#news'}
     relevant = tags(a); candidates = []
@@ -32,5 +36,10 @@ def reader_note(a, archive):
     if candidates:
         overlap, _, _, aid, title = max(candidates)
         label = '同じ話題の過去記事' if overlap else '同じカテゴリの過去記事'
-        link = f'<p>{label}：<a href="/articles/{escape(aid)}.html">{escape(title)}</a></p>'
-    return f'<aside aria-label="日本の読者向け補足"><h2>日本の読者向け補足</h2><p>{escape(note)}</p>{link}</aside>'
+        link = (f'<p style="display:flex;white-space:nowrap;margin-top:3px">{label}：'
+                f'<a href="/articles/{escape(aid)}.html" title="{escape(title)}" '
+                'style="color:inherit;overflow:hidden;text-overflow:ellipsis;'
+                f'text-decoration:underline;text-underline-offset:2px">{escape(title)}</a></p>')
+    return ('<aside class="reader-note" aria-label="原報と関連記事" '
+            'style="border-top:1px solid #ddd;padding-top:12px;margin-bottom:24px;'
+            f'font-size:13px;line-height:1.75;color:#686868">{date_row}{link}</aside>')
