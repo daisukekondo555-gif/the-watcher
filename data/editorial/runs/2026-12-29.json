@@ -6298,5 +6298,44 @@
    "used": 196,
    "remaining": 304
   }
+ },
+ {
+  "time": "2026-12-29T19:37:00.812077+09:00",
+  "candidates": [
+   {
+    "title": "The Best Rap Verses of 2026: Staff Picks",
+    "url": "https://www.billboard.com/lists/best-rap-verses-2026/",
+    "source_name": "Billboard",
+    "score": 56,
+    "breakdown": {
+     "fame": 10,
+     "heat": 9,
+     "japan": 7,
+     "freshness": 9,
+     "photo": 5,
+     "legend": 10,
+     "underground": 2,
+     "society": 4
+    },
+    "quality": 9,
+    "reason": "JAY-Zがライブの一節で年間首位に。Drakeとの対比に話題性があり、若手や地下勢にも光を当てた米Billboardのスタッフ選。画像は独自制作の文字ビジュアル。",
+    "change": "",
+    "days_delayed": 0,
+    "matched_title": null,
+    "page_id": "be2030c0e0105798a6ae17d55dc4ef46",
+    "title_ja": "JAY-Z、Roots Picnicのフリースタイルが米Billboard選「2026年ベスト・ラップ・バース」1位に",
+    "decision": "accepted",
+    "detail": "manual"
+   }
+  ],
+  "usage": {
+   "day_pt": "2026-12-29",
+   "selection": 0,
+   "translation": 0,
+   "sns": 0,
+   "weekly": 0,
+   "used": 0,
+   "remaining": 500
+  }
  }
 ]

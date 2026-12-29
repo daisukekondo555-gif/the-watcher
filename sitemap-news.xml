@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/be2030c0e0105798a6ae17d55dc4ef46.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T19:32:20+00:00</news:publication_date>
+      <news:title>JAY-Z、Roots Picnicのフリースタイルが米Billboard選「2026年ベスト・ラップ・バース」1位に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/445913ba47ba81a5bdbfc14a5f0a45e3.html</loc>
     <news:news>
       <news:publication>
@@ -112,17 +123,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/444913ba47ba8194b54ce0caa94bd599.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:00:00+00:00</news:publication_date>
-      <news:title>ジェイレン・ブランソンがANTAとの提携でも「741」の完全所有権を維持</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/444913ba47ba81f884ddd64e8b2db4a5.html</loc>
     <news:news>
       <news:publication>
@@ -178,28 +178,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba8138bb1eef755bc02c3b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:00:00+00:00</news:publication_date>
-      <news:title>ソウルジャ・ボーイ、50セントとGTA6にインスパイアされた夢のゲーム開発を計画</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba813f8ebcc272d01c34fe.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:00:00+00:00</news:publication_date>
-      <news:title>JAY-ZのSpotifyリスナー数が5,370万人を突破</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/443913ba47ba818fb14df2ad25ef4e8d.html</loc>
     <news:news>
       <news:publication>
@@ -208,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T17:30:00+00:00</news:publication_date>
       <news:title>【今週のまとめ】2026/12/21〜12/27のヒップホップ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba81d69fcad7e05ac2f126.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:00:00+00:00</news:publication_date>
-      <news:title>ラッセルのクリスマス支援募金、351世帯に向けて8万2,000ドルを達成</news:title>
     </news:news>
   </url>
 </urlset>

@@ -489,6 +489,15 @@ def main() -> None:
             logger.info("  削除対象なし")
         state["last_full_reconcile_at"] = sync_start.isoformat()
 
+    # 手動入稿分はNotionの照合後に合流。同じ出典が取り込まれた場合はNotionを優先。
+    manual = Path("data/manual.json")
+    if manual.exists():
+        for item in json.loads(manual.read_text(encoding="utf-8")):
+            if not any(item["source_urls"].rstrip("/") == url.rstrip("/")
+                       for row in by_id.values() for url in (row.get("source_urls") or "").split()):
+                item["content_hash"] = content_hash(item)
+                by_id.setdefault(item["id"], item)
+
     # 取り込み順 (Notion ページ作成日時) 降順でソート。
     # imported_at が無い旧記事は published_at にフォールバック。
     articles = sorted(

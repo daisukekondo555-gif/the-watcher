@@ -1,6 +1,31 @@
 {
  "top10": [
   {
+   "title": "The Best Rap Verses of 2026: Staff Picks",
+   "url": "https://www.billboard.com/lists/best-rap-verses-2026/",
+   "source_name": "Billboard",
+   "score": 56,
+   "breakdown": {
+    "fame": 10,
+    "heat": 9,
+    "japan": 7,
+    "freshness": 9,
+    "photo": 5,
+    "legend": 10,
+    "underground": 2,
+    "society": 4
+   },
+   "quality": 9,
+   "reason": "JAY-Zがライブの一節で年間首位に。Drakeとの対比に話題性があり、若手や地下勢にも光を当てた米Billboardのスタッフ選。画像は独自制作の文字ビジュアル。",
+   "change": "",
+   "days_delayed": 0,
+   "matched_title": null,
+   "page_id": "be2030c0e0105798a6ae17d55dc4ef46",
+   "title_ja": "JAY-Z、Roots Picnicのフリースタイルが米Billboard選「2026年ベスト・ラップ・バース」1位に",
+   "decision": "accepted",
+   "detail": "manual"
+  },
+  {
    "title": "Jaylen Brown Keeps Full Ownership Of 741 In Planned ANTA Partnership",
    "url": "https://allhiphop.com/news/jaylen-brown-keeps-full-ownership-of-741-in-planned-anta-partnership/",
    "source_name": "AllHipHop",
@@ -222,31 +247,6 @@
    "matched_title": null,
    "page_id": "444913ba47ba81cab3d6e123f665ddd3",
    "title_ja": "スヌープ・ドッグ、クリスマスに妻へ高級車をプレゼント",
-   "decision": "accepted",
-   "detail": "new"
-  },
-  {
-   "title": "Wynn Records Added To $100 Million Lawsuit Over Floyd Mayweather Fight",
-   "url": "https://allhiphop.com/news/wynn-records-added-to-100-million-lawsuit-over-floyd-mayweather-fight/",
-   "source_name": "AllHipHop",
-   "score": 40,
-   "breakdown": {
-    "fame": 7,
-    "heat": 6,
-    "japan": 3,
-    "freshness": 8,
-    "photo": 4,
-    "legend": 3,
-    "underground": 3,
-    "society": 6
-   },
-   "quality": 7,
-   "reason": "フロイド・メイウェザーの試合を巡る1億ドル規模の訴訟にWynn Recordsが追加された件",
-   "change": "",
-   "days_delayed": null,
-   "matched_title": null,
-   "page_id": "445913ba47ba81ca90bdd48500b7031c",
-   "title_ja": "ウィン・レコーズ、フロイド・メイウェザーのエキシビジョン巡る1億ドルの訴訟に追加",
    "decision": "accepted",
    "detail": "new"
   }
@@ -2914,12 +2914,12 @@
   }
  ],
  "usage": {
-  "day_pt": "2026-12-28",
-  "selection": 9,
-  "translation": 115,
-  "sns": 72,
+  "day_pt": "2026-12-29",
+  "selection": 0,
+  "translation": 0,
+  "sns": 0,
   "weekly": 0,
-  "used": 196,
-  "remaining": 304
+  "used": 0,
+  "remaining": 500
  }
 }
