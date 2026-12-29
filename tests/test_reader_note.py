@@ -13,6 +13,10 @@ class ReaderNoteTest(unittest.TestCase):
         self.assertIn('同じ話題の過去記事：', note)
         self.assertIn('href="/articles/b.html"', note)
         self.assertIn('A &amp; B</a>', note)
+        link_row = note.rsplit('<p', 1)[-1]
+        self.assertNotIn('nowrap', link_row)
+        self.assertNotIn('ellipsis', link_row)
+        self.assertIn('overflow-wrap:anywhere', link_row)
         self.assertEqual(note.count('</p>'), 2)
         self.assertNotIn('<a ', reader_note(current, []))
         self.assertFalse(reader_note(dict(current, imported_at='2026-12-19'), [past]))

@@ -36,9 +36,9 @@ def reader_note(a, archive):
     if candidates:
         overlap, _, _, aid, title = max(candidates)
         label = '同じ話題の過去記事' if overlap else '同じカテゴリの過去記事'
-        link = (f'<p style="display:flex;white-space:nowrap;margin-top:3px">{label}：'
+        link = (f'<p style="margin-top:3px">{label}：'
                 f'<a href="/articles/{escape(aid)}.html" title="{escape(title)}" '
-                'style="color:inherit;overflow:hidden;text-overflow:ellipsis;'
+                'style="color:inherit;overflow-wrap:anywhere;'
                 f'text-decoration:underline;text-underline-offset:2px">{escape(title)}</a></p>')
     return ('<aside class="reader-note" aria-label="原報と関連記事" '
             'style="border-top:1px solid #ddd;padding-top:12px;margin-bottom:24px;'
