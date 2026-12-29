@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba81a5bdbfc14a5f0a45e3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:30:00+00:00</news:publication_date>
+      <news:title>カウボーイズのスター選手シードー・ラム、ケラーニとの交際説を否定</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba81399906f6d010e7389c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
+      <news:title>エア ジョーダン 6「イヤー・オブ・ザ・ゴート」が黒とゴールドで登場</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/445913ba47ba81ca90bdd48500b7031c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T00:35:00+00:00</news:publication_date>
+      <news:title>ウィン・レコーズ、フロイド・メイウェザーのエキシビジョン巡る1億ドルの訴訟に追加</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/444913ba47ba81fa8a5ec8cb3cdcc9df.html</loc>
     <news:news>
       <news:publication>
@@ -156,28 +189,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba81efb434ce80de417412.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:32:00+00:00</news:publication_date>
-      <news:title>DJドラマがヤング・サグの新たな才能テズスをフックアップ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba8166930ecee65df747b9.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T00:00:00+00:00</news:publication_date>
-      <news:title>ドージャ・キャットが20曲入りの「GIRLJUNK MIXTAPE」をリリース</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thewatcherjp.com/articles/443913ba47ba813f8ebcc272d01c34fe.html</loc>
     <news:news>
       <news:publication>
@@ -208,28 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T04:00:00+00:00</news:publication_date>
       <news:title>ラッセルのクリスマス支援募金、351世帯に向けて8万2,000ドルを達成</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba813da6ded5e6910d1942.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:30:00+00:00</news:publication_date>
-      <news:title>ドラスキのオーディション番組に登場したザ・ロックの発言に驚愕</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/443913ba47ba816fa459c34f9d30d772.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:00:00+00:00</news:publication_date>
-      <news:title>ディオン・サンダース、恋人カルーチェ・トランに黒毛の馬をクリスマスプレゼント</news:title>
     </news:news>
   </url>
 </urlset>
