@@ -977,7 +977,7 @@ def build() -> dict:
             if lead:
                 new_main = "【要点】\n" + "\n".join(lead[:3]) + "\n\n" + new_main.lstrip("\n")
             article["summary"] = new_main + (sep + ed if sep else "")
-            article["content_hash"] = (article.get("content_hash") or "") + "-readable"
+            import hashlib as _h; article["content_hash"] = (article.get("content_hash") or "") + "-readable-" + _h.md5(json.dumps(entry,ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:10]
     embeds_path = ROOT / "data" / "embeds.json"
     if embeds_path.exists():
         try:
