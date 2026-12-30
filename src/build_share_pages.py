@@ -64,7 +64,7 @@ DEFAULT_OGP_IMAGE = f"{SITE_URL}/assets/logo-mark.png"
 LOGO_URL = f"{SITE_URL}/assets/logo-mark.png"
 DESC_MAX_LEN = 120
 
-TEMPLATE_VERSION = 9
+TEMPLATE_VERSION = 10
 
 # カテゴリ静的ページ (category/<slug>.html) への対応表
 CATEGORY_SLUGS = {
@@ -97,6 +97,52 @@ ADSENSE_ID = "ca-pub-8582205342495931"
 def _esc(value: str) -> str:
     return html.escape(value or "", quote=True)
 
+
+import re as _re
+
+def _bold_numbers(escaped: str) -> str:
+    return _re.sub(
+        r'(\d[\d,\.]*\s*(?:ドル|円|ポンド|フィート|インチ|日間|週間|か月|ヶ月|年|位|冠|本|枚|曲|人|％|%))',
+        r'<strong>\1</strong>', escaped)
+
+def _body_html(summary: str) -> str:
+    """Render article body with lead box, subheads, paragraph spacing.
+
+    Markers in summary text:
+      【要点】 followed by up to 3 lines -> lead box
+      lines starting with '## ' -> subhead
+      【編集部の視点】 -> editorial block
+    Old articles without markers still get paragraph styling.
+    """
+    if not summary:
+        return ""
+    main, sep, ed = summary.partition("【編集部の視点】")
+    lines = [ln.rstrip() for ln in main.split("\n")]
+    lead = []
+    if lines and lines[0].strip() == "【要点】":
+        lines = lines[1:]
+        while lines and len(lead) < 3 and lines[0].strip():
+            lead.append(lines[0].strip()); lines = lines[1:]
+    out = []
+    if lead:
+        items = "<br>".join(_bold_numbers(_esc(x)) for x in lead)
+        out.append(f'<div class="article-lead"><span class="article-lead-label">この記事の要点</span>{items}</div>')
+    for ln in lines:
+        t = ln.strip()
+        if not t:
+            continue
+        if t.startswith("## "):
+            out.append(f'<h2 class="article-subhead">{_esc(t[3:].strip())}</h2>')
+        else:
+            out.append(f'<p>{_bold_numbers(_esc(t))}</p>')
+    html = f'<div class="article-text">{"".join(out)}</div>'
+    if sep:
+        ed_paras = "".join(
+            f'<p>{_esc(x.strip())}</p>' for x in ed.split("\n") if x.strip())
+        if ed_paras:
+            html += (f'<div class="article-editorial">'
+                     f'<span class="article-editorial-label">編集部の視点</span>{ed_paras}</div>')
+    return html
 
 def _summarize(text: str, limit: int = DESC_MAX_LEN) -> str:
     s = (text or "").replace("\n", " ").replace("\r", " ").strip()
@@ -685,7 +731,7 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
     else:
         hero = '<div class="article-hero-placeholder">THE WATCHER</div>'
 
-    body_html = f'<div class="article-text">{_esc(summary)}</div>' if summary else ""
+    body_html = _body_html(summary)
     hashtag_html = f'<div class="article-hashtags">{_build_hashtag_links(hashtags, static_tags)}</div>' if hashtags else ""
 
     return f"""<!doctype html>
@@ -733,7 +779,7 @@ html,body{{background:#fff!important;color:#111!important;font-family:'Noto Sans
 .article-title{{font-family:'Noto Serif JP',serif;font-size:26px;font-weight:900;line-height:1.7;color:#111;margin-bottom:20px}}
 @media(min-width:768px){{.article-title{{font-size:34px}}}}
 .article-divider{{height:2px;background:#0f1f38;margin-bottom:28px}}
-.article-text{{font-size:17px;line-height:2.0;color:#333;margin-bottom:32px;white-space:pre-wrap}}
+.article-text{{font-size:16px;line-height:1.85;color:#333;margin-bottom:32px}}.article-text p{{margin:0 0 1.4em}}.article-lead{{background:#f4f5f7;border-left:4px solid #c8102e;padding:14px 16px;margin:0 0 28px;font-size:15px;line-height:1.8}}.article-lead-label{{display:block;font-size:11px;letter-spacing:2px;color:#c8102e;font-weight:700;margin-bottom:6px}}.article-subhead{{font-size:19px;line-height:1.5;color:#111;margin:2em 0 .8em;padding-left:10px;border-left:4px solid #111}}.article-editorial{{border-top:2px solid #111;margin:-8px 0 32px;padding-top:16px}}.article-editorial-label{{display:block;font-size:11px;letter-spacing:2px;font-weight:700;margin-bottom:8px}}.article-editorial p{{font-size:15px;line-height:1.85;color:#444;margin:0 0 .8em}}
 .article-hashtags{{font-size:13px;color:#3a6bc4;line-height:2;margin-bottom:28px}}
 .article-hashtags a{{color:inherit;text-decoration:none}}.article-hashtags a:hover{{text-decoration:underline}}
 .article-source-block{{border-top:1px solid #e0e0e0;padding-top:20px}}
