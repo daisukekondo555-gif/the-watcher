@@ -37,7 +37,6 @@ MIN_JP_RATIO = 0.40  # summary_ja の日本語比率がこの閾値未満なら�
 # 要約化検出: summary_ja文字数 / 元本文文字数 がこれ未満なら疑いとして記録。
 # 日本語は英語より文字数が少なくなるため低めに設定。実測で調整する。
 MIN_SUMMARY_RATIO = 0.18
-SUMMARY_HARD_CAP = 8000  # 暴走防止の上限のみ（通常は到達しない）
 
 CATEGORIES = ["ニュース", "リリース", "ビーフ", "インタビュー",
               "ライブ", "ビジネス", "チャート"]
@@ -281,7 +280,12 @@ def _jp_ratio(text: str) -> float:
     return jp / total if total > 0 else 0.0
 
 
-def _call_gemini(client, system_prompt: str, user_message: str, schema: dict) -> Optional[dict]:
+class OutputLimitError(Exception):
+    """Generation ended at the token limit, even if the JSON parses."""
+
+
+def _call_gemini(client, system_prompt: str, user_message: str, schema: dict,
+                 limit: int = MAX_OUTPUT_TOKENS) -> Optional[dict]:
     """Gemini 1call。JSONとしてパースできたら dict、失敗なら None。"""
     kind = "sns" if schema is SNS_SCHEMA else "translation" if schema is TRANSLATION_SCHEMA else "selection"
     response = client.generate(kind,
@@ -291,7 +295,7 @@ def _call_gemini(client, system_prompt: str, user_message: str, schema: dict) ->
             system_instruction=system_prompt,
             response_mime_type="application/json",
             response_schema=schema,
-            max_output_tokens=MAX_OUTPUT_TOKENS,
+            max_output_tokens=limit,
             temperature=0.3,
         ),
     )
@@ -301,7 +305,28 @@ def _call_gemini(client, system_prompt: str, user_message: str, schema: dict) ->
             f"  Gemini usage: in={getattr(usage, 'prompt_token_count', '?')} "
             f"out={getattr(usage, 'candidates_token_count', '?')}"
         )
+    candidates = getattr(response, 'candidates', None)
+    if candidates:
+        reason = getattr(candidates[0], 'finish_reason', None)
+        if getattr(reason, 'name', reason) == 'MAX_TOKENS':
+            logger.warning('Gemini %s MAX_TOKENS at limit %d; discarding response',
+                           kind, limit)
+            if kind == 'translation':
+                raise OutputLimitError
+            return None
     return _parse_json_response(response.text or "")
+
+
+def _complete_body(text: str, title: str, attempt: int) -> str:
+    """Check prose before appending leads, other sources or commentary."""
+    text = text.strip()
+    if re.search(r'[。！？!?」』）”】.]$', text) and not text.endswith('...'):
+        return text
+    logger.warning('incomplete body: %s attempt=%d chars=%d', title, attempt, len(text))
+    end = text.rfind('。')
+    if attempt < RETRY_ATTEMPTS or end < 0:
+        raise ValueError('Cannot publish incomplete body')
+    return text[:end + 1]
 
 
 def _generate_sns(client, title_ja: str, summary_ja: str, name_mapping: dict) -> tuple[str, str]:
@@ -342,9 +367,10 @@ def _translate_one(article: dict, client, system_prompt: str, name_mapping: dict
     user_message = json.dumps(article.get("sources") or [dict(
         title=title, content=content, source_name=article.get("source_name"))], ensure_ascii=False)
 
+    limit = MAX_OUTPUT_TOKENS
     for attempt in range(1, RETRY_ATTEMPTS + 1):
         try:
-            parsed = _call_gemini(client, system_prompt, user_message, TRANSLATION_SCHEMA)
+            parsed = _call_gemini(client, system_prompt, user_message, TRANSLATION_SCHEMA, limit)
             if not parsed:
                 logger.warning(f"[attempt {attempt}] JSON parse failed for '{title}'")
                 if attempt < RETRY_ATTEMPTS:
@@ -354,7 +380,7 @@ def _translate_one(article: dict, client, system_prompt: str, name_mapping: dict
             title_ja = _apply_name_replacements(
                 str(parsed.get("title_ja", title))[:200], name_mapping)
             summary_ja = _apply_name_replacements(
-                str(parsed.get("summary_ja", ""))[:SUMMARY_HARD_CAP], name_mapping)
+                str(parsed.get("summary_ja", "")), name_mapping)
             category = str(parsed.get("category", "ニュース"))
             if category not in CATEGORIES:
                 category = "ニュース"
@@ -366,13 +392,18 @@ def _translate_one(article: dict, client, system_prompt: str, name_mapping: dict
                         "category": category, "hashtags": hashtags,
                         "x_post": "", "threads_post": "", "off_topic": True}
 
+            body = _complete_body(summary_ja, title, attempt)
+            truncated = body != summary_ja.strip()
+            summary_ja = body
             extras = article.get("sources", [])[1:]
             if len(parsed["additional_facts"]) != len(extras):
                 raise ValueError("Incomplete source comparison")
             for source, paragraph in zip(extras, parsed["additional_facts"]):
                 if paragraph.strip():
                     fact = _apply_name_replacements(paragraph.strip(), name_mapping)
-                    summary_ja += f"\n\n{source['source_name']}による補足：{fact}"
+                    complete = _complete_body(fact, title, attempt)
+                    truncated |= complete != fact
+                    summary_ja += f"\n\n{source['source_name']}による補足：{complete}"
             notes = [_apply_name_replacements(" ".join(line.split()), name_mapping)
                      for line in parsed["commentary"]]
             if (not summary_ja.strip() or not 2 <= len(notes) <= 3 or
@@ -420,9 +451,20 @@ def _translate_one(article: dict, client, system_prompt: str, name_mapping: dict
             summary_ja += "\n\n【編集部の視点】\n" + "\n".join(notes)
             x_post, threads_post = _generate_sns(client, title_ja, summary_ja, name_mapping)
             return {**article, "title_ja": title_ja, "summary_ja": summary_ja,
+                    "output_truncated": truncated,
                     "category": category, "hashtags": hashtags,
                     "x_post": x_post, "threads_post": threads_post}
 
+        except OutputLimitError:
+            logger.warning('MAX_TOKENS: %s attempt=%d', title, attempt)
+            if attempt < RETRY_ATTEMPTS:
+                try:
+                    ceiling = client.client.models.get(model=MODEL).output_token_limit
+                    if isinstance(ceiling, int) and ceiling > 0:
+                        limit = min(2 * limit, ceiling)
+                except Exception as exc:
+                    logger.warning('Model limit unavailable: %s', type(exc).__name__)
+                time.sleep(RETRY_DELAY)
         except Exhausted:
             raise
         except Exception as e:
@@ -443,7 +485,7 @@ def _translate_one_claude(article: dict, client, system_prompt: str, name_mappin
     SNS posts come back empty on this path."""
     title = article["title"]
     content = article.get("content", "")
-    user_message = f"タイトル: {title}\n\n本文:\n{content[:8000] if content else '（本文なし）'}"
+    user_message = f"タイトル: {title}\n\n本文:\n{content or '（本文なし）'}"
 
     for attempt in range(1, RETRY_ATTEMPTS + 1):
         try:
@@ -454,6 +496,8 @@ def _translate_one_claude(article: dict, client, system_prompt: str, name_mappin
                          "cache_control": {"type": "ephemeral"}}],
                 messages=[{"role": "user", "content": user_message}],
             )
+            if response.stop_reason == "max_tokens":
+                raise ValueError('Claude max_tokens')
             parsed = _parse_json_response(response.content[0].text)
             if parsed:
                 result = {
@@ -461,7 +505,7 @@ def _translate_one_claude(article: dict, client, system_prompt: str, name_mappin
                     "title_ja": _apply_name_replacements(
                         str(parsed.get("title_ja", title))[:200], name_mapping),
                     "summary_ja": _apply_name_replacements(
-                        str(parsed.get("summary_ja", ""))[:SUMMARY_HARD_CAP], name_mapping),
+                        str(parsed.get("summary_ja", "")), name_mapping),
                     "category": str(parsed.get("category", "ニュース")),
                     "hashtags": _normalise_hashtags(parsed.get("hashtags", [])),
                     "x_post": "",
@@ -469,8 +513,10 @@ def _translate_one_claude(article: dict, client, system_prompt: str, name_mappin
                 }
                 if parsed.get("off_topic"):
                     result["off_topic"] = True
-                if response.stop_reason == "max_tokens":
-                    result["output_truncated"] = True
+                else:
+                    body = _complete_body(result['summary_ja'], title, attempt)
+                    result['output_truncated'] = body != result['summary_ja'].strip()
+                    result['summary_ja'] = body
                 return result
         except Exception as e:
             logger.error(f"[Claude fallback attempt {attempt}] {e}")

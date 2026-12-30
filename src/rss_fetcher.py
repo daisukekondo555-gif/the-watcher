@@ -296,7 +296,7 @@ def _enrich_content(article: dict, html: str) -> None:
         if meta and not current:
             page_text = _article_text(meta.get("content", ""))
     if len(page_text) > len(current):
-        article["content"] = page_text[:8000]
+        article["content"] = page_text
 
 
 def _get_high_confidence_image(entry) -> Optional[str]:
@@ -431,10 +431,7 @@ def _fetch_source(source: dict, max_articles: int, max_age_hours: int) -> list[d
                 raw_html = entry.content[0].get("value", "")
             if not raw_html:
                 raw_html = getattr(entry, "summary", "") or ""
-            CONTENT_LIMIT = 8000
-            full_content = _clean_text(raw_html) if raw_html else ""
-            content = full_content[:CONTENT_LIMIT]
-            input_truncated = len(full_content) > CONTENT_LIMIT
+            content = _clean_text(raw_html) if raw_html else ""
 
             # 画像取得 Phase 1: 高信頼 RSS フィールドのみ (ネットワーク不要)
             # enclosure / media:content があれば確定。なければ None → Phase 2 で OGP スクレイプ。
@@ -449,8 +446,6 @@ def _fetch_source(source: dict, max_articles: int, max_age_hours: int) -> list[d
                 "source_name": name,
                 "_rss_entry": entry,  # Phase 2 フォールバック用に保持
             }
-            if input_truncated:
-                article_dict["input_truncated"] = True
             articles.append(article_dict)
 
         with_img = sum(1 for a in articles if a["image_url"])
