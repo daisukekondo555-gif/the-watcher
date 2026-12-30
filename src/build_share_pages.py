@@ -905,12 +905,13 @@ def _update_index_static_links(articles: list[dict], max_items: int = 20) -> Non
         )
     block = (
         "<!-- STATIC_LATEST_START -->\n"
-        '<details style="margin:1em auto;max-width:70rem;padding:0 1rem"><summary>特集・カテゴリ・最新記事</summary>'
-        '<nav aria-label="記事案内"><h2>編集部の特集</h2><a href="/topics/jay-z/">JAY-Z 入門</a><ul>'
+        '<details style="margin:0 auto;max-width:70rem;padding:20px 24px 28px;font-size:14px;line-height:1.9">'
+        '<summary style="cursor:pointer;font-weight:700;color:#0f1f38">特集・カテゴリ・最新記事</summary>'
+        '<div aria-label="記事案内"><h2>編集部の特集</h2><a href="/topics/jay-z/">JAY-Z 入門</a><ul>'
         + ''.join(f'<li><a href="/articles/{aid}.html">{_esc(reason)}</a></li>' for aid, reason in TOPIC_HUBS[0]["articles"][:3])
         + '</ul><h2>カテゴリ</h2><ul>'
         + ''.join(f'<li><a href="/category/{slug}.html">{label}</a></li>' for label, slug in CATEGORY_SLUGS.items())
-        + f"</ul><h2>最新記事</h2><ul>{''.join(items)}</ul></nav></details>\n"
+        + f"</ul><h2>最新記事</h2><ul>{''.join(items)}</ul></div></details>\n"
         "<!-- STATIC_LATEST_END -->"
     )
     html_text = index_path.read_text(encoding="utf-8")
