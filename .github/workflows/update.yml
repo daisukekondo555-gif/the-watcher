@@ -1,9 +1,12 @@
 name: THE WATCHER — Auto Update
 
 on:
-  # GitHub Actions の schedule は外部 cron-job.org に一本化したため削除。
   # cron-job.org が POST /actions/workflows/update.yml/dispatches を 1日3回叩く
-  # (JST 7:30 / 11:45 / 20:45)。GH 側 schedule の遅延・skip 不確実性から脱却。
+  # (JST 7:30 / 11:45 / 20:45)。
+  # 夜SNS段取り変更（2026-12-30）のため 19:15 JST の更新を GH schedule で追加。
+  # cron-job.org 側を 20:45→19:15 に変更できたら、この schedule は削除する。
+  schedule:
+    - cron: "15 10 * * *"  # 19:15 JST
   workflow_dispatch:
     inputs:
       skip_rss:
