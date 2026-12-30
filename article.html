@@ -472,7 +472,7 @@
   function buildArticleNav(articles, idx) {
     var prev = idx + 1 < articles.length ? articles[idx + 1] : null;
     var next = idx > 0                   ? articles[idx - 1] : null;
-    if (!prev &＆メル・メル!next) return '';
+    if (!prev && !next) return '';
 
     var prevHtml = prev
       ? '<a class="article-nav-link nav-prev" href="article.html?id=' + encodeURIComponent(prev.id) + '">' +
