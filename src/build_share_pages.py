@@ -131,6 +131,8 @@ def _body_html(summary: str, youtube_ids=None) -> str:
         t = ln.strip()
         if not t:
             continue
+        if all(c in '.\u3002\u2026\u30fb' for c in t):
+            continue
         if t.startswith("## "):
             out.append(f'<h2 class="article-subhead">{_esc(t[3:].strip())}</h2>')
         else:
