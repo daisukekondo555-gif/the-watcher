@@ -134,6 +134,7 @@
   .sec-label { background: #ffffff; padding: 26px 24px 18px; display: flex; align-items: center; gap: 14px; }
   .sec-label span { font-family: 'Bebas Neue', sans-serif; font-size: 30px; letter-spacing: 4px; color: #111111; white-space: nowrap; }
   .sec-label::after { content: ''; flex: 1; height: 3px; background: #111111; }
+  .sec-label:has(.drops-date)::after { display: none; }
 
   /* NEWS CARD GRID */
   .news-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px; background: #fff; }
