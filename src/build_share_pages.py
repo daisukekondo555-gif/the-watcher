@@ -1038,6 +1038,24 @@ def build() -> dict:
             deleted += 1
             logger.info(f"  removed stale: {path.name}")
 
+
+    # 重複削除記事の転送ページ（残す記事へ）
+    _rp = ROOT / "data" / "redirects.json"
+    if _rp.exists():
+        import json as _json
+        for _old, _new in _json.loads(_rp.read_text(encoding="utf-8")).items():
+            if _old in valid_ids:
+                continue
+            _url = f"https://thewatcherjp.com/articles/{_new}.html"
+            (OUTPUT_DIR / f"{_old}.html").write_text(
+                "<!DOCTYPE html><html lang=\"ja\"><head><meta charset=\"utf-8\">"
+                f"<link rel=\"canonical\" href=\"{_url}\">"
+                f"<meta http-equiv=\"refresh\" content=\"0;url={_url}\">"
+                f"<script>location.replace('{_url}')</script>"
+                "<title>THE WATCHER</title></head><body>"
+                f"<a href=\"{_url}\">記事はこちら</a></body></html>",
+                encoding="utf-8")
+
     logger.info(
         f"Static article pages: generated={generated}, skipped={skipped}, "
         f"deleted={deleted} (total={len(valid_ids)}, template_v={TEMPLATE_VERSION})"

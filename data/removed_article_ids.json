@@ -1,17 +1,962 @@
 [
-  {
-    "id": "437913ba47ba8163a2eae20ade385438",
-    "title": "Mrs. GREEN APPLE、Billboard Japan 2026年年間チャート首位を振り返る",
-    "reason": "J-POP unrelated (2026-12-15)"
-  },
-  {
-    "id": "437913ba47ba81588135e10f16f666e8",
-    "title": "T.I.がイギー・アゼリアの成功を振り返る、「彼女は驚異的な活躍をした」",
-    "reason": "duplicate of T.I. x Iggy Azalea story, thinner coverage (2026-12-15)"
-  },
-  {
-    "id": "436913ba47ba81049fc4c3ed0e25657a",
-    "title": "T.I.、かつての確執を経てイギー・アゼリアのキャリアを称賛",
-    "reason": "duplicate of T.I. x Iggy Azalea story, thinner coverage (2026-12-15)"
-  }
+ {
+  "id": "437913ba47ba8163a2eae20ade385438",
+  "title": "Mrs. GREEN APPLE、Billboard Japan 2026年年間チャート首位を振り返る",
+  "reason": "J-POP unrelated (2026-12-15)"
+ },
+ {
+  "id": "437913ba47ba81588135e10f16f666e8",
+  "title": "T.I.がイギー・アゼリアの成功を振り返る、「彼女は驚異的な活躍をした」",
+  "reason": "duplicate of T.I. x Iggy Azalea story, thinner coverage (2026-12-15)"
+ },
+ {
+  "id": "436913ba47ba81049fc4c3ed0e25657a",
+  "title": "T.I.、かつての確執を経てイギー・アゼリアのキャリアを称賛",
+  "reason": "duplicate of T.I. x Iggy Azalea story, thinner coverage (2026-12-15)"
+ },
+ {
+  "id": "350913ba47ba81d0a881dd1381dbee36",
+  "title": "ジャム・マスター・ジェイ殺人事件で3人目の男が有罪を認める",
+  "reason": "duplicate, redirect to 34f913ba47ba8160aed3d4983021d797 (2026-12-31)"
+ },
+ {
+  "id": "350913ba47ba8184a598e687e8214e32",
+  "title": "Jam Master Jayの殺害事件、共謀者が有罪を認める",
+  "reason": "duplicate, redirect to 34f913ba47ba8160aed3d4983021d797 (2026-12-31)"
+ },
+ {
+  "id": "352913ba47ba818aa267e1daf70e3657",
+  "title": "Jam Master Jay殺害事件で24年ぶりに進展、共犯者が有罪を認める",
+  "reason": "duplicate, redirect to 34f913ba47ba8160aed3d4983021d797 (2026-12-31)"
+ },
+ {
+  "id": "350913ba47ba8197b321fd678e1e6eb4",
+  "title": "ジャム・マスター・ジェイ殺害事件で3人目の容疑者が有罪を認める",
+  "reason": "duplicate, redirect to 34f913ba47ba8160aed3d4983021d797 (2026-12-31)"
+ },
+ {
+  "id": "387913ba47ba818fafafc42ba687ae25",
+  "title": "クライブ・デイビス、94歳で死去",
+  "reason": "duplicate, redirect to 387913ba47ba81d4bf59d0372dbb1b76 (2026-12-31)"
+ },
+ {
+  "id": "387913ba47ba81edb589cb7c3161ec7f",
+  "title": "クライブ・デイビス、音楽業界の巨人が逝去 94歳",
+  "reason": "duplicate, redirect to 387913ba47ba81d4bf59d0372dbb1b76 (2026-12-31)"
+ },
+ {
+  "id": "387913ba47ba812aa6b9c8f4fabe2980",
+  "title": "クライブ・デイビス氏が94歳で死去",
+  "reason": "duplicate, redirect to 387913ba47ba81d4bf59d0372dbb1b76 (2026-12-31)"
+ },
+ {
+  "id": "35e913ba47ba818ba2add590bb2639ca",
+  "title": "ダズ・ディリンジャー、2パックの母の企業を未払いロイヤリティで提訴",
+  "reason": "duplicate, redirect to 35e913ba47ba815884d9c98d48a4c301 (2026-12-31)"
+ },
+ {
+  "id": "35e913ba47ba8179861cc258cebd79f9",
+  "title": "ダズ・ディリンジャー、2パックの母が創立したレコードレーベルを提訴",
+  "reason": "duplicate, redirect to 35e913ba47ba815884d9c98d48a4c301 (2026-12-31)"
+ },
+ {
+  "id": "35e913ba47ba81fb916fd9004eebd885",
+  "title": "ダズ・ディリンジャー、トゥーパックの遺産管理財団に未払いロイヤリティで提訴",
+  "reason": "duplicate, redirect to 35e913ba47ba815884d9c98d48a4c301 (2026-12-31)"
+ },
+ {
+  "id": "388913ba47ba814892c1fe3dc489114d",
+  "title": "Sexyy Red、母の誕生日中の50万ドル相当の手荷物・ジュエリー盗難で訴訟へ",
+  "reason": "duplicate, redirect to 388913ba47ba816eb288e9805e5ca415 (2026-12-31)"
+ },
+ {
+  "id": "388913ba47ba81338fc3d1ee0f5ecb44",
+  "title": "Sexyy Red、母親の誕生日リトリート中の強盗をめぐる_SECURITYガードへの訴訟 over500K",
+  "reason": "duplicate, redirect to 388913ba47ba816eb288e9805e5ca415 (2026-12-31)"
+ },
+ {
+  "id": "388913ba47ba81788a2df6c1c02f231f",
+  "title": "Sexyy Red、母親宅からの約50万ドル相当のジュエリー盗難で警備員を提訴",
+  "reason": "duplicate, redirect to 388913ba47ba816eb288e9805e5ca415 (2026-12-31)"
+ },
+ {
+  "id": "356913ba47ba81a0a60ef4432bb76e39",
+  "title": "キッド・カディ、共和党主張で観客にブーイングを受けたM.I.A.をツアーから除外",
+  "reason": "duplicate, redirect to 356913ba47ba816aa373e92955bb6a92 (2026-12-31)"
+ },
+ {
+  "id": "356913ba47ba815094f8d465fe508e00",
+  "title": "Kid Cudi、M.I.A.の問題発言を理由にツアーからの降板を発表",
+  "reason": "duplicate, redirect to 356913ba47ba816aa373e92955bb6a92 (2026-12-31)"
+ },
+ {
+  "id": "356913ba47ba810a8221cf1be67438f0",
+  "title": "Kid Cudi、M.I.A.のツアー出演を中止 ステージ上での発言に批判殺到",
+  "reason": "duplicate, redirect to 356913ba47ba816aa373e92955bb6a92 (2026-12-31)"
+ },
+ {
+  "id": "35f913ba47ba811ebe6fe5adf86f51d6",
+  "title": "Ice Cubeがマイク・エップスと共演する「Friday」30周年記念コンサート開催",
+  "reason": "duplicate, redirect to 35f913ba47ba81eebf78f44d27c2a630 (2026-12-31)"
+ },
+ {
+  "id": "35f913ba47ba8190990fd1287ab4133a",
+  "title": "Ice Cube & Mike Epps、「Friday」30周年記念イベントを7月開催",
+  "reason": "duplicate, redirect to 35f913ba47ba81eebf78f44d27c2a630 (2026-12-31)"
+ },
+ {
+  "id": "35f913ba47ba81009b3de0600387542b",
+  "title": "『Friday』30周年を祝う！Ice Cube＆マイク・エップスが大型フェスを開催",
+  "reason": "duplicate, redirect to 35f913ba47ba81eebf78f44d27c2a630 (2026-12-31)"
+ },
+ {
+  "id": "37a913ba47ba81d4b9b1e6646c5cc1ae",
+  "title": "ジェイ・Z、パリとロサンゼルスで公演を発表",
+  "reason": "duplicate, redirect to 37a913ba47ba81b7b035dd8fdc80b6a4 (2026-12-31)"
+ },
+ {
+  "id": "37a913ba47ba8156a04fcf0748ddbf0e",
+  "title": "ジェイ・Z、パリとロサンゼルスの30周年スタジアム公演を発表",
+  "reason": "duplicate, redirect to 37a913ba47ba81b7b035dd8fdc80b6a4 (2026-12-31)"
+ },
+ {
+  "id": "381913ba47ba81668a2edd6c0baa79d5",
+  "title": "Ice CubeのBIG3リーグ、2億9,000万ドルの評価で株式公開へ",
+  "reason": "duplicate, redirect to 37e913ba47ba81499848c33cd75dcf37 (2026-12-31)"
+ },
+ {
+  "id": "380913ba47ba817583c9c16c0884e113",
+  "title": "Ice CubeのBIG3、公開市場進出で2億9,000万ドル評価を狙う",
+  "reason": "duplicate, redirect to 37e913ba47ba81499848c33cd75dcf37 (2026-12-31)"
+ },
+ {
+  "id": "36f913ba47ba81b78977ed569147109c",
+  "title": "DJ Screwの長年眠っていたミックステープ群がついにストリーミングへ",
+  "reason": "duplicate, redirect to 36f913ba47ba8100bf1ad16b034a5b3b (2026-12-31)"
+ },
+ {
+  "id": "370913ba47ba81819425f0d886adab5a",
+  "title": "DJ Screwのカタログがストリーミング初登場",
+  "reason": "duplicate, redirect to 36f913ba47ba8100bf1ad16b034a5b3b (2026-12-31)"
+ },
+ {
+  "id": "359913ba47ba81d99991c14b953eb934",
+  "title": "コダック・ブラックが麻薬密売罪で逮捕、2025年の事件に関連",
+  "reason": "duplicate, redirect to 359913ba47ba8134b3d1c70f79682151 (2026-12-31)"
+ },
+ {
+  "id": "359913ba47ba812ab37fde3f44b51fcb",
+  "title": "コダック・ブラック、フロリダ州でMDMA密売容疑で逮捕",
+  "reason": "duplicate, redirect to 359913ba47ba8134b3d1c70f79682151 (2026-12-31)"
+ },
+ {
+  "id": "389913ba47ba8177b119d9589e53b631",
+  "title": "ビッグ・ティガー、暴行＆児童虐待疑惑で逮捕",
+  "reason": "duplicate, redirect to 389913ba47ba8145b23cf600e0162a1e (2026-12-31)"
+ },
+ {
+  "id": "389913ba47ba81059fafefb33bae6287",
+  "title": "ビッグ・ティガー、暴行と子どもへの虐待容疑で逮捕",
+  "reason": "duplicate, redirect to 389913ba47ba8145b23cf600e0162a1e (2026-12-31)"
+ },
+ {
+  "id": "374913ba47ba81eda100ce158143f526",
+  "title": "タイラー・ザ・クリエイターがJAŸ-Zとの契約を断った理由を公表",
+  "reason": "duplicate, redirect to 374913ba47ba8167b8e0c889084e6553 (2026-12-31)"
+ },
+ {
+  "id": "374913ba47ba8179aee6fbb4e942fc1b",
+  "title": "タイラー・ザ・クリエイター、Odd FutureがJAŸ-Zと契約を断った理由を詳述",
+  "reason": "duplicate, redirect to 374913ba47ba8167b8e0c889084e6553 (2026-12-31)"
+ },
+ {
+  "id": "350913ba47ba8104b7ddef9ea40a4260",
+  "title": "オフセット、クエイヴォのMigos新作示唆に「参戦する」と確認",
+  "reason": "duplicate, redirect to 350913ba47ba8152875ad6c4a40e791a (2026-12-31)"
+ },
+ {
+  "id": "350913ba47ba81b2a5a8d34951f37735",
+  "title": "オフセット、クエイヴォの謎めいた発表後にミゴス再結成の噂が加速",
+  "reason": "duplicate, redirect to 350913ba47ba8152875ad6c4a40e791a (2026-12-31)"
+ },
+ {
+  "id": "34d913ba47ba8152ad06e970e01b4549",
+  "title": "メーガン・ザ・スタリオン、クレイ・トンプソンの浮気を告発",
+  "reason": "duplicate, redirect to 34d913ba47ba812583a5fbb72058ac2c (2026-12-31)"
+ },
+ {
+  "id": "34d913ba47ba812f9d52dd5b38bb0085",
+  "title": "メーガン・ザ・スタリオン、クレイ・トンプソンの浮気を告発",
+  "reason": "duplicate, redirect to 34d913ba47ba812583a5fbb72058ac2c (2026-12-31)"
+ },
+ {
+  "id": "36c913ba47ba81b1a0d6dc8135638c5f",
+  "title": "ジャズ伝説ソニー・ロリンズ、95歳で死去",
+  "reason": "duplicate, redirect to 36c913ba47ba8171b9d5c9dbde157bdc (2026-12-31)"
+ },
+ {
+  "id": "36d913ba47ba815eada0f48c42b6ffcb",
+  "title": "ハーレムの伝説サックス奏者ソニー・ロリンズ、95歳で死去",
+  "reason": "duplicate, redirect to 36c913ba47ba8171b9d5c9dbde157bdc (2026-12-31)"
+ },
+ {
+  "id": "350913ba47ba81a0865adc8a545c7752",
+  "title": "オフセット、大麻店での揉め事を否定 警備員が唾を吐きかけたと主張",
+  "reason": "duplicate, redirect to 350913ba47ba8138b333dfe230a74910 (2026-12-31)"
+ },
+ {
+  "id": "351913ba47ba81b68b8ed04e7b4d5ecb",
+  "title": "オフセット、セキュリティガードが唾を吐きかけたと主張",
+  "reason": "duplicate, redirect to 350913ba47ba8138b333dfe230a74910 (2026-12-31)"
+ },
+ {
+  "id": "34a913ba47ba8141b734ea6d6550e859",
+  "title": "リアーナの自宅銃撃事件の容疑者、親権面会禁止に",
+  "reason": "duplicate, redirect to 34a913ba47ba81089134dd681e6032cd (2026-12-31)"
+ },
+ {
+  "id": "34b913ba47ba81cfa42bd88e302f1def",
+  "title": "リアーナの自宅銃撃事件の被告女性、親権を失う",
+  "reason": "duplicate, redirect to 34a913ba47ba81089134dd681e6032cd (2026-12-31)"
+ },
+ {
+  "id": "363913ba47ba811e8fbdca97e5fb36db",
+  "title": "ローリン・ヒルが新作アルバム未発表の理由を説明",
+  "reason": "duplicate, redirect to 364913ba47ba81d3b9eeecb960897dd5 (2026-12-31)"
+ },
+ {
+  "id": "364913ba47ba8104ac2cf329160ec231",
+  "title": "ローリン・ヒル、スタジオ・アルバム未発表の理由を語る",
+  "reason": "duplicate, redirect to 364913ba47ba81d3b9eeecb960897dd5 (2026-12-31)"
+ },
+ {
+  "id": "383913ba47ba8196b6ebcf3c7c21d8e9",
+  "title": "Reasonable Doubtの30周年を祝うNYCポップアップをRoc Nationが発表",
+  "reason": "duplicate, redirect to 385913ba47ba8147a665cac3cfb59cf4 (2026-12-31)"
+ },
+ {
+  "id": "387913ba47ba81399836cd1743f5c54d",
+  "title": "ロック・ネイション、JAY‑Z『Reasonable Doubt』30周年記念 NYCポップアップを発表",
+  "reason": "duplicate, redirect to 385913ba47ba8147a665cac3cfb59cf4 (2026-12-31)"
+ },
+ {
+  "id": "35e913ba47ba81e8b235e93a755ab322",
+  "title": "ビヨンセの未発表音源を盗んだ男が懲役2年の判決",
+  "reason": "duplicate, redirect to 35e913ba47ba81088af4d659f784d630 (2026-12-31)"
+ },
+ {
+  "id": "35f913ba47ba81b8b527db9a3c9ef07b",
+  "title": "ビヨンセの未発表音源窃盗犯、司法取引で懲役刑に",
+  "reason": "duplicate, redirect to 35e913ba47ba81088af4d659f784d630 (2026-12-31)"
+ },
+ {
+  "id": "34a913ba47ba811c9a4cf28c98d1c5b7",
+  "title": "Outkast のビッグ・ボイの叔父を殺害した容疑者、保釈を却下",
+  "reason": "duplicate, redirect to 34c913ba47ba811b8f0ddb002cb73577 (2026-12-31)"
+ },
+ {
+  "id": "34c913ba47ba81309d0dfb72190cb6b7",
+  "title": "Big Boiの叔父殺害容疑者、保釈が却下",
+  "reason": "duplicate, redirect to 34c913ba47ba811b8f0ddb002cb73577 (2026-12-31)"
+ },
+ {
+  "id": "353913ba47ba81049049c034a74488c5",
+  "title": "Fugees のメンバー、プラズ・ミシェルがアリゾナで14年の懲役刑を開始",
+  "reason": "duplicate, redirect to 353913ba47ba81dcaa99fca39ab0a83f (2026-12-31)"
+ },
+ {
+  "id": "353913ba47ba81c1ae58dfdd0334162c",
+  "title": "フージーズのプラズ・ミシェル、詐欺・マネーロンダリング罪で14年の服役開始",
+  "reason": "duplicate, redirect to 353913ba47ba81dcaa99fca39ab0a83f (2026-12-31)"
+ },
+ {
+  "id": "353913ba47ba8111bbcdfe37dd6a3aa7",
+  "title": "50セント、元従業員から報復とハラスメントで訴訟",
+  "reason": "duplicate, redirect to 353913ba47ba812d9791ca57f07bd217 (2026-12-31)"
+ },
+ {
+  "id": "353913ba47ba81679468d26e6414485c",
+  "title": "50セント、元スタッフから報復・ハラスメント疑惑で提訴される",
+  "reason": "duplicate, redirect to 353913ba47ba812d9791ca57f07bd217 (2026-12-31)"
+ },
+ {
+  "id": "36a913ba47ba81189c49f84e313d5714",
+  "title": "Ray JがBrand Risk 14でSupa Hot FireにKOされる アマ MMAデビューの恥",
+  "reason": "duplicate, redirect to 36a913ba47ba81e48fe1fe36bebbc22e (2026-12-31)"
+ },
+ {
+  "id": "36a913ba47ba81a396b9e0ae1a2e5d59",
+  "title": "Ray Jがセレブ総合格闘技でSupa Hot FireにKOされる",
+  "reason": "duplicate, redirect to 36a913ba47ba81e48fe1fe36bebbc22e (2026-12-31)"
+ },
+ {
+  "id": "349913ba47ba81bc8153ed16ef4fb94f",
+  "title": "カニエ・ウェスト、反ユダヤ主義対策センターから出てくるところが目撃される",
+  "reason": "duplicate, redirect to 349913ba47ba8154988efc36f0cb4d1e (2026-12-31)"
+ },
+ {
+  "id": "34a913ba47ba81b99e89e8a8f69dbe2f",
+  "title": "欧州ツアー中止の中、イェが反ユダヤ主義対策センターを訪問",
+  "reason": "duplicate, redirect to 349913ba47ba8154988efc36f0cb4d1e (2026-12-31)"
+ },
+ {
+  "id": "350913ba47ba812083e0d6b3433ce8be",
+  "title": "T.I.がカタログ買い戻し合意を巡りCinq Musicを提訴",
+  "reason": "duplicate, redirect to 350913ba47ba81119f7fd10ade067735 (2026-12-31)"
+ },
+ {
+  "id": "355913ba47ba81cca538d89885204876",
+  "title": "T.I.がCinq Musicを提訴、契約違反でマスター買い戻しをめぐる紛争",
+  "reason": "duplicate, redirect to 350913ba47ba81119f7fd10ade067735 (2026-12-31)"
+ },
+ {
+  "id": "436913ba47ba81fb98c0d75333ea1974",
+  "title": "YNWメリー、二重殺人事件のやり直し裁判を前に死刑求刑を回避",
+  "reason": "duplicate, redirect to 437913ba47ba81f2849cd3210b84dcfa (2026-12-31)"
+ },
+ {
+  "id": "437913ba47ba8109a868db8ac1ea52c9",
+  "title": "YNW Melly、やり直し裁判で死刑求刑を回避へ",
+  "reason": "duplicate, redirect to 437913ba47ba81f2849cd3210b84dcfa (2026-12-31)"
+ },
+ {
+  "id": "379913ba47ba8119aa89e41b3ed952ba",
+  "title": "Cam’ron、Dipset再結成には興味なしと明言",
+  "reason": "duplicate, redirect to 379913ba47ba81af822bd60235302f7a (2026-12-31)"
+ },
+ {
+  "id": "35d913ba47ba814a9c5bd7eced1fcc9a",
+  "title": "ケンドリック・ラマーの「GNX」と「Euphoria」がApple Musicから削除、YouTubeのMVも削除される",
+  "reason": "duplicate, redirect to 35d913ba47ba81abb864d7c0d7aa9c55 (2026-12-31)"
+ },
+ {
+  "id": "36c913ba47ba81e0b734da8b47dc8eb9",
+  "title": "MC Jin、Ruff Ryders出身のMC、レーベル「Family Style Records」を設立",
+  "reason": "duplicate, redirect to 36b913ba47ba81d298e9ee0bab76ed4c (2026-12-31)"
+ },
+ {
+  "id": "379913ba47ba81078eccf4c4e572e26e",
+  "title": "Talay Riley—H.E.R.とKhalidの作詞家、35歳で悲劇的な死",
+  "reason": "duplicate, redirect to 379913ba47ba81fb9504c153311d53e4 (2026-12-31)"
+ },
+ {
+  "id": "383913ba47ba81c9b424ce1d45f5832c",
+  "title": "伝説的プロデューサー・テイ・キース、29歳で逝去と報じられる",
+  "reason": "duplicate, redirect to 383913ba47ba818b94b1df128b609358 (2026-12-31)"
+ },
+ {
+  "id": "357913ba47ba81c9a386cb0e7d9eb7b4",
+  "title": "ニッキー・ミナージュの父親の死亡事故、民事訴訟で和解成立",
+  "reason": "duplicate, redirect to 357913ba47ba816bbe0fc78801d39b9c (2026-12-31)"
+ },
+ {
+  "id": "351913ba47ba81c4807cc7f5bcad7058",
+  "title": "プー・シャイスティの弁護士ブラッドフォード・コーエンが事件から撤退",
+  "reason": "duplicate, redirect to 351913ba47ba81ba9203e9f304692d9d (2026-12-31)"
+ },
+ {
+  "id": "351913ba47ba8157bc35c0472a1f8836",
+  "title": "リル・ゼイ・オサマが誘拐・強盗容疑で連邦起訴",
+  "reason": "duplicate, redirect to 351913ba47ba8133bc7cf8726841cf8f (2026-12-31)"
+ },
+ {
+  "id": "349913ba47ba81069348d9aee89fad28",
+  "title": "Eminemが18年の断酒を祝う、業界の著名人からも祝福の声",
+  "reason": "duplicate, redirect to 349913ba47ba8122a428ebb31547c8e8 (2026-12-31)"
+ },
+ {
+  "id": "361913ba47ba8140ba3de2fe686a4a1d",
+  "title": "コダック・ブラック、ブロワード郡で逮捕～警察逃走の容疑",
+  "reason": "duplicate, redirect to 361913ba47ba81178a53e073e31e547c (2026-12-31)"
+ },
+ {
+  "id": "36d913ba47ba81d3befdc794f0070371",
+  "title": "Key Glock、Young Dolphの遺産を継ぐ形で自身のレーベルを立ち上げ",
+  "reason": "duplicate, redirect to 36d913ba47ba81229103ec176ac0aaff (2026-12-31)"
+ },
+ {
+  "id": "348913ba47ba8115902ef97a6e40dffc",
+  "title": "Shaboozeyが新アルバム『The Outlaw Cherie Lee & Other Western Tales』をリリース",
+  "reason": "duplicate, redirect to 348913ba47ba819192eddfc76ec7387b (2026-12-31)"
+ },
+ {
+  "id": "435913ba47ba81ee8ddae036fd9b143b",
+  "title": "ジェネイ・アイコ、ケンドリック・ラマーとのコラボ曲「So Good」の裏話を明かす",
+  "reason": "duplicate, redirect to 437913ba47ba81d2b1d2f8821ae31375 (2026-12-31)"
+ },
+ {
+  "id": "37e913ba47ba81d884ccf5e3294eddf5",
+  "title": "ジェームズ・ハーデン、ヒューストンの武器所持容疑で逮捕",
+  "reason": "duplicate, redirect to 37e913ba47ba81dd9303ccd6f0d29014 (2026-12-31)"
+ },
+ {
+  "id": "356913ba47ba81028890e8c2ca9890d2",
+  "title": "クリス・ブラウンの自宅近くでの銃撃事件、男を逮捕",
+  "reason": "duplicate, redirect to 354913ba47ba815e9861c4cc6af30fb7 (2026-12-31)"
+ },
+ {
+  "id": "382913ba47ba819e813bf19028e54e4e",
+  "title": "リル・ナズ・X、双極性障害の診断を公表　新曲の動向も言及",
+  "reason": "duplicate, redirect to 382913ba47ba8119b58fc2a9cd799324 (2026-12-31)"
+ },
+ {
+  "id": "383913ba47ba81028bc8f3224d98f260",
+  "title": "ジム・ビームがUSMNTを花で称える　シカゴで花のトリビュートを披露",
+  "reason": "duplicate, redirect to 383913ba47ba81bf919cf424ba056ae5 (2026-12-31)"
+ },
+ {
+  "id": "365913ba47ba8133b14ee44bb4f8d226",
+  "title": "ニッキー・ミナージュ、トランプ顧問が擁護 『便宜を求めた』との主張に反論",
+  "reason": "duplicate, redirect to 365913ba47ba810e9acce2da1c42f882 (2026-12-31)"
+ },
+ {
+  "id": "360913ba47ba81ffabc4e6e224991658",
+  "title": "カーディ・B、ステフォン・ディッグスと言い争い　空腹が原因と説明",
+  "reason": "duplicate, redirect to 360913ba47ba81389a7ef9c70f6069db (2026-12-31)"
+ },
+ {
+  "id": "385913ba47ba8168922cdb62e968228c",
+  "title": "フロイド・メイウェザー、タイソン＆パッキャオ戦関連で450万ドル超の訴訟へ",
+  "reason": "duplicate, redirect to 385913ba47ba81f982f2f362e9466b4f (2026-12-31)"
+ },
+ {
+  "id": "353913ba47ba8195a518c5926d8e76e9",
+  "title": "デイム・ダッシュがJAY-Zの『Reasonable Doubt』を酷評、カニエ・ウェストの方が優れていると主張",
+  "reason": "duplicate, redirect to 353913ba47ba81f99ae9da96e0a732c1 (2026-12-31)"
+ },
+ {
+  "id": "34c913ba47ba81078899e9923f5078fe",
+  "title": "アイス・スパイス、マクドナルド騒動をウェンディーズとのブランドコラボに変身させる",
+  "reason": "duplicate, redirect to 34c913ba47ba8199a317edcc5e8d6524 (2026-12-31)"
+ },
+ {
+  "id": "365913ba47ba814e99bdfd2ba8d9f1e1",
+  "title": "マイケル・ジャクソン『Billie Jean』43年後にグローバルチャート1位達成",
+  "reason": "duplicate, redirect to 364913ba47ba81c2af6cc62dd14b728d (2026-12-31)"
+ },
+ {
+  "id": "349913ba47ba816d9917e53f2f20051c",
+  "title": "ラッパーD4vdがL.A.カウンティジェイルで独房に隔離",
+  "reason": "duplicate, redirect to 349913ba47ba81abb2a6e4b1edf2b4df (2026-12-31)"
+ },
+ {
+  "id": "379913ba47ba81c9b169d9934cda5700",
+  "title": "True Colors – Mike Dによる新曲",
+  "reason": "duplicate, redirect to 379913ba47ba81c2bfe8f3aad78bf931 (2026-12-31)"
+ },
+ {
+  "id": "352913ba47ba81a3b55cf7c0426910ab",
+  "title": "ジョン・ウォール、ハワード大学バスケットボール部統括責任者に就任",
+  "reason": "duplicate, redirect to 353913ba47ba81d9a2d1e0bbbb478a06 (2026-12-31)"
+ },
+ {
+  "id": "353913ba47ba8143959be1d87e03971c",
+  "title": "フレド・バング、カーディ・B への最後のアプローチ",
+  "reason": "duplicate, redirect to 352913ba47ba81bf909ac1c2cf7c8b74 (2026-12-31)"
+ },
+ {
+  "id": "346913ba47ba81919eacfe5b1430723a",
+  "title": "ジャム・マスター・ジェイ殺人事件の容疑者が有罪答弁の意向か",
+  "reason": "duplicate, redirect to 346913ba47ba8194a229c65655c3ed81 (2026-12-31)"
+ },
+ {
+  "id": "359913ba47ba81918898d18855de5660",
+  "title": "ビヨンセの音楽盗難容疑者が司法取引を拒否、6年の懲役刑に直面して公判へ",
+  "reason": "duplicate, redirect to 35a913ba47ba811aa1f5e567ad90f875 (2026-12-31)"
+ },
+ {
+  "id": "382913ba47ba813c8781e51bec7690e5",
+  "title": "ミーガン・ザ・スタリオンの75,000ドルを今すぐ回収へ、ミラグロ・グラムズに支払いを要求",
+  "reason": "duplicate, redirect to 383913ba47ba81519201ffcecc224a6f (2026-12-31)"
+ },
+ {
+  "id": "349913ba47ba81938f65d48c19ebd224",
+  "title": "フーギアーノ、5年の獄中生活を経て釈放 グッチ・メインの1017レーベル所属アーティスト",
+  "reason": "duplicate, redirect to 34a913ba47ba8125bb05f986891876b9 (2026-12-31)"
+ },
+ {
+  "id": "388913ba47ba819e8e9def3b87f9e405",
+  "title": "JAŸ-Zとブロンクス公共図書館が“Reasonable Doubt”のライブラリカードを発売",
+  "reason": "duplicate, redirect to 388913ba47ba812a9d13dd371125e4d8 (2026-12-31)"
+ },
+ {
+  "id": "384913ba47ba81e1b602f60801b7eaf6",
+  "title": "On Your Mind – FKA twigs feat. Lil Yachty",
+  "reason": "duplicate, redirect to 384913ba47ba81038c8de54dde100fc2 (2026-12-31)"
+ },
+ {
+  "id": "366913ba47ba81059b77c05fb6465163",
+  "title": "カーディ・Bが2026年BET Awards受賞候補でリード、6ノミネート獲得",
+  "reason": "duplicate, redirect to 365913ba47ba813686e8d0bdc55d0269 (2026-12-31)"
+ },
+ {
+  "id": "376913ba47ba810a8b33d2127ceecb9e",
+  "title": "ドレイクがK-OSの新アルバムをエグゼクティブプロデュースへ",
+  "reason": "duplicate, redirect to 376913ba47ba8189906cdda655eeb918 (2026-12-31)"
+ },
+ {
+  "id": "380913ba47ba81a7bd8eff21e493f4bd",
+  "title": "トランプ政権下のホワイトハウスUFC夜、ミシェル・オバマを侮辱",
+  "reason": "duplicate, redirect to 380913ba47ba811a8dbadddf74043571 (2026-12-31)"
+ },
+ {
+  "id": "358913ba47ba8118b14ee52797b7b9e5",
+  "title": "キャムロン、ステフォン・ディッグスの無罪判決を受けて「シティ・ボーイズ・アップ」と宣言",
+  "reason": "duplicate, redirect to 358913ba47ba81b399bbf716832fd6d4 (2026-12-31)"
+ },
+ {
+  "id": "34d913ba47ba818f9635de176938d43d",
+  "title": "Big30、グッチ・メイン誘拐事件で保釈を求めて検察側に対抗",
+  "reason": "duplicate, redirect to 34d913ba47ba81c8940cda3a56b32fc7 (2026-12-31)"
+ },
+ {
+  "id": "37a913ba47ba8170a904f674ad69ca1f",
+  "title": "チャールズ・バークレーがカーディ・Bの“Cardi D’s”を称賛、Knicks対Spurs NBAファイナルのハーフタイムショー",
+  "reason": "duplicate, redirect to 37a913ba47ba81db80edd15fdd422c81 (2026-12-31)"
+ },
+ {
+  "id": "364913ba47ba819fb5b6ef23efca7095",
+  "title": "リッチ・ポールがドレイクとレブロン・ジェームスの和解を望む",
+  "reason": "duplicate, redirect to 364913ba47ba813db74ed8fb0c12c502 (2026-12-31)"
+ },
+ {
+  "id": "36a913ba47ba8155ba06fe41420a2c79",
+  "title": "Nike Ja 4のインハンド画像が新たに公開",
+  "reason": "duplicate, redirect to 34d913ba47ba818bbd1ad780c81b2b2f (2026-12-31)"
+ },
+ {
+  "id": "366913ba47ba81179f51d24fafc67bca",
+  "title": "キャムロンとメイスがカーディ・Bを例に挙げ、NY女性と付き合わない理由に言及",
+  "reason": "duplicate, redirect to 366913ba47ba81d5bb13ce607212b97a (2026-12-31)"
+ },
+ {
+  "id": "368913ba47ba819f9ba0e1a96b53ecc8",
+  "title": "ラップのアイコン ロブ・ベース死去 59歳",
+  "reason": "duplicate, redirect to 369913ba47ba81718d13d745720986bd (2026-12-31)"
+ },
+ {
+  "id": "349913ba47ba813f8462cec10468b944",
+  "title": "アフロマン、2028年大統領選への立候補を検討　フレイヴァー・フレイヴを副大統領候補に",
+  "reason": "duplicate, redirect to 348913ba47ba81be9f20d02dcfecdbcb (2026-12-31)"
+ },
+ {
+  "id": "374913ba47ba8118b056f8eff686df5b",
+  "title": "キャシー、Diddy和解後に米国外へ移住か（2000万ドルの和解金）",
+  "reason": "duplicate, redirect to 374913ba47ba8110a3d4ef93cea6e16e (2026-12-31)"
+ },
+ {
+  "id": "35f913ba47ba81b9b8d1dfec5a723677",
+  "title": "NBA初のゲイであることを公表した選手ジェイソン・コリンズが逝去",
+  "reason": "duplicate, redirect to 35f913ba47ba81c3b83defca214cccc9 (2026-12-31)"
+ },
+ {
+  "id": "365913ba47ba81b7a559d89d62bd6b78",
+  "title": "G Herboのマネージャー、盗難クレジットカード詐欺で有罪を認める",
+  "reason": "duplicate, redirect to 365913ba47ba816294d5e013236e9e1e (2026-12-31)"
+ },
+ {
+  "id": "379913ba47ba818899b1edf8f2952f73",
+  "title": "ドレイクの「ICEMAN」がビルボード200で3週連続トップを維持",
+  "reason": "duplicate, redirect to 379913ba47ba8119b60ac42dafa80637 (2026-12-31)"
+ },
+ {
+  "id": "358913ba47ba815ea520e0b22c9105a9",
+  "title": "ザ・ゲーム、NYCのクラブで50セントに言及",
+  "reason": "duplicate, redirect to 357913ba47ba81cdba35d102c8021abe (2026-12-31)"
+ },
+ {
+  "id": "344913ba47ba8124aee6df7d396fb7e9",
+  "title": "バージニア州初の黒人副知事、妻を射殺後に自殺",
+  "reason": "duplicate, redirect to 344913ba47ba81ae985cffb7d183e5a1 (2026-12-31)"
+ },
+ {
+  "id": "360913ba47ba81d78889eec93e7878e1",
+  "title": "NBA Ben10、4月のヒューストン銃撃事件に続きバトンルージュで再び銃撃される",
+  "reason": "duplicate, redirect to 360913ba47ba81c0af38e56f389823e7 (2026-12-31)"
+ },
+ {
+  "id": "439913ba47ba81a3815accdeb6c2ea10",
+  "title": "LLクールJ、成功の裏側を描くBETのドキュメンタリー『Blessed』でホストを務める",
+  "reason": "duplicate, redirect to 438913ba47ba8111823ff9998ec3575d (2026-12-31)"
+ },
+ {
+  "id": "388913ba47ba81db8589e6ddc4725074",
+  "title": "ドレイクとバンBがクラブでZ-Roの「Mo City Don」フリースタイルに乗せて盛り上がる",
+  "reason": "duplicate, redirect to 388913ba47ba8165bce9ccaa2587b15c (2026-12-31)"
+ },
+ {
+  "id": "35c913ba47ba81ddb8f6ee11df5854c9",
+  "title": "クリス・ブラウン、新作アルバム「Brown」の賛否両論の評価を気にせず",
+  "reason": "duplicate, redirect to 35d913ba47ba813c9e31dc0e56eaf811 (2026-12-31)"
+ },
+ {
+  "id": "34b913ba47ba81989c97f080a122fcb8",
+  "title": "Foolio殺人事件の被告人が法廷で笑う姿が目撃される",
+  "reason": "duplicate, redirect to 34b913ba47ba811b82c1c25227cdfcd4 (2026-12-31)"
+ },
+ {
+  "id": "383913ba47ba81a8a739e69e83c5154a",
+  "title": "ジェームズ・ドーラン、ニックスがトランプ大統領のホワイトハウス招待を受け入れると表明",
+  "reason": "duplicate, redirect to 383913ba47ba819fb6e3f8b1a5bee70f (2026-12-31)"
+ },
+ {
+  "id": "37d913ba47ba813dbc83ededbca0cd75",
+  "title": "ヘルナンデス・ゴヴァン、ヤング・ドルフ事件から1年未満で逮捕",
+  "reason": "duplicate, redirect to 37d913ba47ba81ed868cfcbc87684103 (2026-12-31)"
+ },
+ {
+  "id": "439913ba47ba819cbde1c5dd07ae0533",
+  "title": "ブルーフェイス、2022年のストリップクラブ銃撃戦で7万5千ドルの支払命令を受ける",
+  "reason": "duplicate, redirect to 438913ba47ba8100a800e3ce73124af3 (2026-12-31)"
+ },
+ {
+  "id": "365913ba47ba814a80b9d415df722213",
+  "title": "スウィーティー、日本公演ドタキャンで300万ドルの詐欺訴訟",
+  "reason": "duplicate, redirect to 365913ba47ba81589a9ccf17ae665caf (2026-12-31)"
+ },
+ {
+  "id": "353913ba47ba81a8ae13ed80d0a44ab7",
+  "title": "レイ・Jが1万2,500人の女性との関係を主張、但し一定の基準があると認める",
+  "reason": "duplicate, redirect to 352913ba47ba81e8ba4fd5be00d26d59 (2026-12-31)"
+ },
+ {
+  "id": "346913ba47ba8184825bc4227757b4d4",
+  "title": "殺人事件逮捕を受けてインタースコープがD4vdをウェブサイトから削除",
+  "reason": "duplicate, redirect to 345913ba47ba81d090cddbd192d54792 (2026-12-31)"
+ },
+ {
+  "id": "353913ba47ba8199aad8d707b7f7cabd",
+  "title": "ファット・ジョーが法廷で勝利、判事が弁護士の行為パターンを指摘",
+  "reason": "duplicate, redirect to 352913ba47ba8188bc9cd27de86aa33d (2026-12-31)"
+ },
+ {
+  "id": "351913ba47ba816cb11fc3679e3753d8",
+  "title": "リック・ロスとフレンチ・モンタナがVerzuzで対決へ",
+  "reason": "duplicate, redirect to 351913ba47ba81fca8a3c8062aa541ca (2026-12-31)"
+ },
+ {
+  "id": "346913ba47ba813a9d02c7f35fa0bd5e",
+  "title": "アレクシス・スカイが違法保険会社疑惑を完全否定",
+  "reason": "duplicate, redirect to 345913ba47ba81bcb1befa563af59f89 (2026-12-31)"
+ },
+ {
+  "id": "36f913ba47ba81919290da298aa2f4e6",
+  "title": "Soulja Boy初の女性契約アーティストLitty Vuittonが新作アルバム『1-800-BABEMOTION』と新曲“YOGA”をリリース",
+  "reason": "duplicate, redirect to 370913ba47ba81baa1e6d273655ff331 (2026-12-31)"
+ },
+ {
+  "id": "364913ba47ba817e8f64e2956055baf6",
+  "title": "ヤング・ドルフ殺害事件、犯人が懲役20年の判決",
+  "reason": "duplicate, redirect to 362913ba47ba81f3b4fcc72b3010381a (2026-12-31)"
+ },
+ {
+  "id": "43a913ba47ba815292f2c723202e9d28",
+  "title": "ヤング・サグ、JAY-ZとNasならJAY-Zになりたいと語る",
+  "reason": "duplicate, redirect to 439913ba47ba81788973d1e98495bf51 (2026-12-31)"
+ },
+ {
+  "id": "353913ba47ba819d9be0f1c5ef0cc147",
+  "title": "AZ、『Doe Or Die III』控えて新曲「Uniqueness」をリリース",
+  "reason": "duplicate, redirect to 353913ba47ba813ca6bec8711c7b2577 (2026-12-31)"
+ },
+ {
+  "id": "358913ba47ba81ea83e9c5fde09fa941",
+  "title": "HoodTrophy Binoが期待の新作アルバム「Made a Way」をリリース",
+  "reason": "duplicate, redirect to 35a913ba47ba810cbf83f75f73b9e2f5 (2026-12-31)"
+ },
+ {
+  "id": "366913ba47ba81a2a345cb356ae2c0af",
+  "title": "リル・ポッパの死因が当局により確認",
+  "reason": "duplicate, redirect to 366913ba47ba81cc9898e1e11359accc (2026-12-31)"
+ },
+ {
+  "id": "36c913ba47ba813385c0ea7c61141bfd",
+  "title": "ついに Knicks が Cavs を撃破し 1999年以来 初のNBAファイナル進出へ",
+  "reason": "duplicate, redirect to 36c913ba47ba8156ba63f8b6200cbe16 (2026-12-31)"
+ },
+ {
+  "id": "352913ba47ba81b08a80dea11bbb37bf",
+  "title": "Druski、2026年BET Awards のホスト役に決定",
+  "reason": "duplicate, redirect to 352913ba47ba8180afeaff83d56e3345 (2026-12-31)"
+ },
+ {
+  "id": "387913ba47ba8110976edf23cdf7c098",
+  "title": "「あなたに必要な支援を受けられることを願います」 Mystikalの息子が法廷後に語る",
+  "reason": "duplicate, redirect to 388913ba47ba814bbec9e96439c5e45f (2026-12-31)"
+ },
+ {
+  "id": "350913ba47ba8109b1e8f5099c57925a",
+  "title": "ジム・ジョーンズがロウズの店員に警察沙汰で激怒",
+  "reason": "duplicate, redirect to 34f913ba47ba81a58677f8165374f707 (2026-12-31)"
+ },
+ {
+  "id": "370913ba47ba8109bd75c414db227766",
+  "title": "M.I.A.がキッド・カディを相手取り、公演からの排除を“宣伝工作”と訴える",
+  "reason": "duplicate, redirect to 371913ba47ba8192acbadb7e419c127d (2026-12-31)"
+ },
+ {
+  "id": "37d913ba47ba815f8034ed4af20102e6",
+  "title": "イーロン・マスク、スペースXの上場で1兆ドル規模の資産を獲得",
+  "reason": "duplicate, redirect to 37e913ba47ba814e9b23c115df0201cd (2026-12-31)"
+ },
+ {
+  "id": "35d913ba47ba81d7814ac697b28a038b",
+  "title": "Red Hot Chili Peppers、ワーナー・ミュージックに音楽カタログを3億ドル以上で売却",
+  "reason": "duplicate, redirect to 35d913ba47ba81b592d6ea7464ec8760 (2026-12-31)"
+ },
+ {
+  "id": "37b913ba47ba810a9910fac3b8eb5cb0",
+  "title": "チャールズ・バークレー、NBAファイナル ハーフタイムショー後にCardi Bの胸についてジョーク",
+  "reason": "duplicate, redirect to 37a913ba47ba813a9bebeb7aeb508eee (2026-12-31)"
+ },
+ {
+  "id": "352913ba47ba81c694f5f0440aa7fea6",
+  "title": "ネリー、カジノ暴行事件で合意により容疑を完全削除",
+  "reason": "duplicate, redirect to 352913ba47ba81f48489db1ea49888db (2026-12-31)"
+ },
+ {
+  "id": "387913ba47ba814b887cf53091d299d5",
+  "title": "SZAがAI企業を非難　彼女の楽曲238曲が無断で学習データに使用された",
+  "reason": "duplicate, redirect to 386913ba47ba816bb1ffca934f6ba3af (2026-12-31)"
+ },
+ {
+  "id": "352913ba47ba818e875bcd66e19c13df",
+  "title": "ラッパーD4vdの殺人事件、検察が詳細な証拠を公開",
+  "reason": "duplicate, redirect to 352913ba47ba818db543d72ca1c4688a (2026-12-31)"
+ },
+ {
+  "id": "351913ba47ba810fae55d5cdc0b6e051",
+  "title": "ホワイトハウス、シャーラメイン・ザ・ゴッドが「暴力」を扇動したと非難",
+  "reason": "duplicate, redirect to 351913ba47ba813684f5d297e3832d1a (2026-12-31)"
+ },
+ {
+  "id": "371913ba47ba81089b12f8ce2f86ad94",
+  "title": "ドレイクの作品量を絶賛するジム・ジョーンズ、“GOAT”発言でラップ界の影響力を再確認",
+  "reason": "duplicate, redirect to 36f913ba47ba8149b078ea0cccfde935 (2026-12-31)"
+ },
+ {
+  "id": "34f913ba47ba81ebbf4ecf7d3181bfc0",
+  "title": "『Menace II Society』出演のサミュエル・モンロー・ジュニア、人工呼吸器装着",
+  "reason": "duplicate, redirect to 34f913ba47ba81499e92e2b21c75402a (2026-12-31)"
+ },
+ {
+  "id": "35c913ba47ba819ba774d2d2b132c8bd",
+  "title": "ボルチモア市長がトゥーパック・シャクールの名を冠した通りを北ボルチモアで改名",
+  "reason": "duplicate, redirect to 35d913ba47ba810487d9da10610e5041 (2026-12-31)"
+ },
+ {
+  "id": "383913ba47ba81c287a8d42d3a574c70",
+  "title": "Takeoffの32歳の誕生日に Quavo が心温まるメッセージ",
+  "reason": "duplicate, redirect to 383913ba47ba811b9e6ccbe2db4d36a2 (2026-12-31)"
+ },
+ {
+  "id": "383913ba47ba81d3ad0cefae33aba20b",
+  "title": "ラッパーToosii、LSUフットボールを離れ音楽キャリアに専念",
+  "reason": "duplicate, redirect to 383913ba47ba8187bb2be132e1ba18e1 (2026-12-31)"
+ },
+ {
+  "id": "35e913ba47ba81fb9f3af70837d26e22",
+  "title": "ミーク・ミル、「Dreams and Nightmares」はラップ史上最高の楽曲の一つと主張",
+  "reason": "duplicate, redirect to 35e913ba47ba81069be8df274c2b0723 (2026-12-31)"
+ },
+ {
+  "id": "36c913ba47ba8198bc47ef68ac4a01d2",
+  "title": "ラフライダーズ、フィラデルフィア出身のFakeFree KPと契約を正式発表",
+  "reason": "duplicate, redirect to 36d913ba47ba81d28e50dc1324d67fb9 (2026-12-31)"
+ },
+ {
+  "id": "34e913ba47ba81bba9b3c097b8e40c8c",
+  "title": "D4vdの弁護士が反ユダヤ主義の脅迫メールを受け取っている",
+  "reason": "duplicate, redirect to 34d913ba47ba813393d5db877f431ccd (2026-12-31)"
+ },
+ {
+  "id": "385913ba47ba8198b96ee3b76ec75882",
+  "title": "Swizz Beatz、DMXの“Party Up”未払いロイヤリティ巡りノースカロライナのナイトクラブを提訴",
+  "reason": "duplicate, redirect to 387913ba47ba81ed8121c0b3e1458077 (2026-12-31)"
+ },
+ {
+  "id": "360913ba47ba819d8cc1db8ff8f03e0f",
+  "title": "ニック・キャノン、12人の子どもとキャリアのバランスを描くNetflixシリーズが決定",
+  "reason": "duplicate, redirect to 363913ba47ba81cca9d1dc9adb09aeec (2026-12-31)"
+ },
+ {
+  "id": "34b913ba47ba81609e28cc7cc7f5e82e",
+  "title": "テキサスのシンガーD4vdが殺人容疑で逮捕 セレステ・リバスさん殺害事件の全容",
+  "reason": "duplicate, redirect to 345913ba47ba81f787c3d909d7812350 (2026-12-31)"
+ },
+ {
+  "id": "34d913ba47ba81f68b1ffbc589cfa4be",
+  "title": "ヴィンス・ステイプルスが新曲「Blackberry Marmalade」をリリース",
+  "reason": "duplicate, redirect to 34d913ba47ba810ca017e3f575ee6f4e (2026-12-31)"
+ },
+ {
+  "id": "37b913ba47ba81b7b3a3d47e03ef9821",
+  "title": "元子役がショーン“ディディ”・コムズを2007年の性的暴行で訴える",
+  "reason": "duplicate, redirect to 37b913ba47ba81b6a6a5e5d9cd906c82 (2026-12-31)"
+ },
+ {
+  "id": "381913ba47ba81dcb40de5ecb00aac39",
+  "title": "タイラ・バンクス、Netflixを相手取り『ANTM』ドキュメンタリーシリーズを提訴",
+  "reason": "duplicate, redirect to 380913ba47ba81a6b3dfd98bf85ab7e9 (2026-12-31)"
+ },
+ {
+  "id": "349913ba47ba816bb978dd0b29093161",
+  "title": "トリー・レーンズがカリフォルニア州刑務所を提訴、獄中での刺傷事件で",
+  "reason": "duplicate, redirect to 346913ba47ba81b5bcedc36541948fcd (2026-12-31)"
+ },
+ {
+  "id": "34a913ba47ba81549dfef1031771d846",
+  "title": "D4vdの楽曲削除を求める請願開始",
+  "reason": "duplicate, redirect to 34d913ba47ba815da712f5a5a3e23b7c (2026-12-31)"
+ },
+ {
+  "id": "349913ba47ba81fcbaf2ed96011c52de",
+  "title": "ビッグ・ショーン、エミネムの18年間の断酒を祝う",
+  "reason": "duplicate, redirect to 349913ba47ba813793dec2f8d927a4e7 (2026-12-31)"
+ },
+ {
+  "id": "359913ba47ba8167ab74ce2c8cbd5a4e",
+  "title": "ルダクリス、ブラック・ミュージック・ホール・オブ・フェームに殿堂入り",
+  "reason": "duplicate, redirect to 359913ba47ba81baa5f3c82b492e30e9 (2026-12-31)"
+ },
+ {
+  "id": "380913ba47ba819199fbcc4aa5dd7ba6",
+  "title": "ジミー・ファロンが Knicks と Wu-Tang Clan を迎えて「Tonight Show」のスペシャル Knicks版を放送",
+  "reason": "duplicate, redirect to 380913ba47ba81819091cd9016af5d05 (2026-12-31)"
+ },
+ {
+  "id": "384913ba47ba81d29c6ac5057f02be1d",
+  "title": "バッド・バニー、1億ドル超えのツアー収入達成　初のラテン系アーティスト・非英語圏アーティストが記録更新",
+  "reason": "duplicate, redirect to 384913ba47ba819ab113cc5fa8127508 (2026-12-31)"
+ },
+ {
+  "id": "356913ba47ba818aabecf67090ec9faa",
+  "title": "ドレイク、リル・ベイビーの忠誠宣言に反応",
+  "reason": "duplicate, redirect to 356913ba47ba8181a20ad4f810220e24 (2026-12-31)"
+ },
+ {
+  "id": "356913ba47ba818a8e0bc6095bc04039",
+  "title": "デイム・ダッシュ、16歳だったビヨンセの姿が「消えない」と発言、ケリー・ローランドなら「付き合いたい」",
+  "reason": "duplicate, redirect to 356913ba47ba812d8eb7c1f524ea7279 (2026-12-31)"
+ },
+ {
+  "id": "365913ba47ba8166a986e38dd683c544",
+  "title": "ドレイク・ファンがリアーナのコメント欄に「ICEMAN」の歌詞をスパム投稿",
+  "reason": "duplicate, redirect to 365913ba47ba817ca94ada41ffc3de58 (2026-12-31)"
+ },
+ {
+  "id": "438913ba47ba81fb83afcf8d355ed37e",
+  "title": "ビヨンセ、2027年のスーパーボウルハーフタイムショーでJAY-Zと共演か",
+  "reason": "duplicate, redirect to 439913ba47ba81b49e32c4f7e544815e (2026-12-31)"
+ },
+ {
+  "id": "371913ba47ba8198a801c72098126359",
+  "title": "ジェイZ、Roots Picnicのフリースタイルで Tory Lanezの投獄を皮肉る",
+  "reason": "duplicate, redirect to 372913ba47ba8172baace489c931e4bb (2026-12-31)"
+ },
+ {
+  "id": "386913ba47ba81b2b48ae8f70bbcbae0",
+  "title": "サンアントニオ市長がカニエ・ウェストのコンサート中止を要求",
+  "reason": "duplicate, redirect to 387913ba47ba81e7afb4ca38fc49ca6e (2026-12-31)"
+ },
+ {
+  "id": "372913ba47ba8176b1dec2e294b10a6d",
+  "title": "ブージー・バダッズ、ヒューストンで加重暴行の容疑をかけられる",
+  "reason": "duplicate, redirect to 372913ba47ba81f68bb5dc28e8642931 (2026-12-31)"
+ },
+ {
+  "id": "34b913ba47ba81eb93eae7b7bd2d54be",
+  "title": "ポール・ピアース、親権問題で子の認知を認める",
+  "reason": "duplicate, redirect to 34c913ba47ba81c98e21ffe98325b888 (2026-12-31)"
+ },
+ {
+  "id": "388913ba47ba8149928cdf76e86b1337",
+  "title": "MoneyBagg YoとRoc Nationを元マネジャーが1億ドルで訴える",
+  "reason": "duplicate, redirect to 388913ba47ba81b389b7f043635ff10a (2026-12-31)"
+ },
+ {
+  "id": "35d913ba47ba81dfa501c2ffc78b4cea",
+  "title": "ピート・デイヴィッドソン、ケヴィン・ハート・ローストでカニエ・ウェストを皮肉る",
+  "reason": "duplicate, redirect to 35d913ba47ba818490c3fb34a096fb8a (2026-12-31)"
+ },
+ {
+  "id": "35f913ba47ba81bfae1bf568ad34d80d",
+  "title": "18歳のブルックリン出身アーティストBOE Quahhが母の日に銃撃され殺害される",
+  "reason": "duplicate, redirect to 35f913ba47ba814d9e82c73f87ebfb5a (2026-12-31)"
+ },
+ {
+  "id": "37e913ba47ba811fa26fd5a0edaf031d",
+  "title": "Future、FIFAワールドカップ開幕式でTeam USAを盛り上げる",
+  "reason": "duplicate, redirect to 37e913ba47ba815aaecefecc770396b9 (2026-12-31)"
+ },
+ {
+  "id": "384913ba47ba8139a100c6f18c967df9",
+  "title": "Sexyy RedがTay Keithへ追悼を捧げる一方、金銭トラブルの噂が浮上",
+  "reason": "duplicate, redirect to 384913ba47ba81688435d75df58c6eaa (2026-12-31)"
+ },
+ {
+  "id": "366913ba47ba81f5892fd0753f0c51aa",
+  "title": "ウィズ・カリファがルーマニアの国際手配者リストに登録、欧州全域での逮捕リスク直面",
+  "reason": "duplicate, redirect to 366913ba47ba81ccaacadbf6da7dad49 (2026-12-31)"
+ },
+ {
+  "id": "366913ba47ba8132851cc6838fe29ba5",
+  "title": "『No Jumper』コホストのAnt Jefe、ロサンゼルス殺人容疑で逮捕",
+  "reason": "duplicate, redirect to 366913ba47ba8142a541f838adc45d12 (2026-12-31)"
+ },
+ {
+  "id": "372913ba47ba81e6bf89f54eaf56a0fa",
+  "title": "A$AP Rockyがトロント公演でリアーナの手にキス",
+  "reason": "duplicate, redirect to 372913ba47ba8159962ef21c34e6445f (2026-12-31)"
+ },
+ {
+  "id": "387913ba47ba8190b613e5240d9b8088",
+  "title": "ビヨンセのCécredがJAY-Zのヘア・ジャーニーを映す新ドキュメンタリースポット",
+  "reason": "duplicate, redirect to 387913ba47ba81cc8711d7dad8826b0b (2026-12-31)"
+ },
+ {
+  "id": "36f913ba47ba810ba34eff9602979313",
+  "title": "ネリー、“Country Grammar”を巡る弁護士費用67,000ドル超の訴訟で勝訴",
+  "reason": "duplicate, redirect to 36f913ba47ba81169e0cecebe7e3c233 (2026-12-31)"
+ },
+ {
+  "id": "352913ba47ba8121b296fdc3f1aa6079",
+  "title": "フレド・バングのTBGのCEO、クリージー5がバトンルージュで銃撃されて死亡",
+  "reason": "duplicate, redirect to 352913ba47ba815b95dfc01afdf972b1 (2026-12-31)"
+ },
+ {
+  "id": "34f913ba47ba812a8569e1f114f79d8b",
+  "title": "ジョセリン・ヘルナンデス、人身売買疑惑でZeusネットワークCEOと激しく対立",
+  "reason": "duplicate, redirect to 34f913ba47ba81b7bc85f9722b3174f3 (2026-12-31)"
+ },
+ {
+  "id": "37a913ba47ba818aae38fa33033ddcc5",
+  "title": "スティーヴン・A・スミス、ドナルド・トランプのIQを問う発言に反論",
+  "reason": "duplicate, redirect to 37c913ba47ba81ff92d5c588404dae06 (2026-12-31)"
+ },
+ {
+  "id": "363913ba47ba8121b29ac6b2373103e8",
+  "title": "50セントのG-Unit Reebokスニーカーが今夏、公式に復活",
+  "reason": "duplicate, redirect to 364913ba47ba81dc80fed154f8c91b9f (2026-12-31)"
+ },
+ {
+  "id": "358913ba47ba8127a02dd40a0234229d",
+  "title": "アアアアイザイア・ラシャド、黒人バイセクシュアル男性として公の目にさらされることについて語る",
+  "reason": "duplicate, redirect to 358913ba47ba81a29281efa3558a9942 (2026-12-31)"
+ },
+ {
+  "id": "358913ba47ba81669de5cc4d8ff245e2",
+  "title": "ラッパーJaYy Wick、フロリダのビーチでの銃撃容疑で逮捕",
+  "reason": "duplicate, redirect to 359913ba47ba81c4bd8df55b9020320c (2026-12-31)"
+ },
+ {
+  "id": "387913ba47ba8196bdddffffd5949f1e",
+  "title": "キャムロン、新曲“All Of Us”と“Cam’Ron Presents: Frederica”発表、母Fredericaへの追悼作",
+  "reason": "duplicate, redirect to 385913ba47ba812b8a0efd7f32814cc1 (2026-12-31)"
+ },
+ {
+  "id": "437913ba47ba814385c8ce31f8fa812f",
+  "title": "J・コール、最高売上を記録したラップツアーランキングで新記録を樹立",
+  "reason": "duplicate, redirect to 437913ba47ba81ccac1ae42408337523 (2026-12-31)"
+ }
 ]
