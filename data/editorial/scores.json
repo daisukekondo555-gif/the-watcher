@@ -1153,5 +1153,50 @@
   },
   "score_reason": "Gunplayが2008年のDJ Vladとのトラブルと当時を回想したインタビューの話題。",
   "follow_up": false
+ },
+ "446913ba47ba815d8091e29035ee1fa0": {
+  "score": 37,
+  "score_breakdown": {
+   "fame": 8,
+   "heat": 4,
+   "japan": 5,
+   "freshness": 4,
+   "photo": 6,
+   "legend": 4,
+   "underground": 2,
+   "society": 4
+  },
+  "score_reason": "オリヴィア・ロドリゴが豪チャート年間1位を獲得",
+  "follow_up": false
+ },
+ "446913ba47ba8199b547c64778f1cf4c": {
+  "score": 35,
+  "score_breakdown": {
+   "fame": 4,
+   "heat": 6,
+   "japan": 3,
+   "freshness": 4,
+   "photo": 5,
+   "legend": 5,
+   "underground": 3,
+   "society": 5
+  },
+  "score_reason": "『ザ・ワイヤー』出演者がハーレムで通報されるトラブル",
+  "follow_up": false
+ },
+ "446913ba47ba81a7bdabda982a524050": {
+  "score": 35,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 4,
+   "japan": 4,
+   "freshness": 4,
+   "photo": 5,
+   "legend": 6,
+   "underground": 2,
+   "society": 4
+  },
+  "score_reason": "コモンがチャリティ活動と家賃支援でBiltと提携",
+  "follow_up": false
  }
 }

@@ -1046,7 +1046,7 @@
     "society": 3
    },
    "quality": 6,
-   "reason": "ブージー・バダッズがウォルマートの店員との試着室を巡るトラブルで、唾を吐くと脅したとしてネット上で批判を浴びた件。",
+   "reason": "ブーシー・バダズがウォルマートの店員との試着室を巡るトラブルで、唾を吐くと脅したとしてネット上で批判を浴びた件。",
    "change": "",
    "days_delayed": 3,
    "matched_title": null,
@@ -3624,7 +3624,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Victoria Monét Recalls First Beyoncé Meeting Ahead Of Grammy Faceoff",
@@ -3649,16 +3649,91 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "The Family Of Late Queensbridge Icon Tragedy Khadafi Issues Official Statement About His Passing",
+   "url": "https://thesource.com/2026/12/30/the-family-of-late-queensbridge-icon-tragedy-khadafi-issues-official-statement-about-his-passing/",
+   "source_name": "The Source",
+   "score": 38,
+   "breakdown": {
+    "fame": 5,
+    "heat": 7,
+    "japan": 3,
+    "freshness": 3,
+    "photo": 5,
+    "legend": 8,
+    "underground": 3,
+    "society": 4
+   },
+   "quality": 7,
+   "reason": "故トラジディ・カタフィの家族が公式声明を発表",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Lin-Manuel Miranda’s “Hamilton” Tops Broadway With $4.19 Million Week",
+   "url": "https://allhiphop.com/news/lin-manuel-miranda-hamilton-broadway-4-million-christmas-week/",
+   "source_name": "AllHipHop",
+   "score": 37,
+   "breakdown": {
+    "fame": 7,
+    "heat": 4,
+    "japan": 3,
+    "freshness": 4,
+    "photo": 5,
+    "legend": 7,
+    "underground": 2,
+    "society": 5
+   },
+   "quality": 6,
+   "reason": "『ハミルトン』がブロードウェイで高収益を記録",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Tinie Tempah Recalls Pressure To Date Celebrities For Record Sales",
+   "url": "https://allhiphop.com/news/tinie-tempah-recalls-pressure-to-date-celebrities-for-record-sales/",
+   "source_name": "AllHipHop",
+   "score": 30,
+   "breakdown": {
+    "fame": 5,
+    "heat": 4,
+    "japan": 3,
+    "freshness": 4,
+    "photo": 6,
+    "legend": 4,
+    "underground": 2,
+    "society": 2
+   },
+   "quality": 6,
+   "reason": "タイニー・テンパーが過去の交際プレッシャーを回顧",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
    "detail": "Notion save failed"
   }
  ],
  "usage": {
-  "day_pt": "2026-12-29",
-  "selection": 11,
-  "translation": 55,
-  "sns": 38,
+  "day_pt": "2026-12-30",
+  "selection": 1,
+  "translation": 7,
+  "sns": 6,
   "weekly": 0,
-  "used": 104,
-  "remaining": 396
+  "used": 14,
+  "remaining": 486
  }
 }
