@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-12-30T02:50:08.255839+00:00",
-  "total": 6211,
+  "generated_at": "2026-12-30T11:49:39.341632+00:00",
+  "total": 6216,
   "videos": [
+    {
+      "id": "tsgQxM2AUu0",
+      "title": "Joe Budden Says Meek Mill Wasted a Great Beat on DJ Akademiks Diss",
+      "channel_name": "Joe Budden TV",
+      "category": "PODCASTS",
+      "published_at": "2026-12-30T10:00:00.000+00:00",
+      "thumbnail_url": "https://i1.ytimg.com/vi/tsgQxM2AUu0/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [
+        "Meek Mill"
+      ],
+      "related_articles": [
+        {
+          "id": "387913ba47ba813b9ad4cbc039d484cc",
+          "title": "Meek Mill、 Atlantic Cityで手を負傷し医療支援を求める"
+        },
+        {
+          "id": "371913ba47ba81f0aa78ccb37b9ea45c",
+          "title": "ミーク・ミル、学生にSNS・暴力・目的の発見について忠告"
+        },
+        {
+          "id": "36c913ba47ba81d2bb7cd70cb6f98a55",
+          "title": "ミーク・ミル、ナイキのLeBron 23「Dreams & Nightmares」コレクションに不満を表明"
+        }
+      ]
+    },
+    {
+      "id": "WO94GT8501Y",
+      "title": "Peter Rosenberg Addresses the Financial Challenges of His Post-Hot 97 Career",
+      "channel_name": "Joe Budden TV",
+      "category": "PODCASTS",
+      "published_at": "2026-12-30T04:45:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/WO94GT8501Y/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "Br-WiEbiCcE",
+      "title": "The 1ofNun \"On The Radar\" Cypher Ft KTVVON, GoonK, Mxtt Hardyy, Kirk Ski, & YGN",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-30T04:05:00.000+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/Br-WiEbiCcE/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [
+        "YG"
+      ],
+      "related_articles": [
+        {
+          "id": "387913ba47ba8147a510f81c8ecc9c30",
+          "title": "YGの新曲「Tiffany」――トランス女性を巡るトキシックな男性性を描く"
+        },
+        {
+          "id": "384913ba47ba8101ac60e5a1d8f348e1",
+          "title": "YGが新アルバムでDrakeo The Rulerの死を振り返る"
+        },
+        {
+          "id": "376913ba47ba810b8104f49bf99d6c09",
+          "title": "YGが語るケンドリック・ラマーがくれた助言"
+        }
+      ]
+    },
+    {
+      "id": "K7pLN70Yeu8",
+      "title": "1ofNun \"Stop The Tears\" | On The Radar Performance Ft KTVVON, GoonK, Mxtt Hardyy, & Kirk Ski",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-30T04:05:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/K7pLN70Yeu8/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
+    {
+      "id": "77KEQeAZ7Wg",
+      "title": "Booyah Kids \"Dont Trust Me\" & \"rwm\" | On The Radar Performance",
+      "channel_name": "On The Radar Radio",
+      "category": "PERFORMANCES",
+      "published_at": "2026-12-30T03:58:00.000+00:00",
+      "thumbnail_url": "https://i4.ytimg.com/vi/77KEQeAZ7Wg/hqdefault.jpg",
+      "source": "RSS自動",
+      "editor_pick": false,
+      "artists": [],
+      "related_articles": []
+    },
     {
       "id": "fbmuOo8FNPc",
       "title": "LILKADOST6 \"Bars\" & \"Bloody Dreams\" | On The Radar Performance",

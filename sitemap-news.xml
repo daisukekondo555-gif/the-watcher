@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/446913ba47ba8199b547c64778f1cf4c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:17:00+00:00</news:publication_date>
+      <news:title>ハーレムでの「ザ・ワイヤー」キャストの記念撮影中に警察が通報される</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/446913ba47ba815d8091e29035ee1fa0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:15:00+00:00</news:publication_date>
+      <news:title>オーストラリアの年間チャートでオリヴィア・ロドリゴが首位を獲得</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/446913ba47ba81a7bdabda982a524050.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:00:00+00:00</news:publication_date>
+      <news:title>コモンがBiltと提携し、若者支援と家賃補助のための資金集めを実施</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/446913ba47ba81459a7afcb145af4c6c.html</loc>
     <news:news>
       <news:publication>
@@ -219,61 +252,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T21:15:00+00:00</news:publication_date>
       <news:title>【続報】ソウルジャ・ボーイの新ゲーム『Trap City』にAI使用疑惑と批判が殺到</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/444913ba47ba81eb8e4df216920d3171.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:00:00+00:00</news:publication_date>
-      <news:title>ブージー・バダッズとウェビーがオーケストラと共演</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/444913ba47ba81f884ddd64e8b2db4a5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:30:00+00:00</news:publication_date>
-      <news:title>2027年のベストAIソングジェネレーター：主要ツール比較</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/444913ba47ba8135b57fd46fe951343b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:00:00+00:00</news:publication_date>
-      <news:title>ドージャ・キャット、偽リンクの被害を認めスクウェア・エニックスに謝罪</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/444913ba47ba817f98effe6d1b9afb5b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:00:00+00:00</news:publication_date>
-      <news:title>リック・ロス、ガーナ訪問に続きベナンでのWeLovEyaフェスに出演</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/444913ba47ba81268299ec4a5ccf9a2d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:30:00+00:00</news:publication_date>
-      <news:title>メソッド・マン、ペイトリオッツ戦の勝利を祝う</news:title>
     </news:news>
   </url>
 </urlset>
