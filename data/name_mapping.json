@@ -4,6 +4,7 @@
   "Akon": "エイコン",
   "Cam'ron": "キャムロン",
   "Cardi B": "カーディ・B",
+  "CeeDee Lamb": "シーディー・ラム",
   "Chance the Rapper": "チャンス・ザ・ラッパー",
   "Charlamagne Tha God": "シャーラマーニュ・ザ・ゴッド",
   "Chief Keef": "チーフ・キーフ",
@@ -20,6 +21,7 @@
   "J. Cole": "J・コール",
   "Jada Pinkett Smith": "ジェイダ・ピンケット・スミス",
   "Jalen Brunson": "ジェイレン・ブランソン",
+  "Jaylen Brown": "ジェイレン・ブラウン",
   "Julio Foolio": "フリオ・フーリオ",
   "Kanye West": "カニエ・ウェスト",
   "Keffe D": "ケフィー・D（Keffe D）",
@@ -43,6 +45,7 @@
   "Offset": "オフセット",
   "Playboi Carti": "プレイボーイ・カルティ",
   "Polo G": "ポロ・G",
+  "Pooh Shiesty": "プー・シャイスティ",
   "Pop Smoke": "ポップ・スモーク",
   "Pusha T": "プッシャ・T",
   "Quavo": "クエヴォ",
@@ -53,6 +56,7 @@
   "ScHoolboy Q": "スクールボーイ・Q",
   "Sexyy Red": "セクシー・レッド",
   "Takeoff": "テイクオフ",
+  "The Notorious B.I.G.": "ザ・ノートリアス・B.I.G.",
   "Tony Yayo": "トニー・イェヨ",
   "Tory Lanez": "トリー・レーンズ",
   "Ty Dolla $ign": "タイ・ダラー・サイン",
@@ -76,6 +80,5 @@
     "Wu-Tang Clan",
     "XXXTentacion",
     "YG"
-  ],
-  "Pooh Shiesty": "プー・シャイスティ"
+  ]
 }
