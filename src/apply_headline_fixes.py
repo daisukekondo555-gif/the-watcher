@@ -10,6 +10,39 @@ def clean(s, f):
         if a in SKIP or len(a) < 2: continue
         s = s.replace(a, b)
     return s
+
+def paragraphize(text):
+    """段落分けのない長い本文に、文の区切りで段落を入れる。"""
+    import re
+    if not isinstance(text, str) or len(text) < 400:
+        return text
+    if '\n\n' in text or '## ' in text:
+        return text
+    # 編集部ブロックは分離して保持
+    marker = '【編集部の視点】'
+    tail = ''
+    if marker in text:
+        text, tail = text.split(marker, 1)
+        tail = marker + tail
+    sentences = re.split(r'(?<=。)', text.strip())
+    sentences = [x for x in sentences if x.strip()]
+    if len(sentences) < 4:
+        return text + tail
+    paras, cur = [], ''
+    for sent in sentences:
+        cur += sent
+        if len(cur) >= 180:
+            paras.append(cur.strip()); cur = ''
+    if cur.strip():
+        if paras and len(cur.strip()) < 60:
+            paras[-1] += cur.strip()
+        else:
+            paras.append(cur.strip())
+    out = '\n\n'.join(paras)
+    if tail:
+        out += '\n\n' + tail.strip()
+    return out
+
 def main():
     fixes = json.load(open(os.path.join(ROOT,'data','headline_fixes.json'), encoding='utf-8'))
     by = {f['id']: f for f in fixes}
@@ -27,6 +60,13 @@ def main():
         if 'summary' in a: a['summary'] = clean(a['summary'], f)
         if not (a.get('content_hash') or '').endswith('-fix1231'):
             a['content_hash'] = (a.get('content_hash') or '') + '-fix1231'
+    for a in arts:
+        if 'summary' in a:
+            _new = paragraphize(a['summary'])
+            if _new != a['summary']:
+                a['summary'] = _new
+                if not (a.get('content_hash') or '').endswith('-para1231'):
+                    a['content_hash'] = (a.get('content_hash') or '') + '-para1231' 
     json.dump(d, open(p,'w',encoding='utf-8'), ensure_ascii=False, indent=1)
     rp = os.path.join(ROOT,'data','readable.json')
     r = json.load(open(rp, encoding='utf-8'))
@@ -49,8 +89,8 @@ def main():
         arts2 = d2 if isinstance(d2, list) else d2['articles']
         m = 0
         for a in arts2:
-            if a['id'] in rewrites and a.get('summary') != rewrites[a['id']]:
-                a['summary'] = rewrites[a['id']]; m += 1
+            if a['id'] in rewrites and a.get('summary') != paragraphize(rewrites[a['id']]):
+                a['summary'] = paragraphize(rewrites[a['id']]); m += 1
                 if not (a.get('content_hash') or '').endswith('-rw1231'):
                     a['content_hash'] = (a.get('content_hash') or '') + '-rw1231'
         json.dump(d2, open(p,'w',encoding='utf-8'), ensure_ascii=False, indent=1)
