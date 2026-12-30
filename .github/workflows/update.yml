@@ -115,6 +115,10 @@ jobs:
       # ── Step 4: SNS シェア用 OGP 静的ページを差分生成 ────────────────────
       # content_hash で変更分のみ再生成、削除された記事は articles/ から除去。
       # 通常運用では 0〜数件のみ触るため push 競合リスクは最小。
+      - name: Fetch YouTube embeds from source articles
+        continue-on-error: true
+        run: python src/fetch_embeds.py 60
+
       - name: Build OGP share pages (differential)
         run: python src/build_share_pages.py
 

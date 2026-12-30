@@ -105,7 +105,7 @@ def _bold_numbers(escaped: str) -> str:
         r'(\d[\d,\.]*\s*(?:ドル|円|ポンド|フィート|インチ|日間|週間|か月|ヶ月|年|位|冠|本|枚|曲|人|％|%))',
         r'<strong>\1</strong>', escaped)
 
-def _body_html(summary: str) -> str:
+def _body_html(summary: str, youtube_ids=None) -> str:
     """Render article body with lead box, subheads, paragraph spacing.
 
     Markers in summary text:
@@ -136,6 +136,10 @@ def _body_html(summary: str) -> str:
         else:
             out.append(f'<p>{_bold_numbers(_esc(t))}</p>')
     html = f'<div class="article-text">{"".join(out)}</div>'
+    for vid in (youtube_ids or [])[:3]:
+        html += (f'<div class="article-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" '
+                 f'title="YouTube video" loading="lazy" allowfullscreen '
+                 f'referrerpolicy="strict-origin-when-cross-origin"></iframe></div>')
     if sep:
         ed_paras = "".join(
             f'<p>{_esc(x.strip())}</p>' for x in ed.split("\n") if x.strip())
@@ -731,7 +735,7 @@ def _render_article_page(article: dict, articles: list[dict], idx: int, related_
     else:
         hero = '<div class="article-hero-placeholder">THE WATCHER</div>'
 
-    body_html = _body_html(summary)
+    body_html = _body_html(summary, article.get("_youtube_ids"))
     hashtag_html = f'<div class="article-hashtags">{_build_hashtag_links(hashtags, static_tags)}</div>' if hashtags else ""
 
     return f"""<!doctype html>
@@ -779,7 +783,7 @@ html,body{{background:#fff!important;color:#111!important;font-family:'Noto Sans
 .article-title{{font-family:'Noto Serif JP',serif;font-size:26px;font-weight:900;line-height:1.7;color:#111;margin-bottom:20px}}
 @media(min-width:768px){{.article-title{{font-size:34px}}}}
 .article-divider{{height:2px;background:#0f1f38;margin-bottom:28px}}
-.article-text{{font-family:-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif;font-size:16px;font-weight:500;letter-spacing:.01em;line-height:1.85;color:#222;margin-bottom:32px}}.article-text p{{margin:0 0 1.4em}}.article-lead{{background:#f4f5f7;border-left:4px solid #c8102e;padding:14px 16px;margin:0 0 28px;font-size:15px;line-height:1.8}}.article-lead-label{{display:block;font-size:11px;letter-spacing:2px;color:#c8102e;font-weight:700;margin-bottom:6px}}.article-subhead{{font-size:19px;line-height:1.5;color:#111;margin:2em 0 .8em;padding-left:10px;border-left:4px solid #111}}.article-editorial{{border-top:2px solid #111;margin:-8px 0 32px;padding-top:16px}}.article-editorial-label{{display:block;font-size:11px;letter-spacing:2px;font-weight:700;margin-bottom:8px}}.article-editorial p{{font-size:15px;line-height:1.85;color:#444;margin:0 0 .8em}}
+.article-text{{font-family:-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif;font-size:16px;font-weight:500;letter-spacing:.01em;line-height:1.85;color:#222;margin-bottom:32px}}.article-text p{{margin:0 0 1.4em}}.article-lead{{background:#f4f5f7;border-left:4px solid #c8102e;padding:14px 16px;margin:0 0 28px;font-size:15px;line-height:1.8}}.article-lead-label{{display:block;font-size:11px;letter-spacing:2px;color:#c8102e;font-weight:700;margin-bottom:6px}}.article-subhead{{font-size:19px;line-height:1.5;color:#111;margin:2em 0 .8em;padding-left:10px;border-left:4px solid #111}}.article-video{{position:relative;aspect-ratio:16/9;margin:0 0 32px;background:#000}}.article-video iframe{{position:absolute;inset:0;width:100%;height:100%;border:0}}.article-editorial{{border-top:2px solid #111;margin:-8px 0 32px;padding-top:16px}}.article-editorial-label{{display:block;font-size:11px;letter-spacing:2px;font-weight:700;margin-bottom:8px}}.article-editorial p{{font-size:15px;line-height:1.85;color:#444;margin:0 0 .8em}}
 .article-hashtags{{font-size:13px;color:#3a6bc4;line-height:2;margin-bottom:28px}}
 .article-hashtags a{{color:inherit;text-decoration:none}}.article-hashtags a:hover{{text-decoration:underline}}
 .article-source-block{{border-top:1px solid #e0e0e0;padding-top:20px}}
@@ -972,6 +976,17 @@ def build() -> dict:
                 new_main = "【要点】\n" + "\n".join(lead[:3]) + "\n\n" + new_main.lstrip("\n")
             article["summary"] = new_main + (sep + ed if sep else "")
             article["content_hash"] = (article.get("content_hash") or "") + "-readable"
+    embeds_path = ROOT / "data" / "embeds.json"
+    if embeds_path.exists():
+        try:
+            embeds_map = json.loads(embeds_path.read_text(encoding="utf-8")).get("embeds", {})
+        except Exception:
+            embeds_map = {}
+        for article in articles:
+            vids = embeds_map.get(article.get("id"))
+            if vids:
+                article["_youtube_ids"] = vids
+                article["content_hash"] = (article.get("content_hash") or "") + "-yt"
     excluded = excluded_archive(articles)
     for article in articles:
         article["_noindex"] = article["id"] in excluded
