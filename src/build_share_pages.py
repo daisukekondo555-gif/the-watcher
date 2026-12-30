@@ -64,7 +64,7 @@ DEFAULT_OGP_IMAGE = f"{SITE_URL}/assets/logo-mark.png"
 LOGO_URL = f"{SITE_URL}/assets/logo-mark.png"
 DESC_MAX_LEN = 120
 
-TEMPLATE_VERSION = 10
+TEMPLATE_VERSION = 11
 
 # カテゴリ静的ページ (category/<slug>.html) への対応表
 CATEGORY_SLUGS = {
@@ -779,7 +779,7 @@ html,body{{background:#fff!important;color:#111!important;font-family:'Noto Sans
 .article-title{{font-family:'Noto Serif JP',serif;font-size:26px;font-weight:900;line-height:1.7;color:#111;margin-bottom:20px}}
 @media(min-width:768px){{.article-title{{font-size:34px}}}}
 .article-divider{{height:2px;background:#0f1f38;margin-bottom:28px}}
-.article-text{{font-size:16px;line-height:1.85;color:#333;margin-bottom:32px}}.article-text p{{margin:0 0 1.4em}}.article-lead{{background:#f4f5f7;border-left:4px solid #c8102e;padding:14px 16px;margin:0 0 28px;font-size:15px;line-height:1.8}}.article-lead-label{{display:block;font-size:11px;letter-spacing:2px;color:#c8102e;font-weight:700;margin-bottom:6px}}.article-subhead{{font-size:19px;line-height:1.5;color:#111;margin:2em 0 .8em;padding-left:10px;border-left:4px solid #111}}.article-editorial{{border-top:2px solid #111;margin:-8px 0 32px;padding-top:16px}}.article-editorial-label{{display:block;font-size:11px;letter-spacing:2px;font-weight:700;margin-bottom:8px}}.article-editorial p{{font-size:15px;line-height:1.85;color:#444;margin:0 0 .8em}}
+.article-text{{font-family:-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif;font-size:16px;font-weight:500;letter-spacing:.01em;line-height:1.85;color:#222;margin-bottom:32px}}.article-text p{{margin:0 0 1.4em}}.article-lead{{background:#f4f5f7;border-left:4px solid #c8102e;padding:14px 16px;margin:0 0 28px;font-size:15px;line-height:1.8}}.article-lead-label{{display:block;font-size:11px;letter-spacing:2px;color:#c8102e;font-weight:700;margin-bottom:6px}}.article-subhead{{font-size:19px;line-height:1.5;color:#111;margin:2em 0 .8em;padding-left:10px;border-left:4px solid #111}}.article-editorial{{border-top:2px solid #111;margin:-8px 0 32px;padding-top:16px}}.article-editorial-label{{display:block;font-size:11px;letter-spacing:2px;font-weight:700;margin-bottom:8px}}.article-editorial p{{font-size:15px;line-height:1.85;color:#444;margin:0 0 .8em}}
 .article-hashtags{{font-size:13px;color:#3a6bc4;line-height:2;margin-bottom:28px}}
 .article-hashtags a{{color:inherit;text-decoration:none}}.article-hashtags a:hover{{text-decoration:underline}}
 .article-source-block{{border-top:1px solid #e0e0e0;padding-top:20px}}
