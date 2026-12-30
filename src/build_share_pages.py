@@ -938,6 +938,40 @@ def build() -> dict:
 
     OUTPUT_DIR.mkdir(exist_ok=True)
 
+    # 要点・小見出しの後追いデータ（data/readable.json）を本文へ合成
+    readable_path = ROOT / "data" / "readable.json"
+    if readable_path.exists():
+        try:
+            readable = json.loads(readable_path.read_text(encoding="utf-8"))
+        except Exception:
+            readable = {}
+        for article in articles:
+            entry = readable.get(article.get("id"))
+            if not entry:
+                continue
+            summary = article.get("summary", "")
+            if "【要点】" in summary:
+                continue
+            main, sep, ed = summary.partition("【編集部の視点】")
+            paras = [x for x in main.split("\n")]
+            # subheads: {"after": paragraph_index_1based, "text": "..."}
+            inserts = {}
+            for sh in entry.get("subheads", []):
+                inserts.setdefault(int(sh["after"]), []).append("## " + sh["text"])
+            nonempty = 0
+            out_lines = []
+            for line in paras:
+                out_lines.append(line)
+                if line.strip():
+                    nonempty += 1
+                    for head in inserts.get(nonempty, []):
+                        out_lines.append(head)
+            new_main = "\n".join(out_lines)
+            lead = entry.get("lead") or []
+            if lead:
+                new_main = "【要点】\n" + "\n".join(lead[:3]) + "\n\n" + new_main.lstrip("\n")
+            article["summary"] = new_main + (sep + ed if sep else "")
+            article["content_hash"] = (article.get("content_hash") or "") + "-readable"
     excluded = excluded_archive(articles)
     for article in articles:
         article["_noindex"] = article["id"] in excluded
