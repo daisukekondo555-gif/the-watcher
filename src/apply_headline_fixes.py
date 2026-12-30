@@ -40,5 +40,21 @@ def main():
             if aid in by: r[aid] = walk(r[aid], by[aid])
     json.dump(r, open(rp,'w',encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'headline fixes applied: titles={n}')
+    # 本文書き直し（短い記事の再執筆）も再適用する
+    import os as _os
+    bp = _os.path.join(ROOT,'data','body_rewrites.json')
+    if _os.path.exists(bp):
+        rewrites = {r['id']: r['new_summary'] for r in json.load(open(bp, encoding='utf-8'))}
+        d2 = json.load(open(p, encoding='utf-8'))
+        arts2 = d2 if isinstance(d2, list) else d2['articles']
+        m = 0
+        for a in arts2:
+            if a['id'] in rewrites and a.get('summary') != rewrites[a['id']]:
+                a['summary'] = rewrites[a['id']]; m += 1
+                if not (a.get('content_hash') or '').endswith('-rw1231'):
+                    a['content_hash'] = (a.get('content_hash') or '') + '-rw1231'
+        json.dump(d2, open(p,'w',encoding='utf-8'), ensure_ascii=False, indent=1)
+        print(f'body rewrites applied: {m}')
+
 if __name__ == '__main__':
     main()
