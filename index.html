@@ -322,10 +322,6 @@
 <!-- TODAY'S DROPS -->
 <div class="sec-label"><span>TODAY'S DROPS</span><span class="drops-date" id="dropsDate"></span></div>
 <div id="best5Slideshow" class="best5-slideshow"><div class="best5-img-wrap"><div class="hero-img-placeholder">THE WATCHER</div></div></div>
-<div class="best5-cards-outer">
-  <div id="best5Cards" class="best5-cards-wrap"></div>
-  <div class="best5-cards-scroll-hint"></div>
-</div>
 
 <!-- AD SLOT -->
 <div class="ad-slot"><div class="ad-inner"><span>ADVERTISEMENT</span></div></div>
@@ -520,7 +516,7 @@
       return t >= dayStart.getTime() && t < dayEnd.getTime();
     });
 
-    if (candidates.length < 5) {
+    if (candidates.length < 10) {
       var prevStart = new Date(dayStart.getTime() - 24 * 60 * 60 * 1000);
       var extra = articles.filter(function(a) {
         if (!a.imported_at) return false;
@@ -538,7 +534,7 @@
     var weekdays = ['日','月','火','水','木','金','土'];
     var dateStr = '— ' + (m + 1) + '月' + d + '日(' + weekdays[targetDate.getUTCDay()] + ')';
 
-    return { articles: candidates.slice(0, 5), dateStr: dateStr };
+    return { articles: candidates.slice(0, 10), dateStr: dateStr };
   }
 
   // TODAY'S DROPS — スライドショー (既存カルーセル UI を流用)
@@ -634,7 +630,7 @@
   var best5Idx = 0;
   var best5Timer = null;
   var best5Dragging = false;
-  var BEST5_INTERVAL = 4500;
+  var BEST5_INTERVAL = 3800;
   var BEST5_PAUSE    = 8000;
 
   function renderBest5Slideshow(articles) {
@@ -668,6 +664,10 @@
       '</div>';
     }).join('');
 
+    // 先頭スライドの複製を末尾に置き、最後から最初へ逆戻りせず回す
+    var clone = el.children[0].cloneNode(true);
+    clone.classList.remove('is-active');
+    el.appendChild(clone);
     best5Idx = 0;
     syncDrops = bindPager(el, i => best5GoTo(i, true), {
       desktop: true,
@@ -677,7 +677,6 @@
       }
     });
     best5StartTimer();
-    renderBest5Cards(articles);
   }
 
   // TODAY'S DROPS — 全5件横並びカード
@@ -704,11 +703,33 @@
     }).join('') + '<div style="flex-shrink:0;width:4px;"></div>';
   }
 
+  var best5Wrapping = false;
   function best5GoTo(idx, manual) {
     if (manual) best5StartTimer(BEST5_PAUSE);
-    if (!best5Articles.length || idx === best5Idx) return;
+    if (!best5Articles.length || best5Wrapping) return;
     var slides = document.querySelectorAll('.best5-slide');
-    if (!slides[idx]) return;
+    var n = best5Articles.length;
+    if (idx >= n) {
+      // 末尾の複製（=先頭）へそのまま進み、着いたら無音で先頭へ戻す
+      if (!slides[n]) return;
+      best5Wrapping = true;
+      slides[best5Idx].classList.remove('is-active');
+      best5Idx = 0;
+      slides[n].classList.add('is-active');
+      document.querySelectorAll('.best5-dot').forEach(function(dot) {
+        dot.classList.toggle('is-active', parseInt(dot.dataset.idx) === 0);
+      });
+      syncDrops();
+      setTimeout(function() {
+        slides[n].classList.remove('is-active');
+        slides[0].classList.add('is-active');
+        syncDrops(false);
+        best5Wrapping = false;
+      }, 700);
+      if (!manual) best5StartTimer();
+      return;
+    }
+    if (idx === best5Idx || !slides[idx]) return;
 
     slides[best5Idx].classList.remove('is-active');
     best5Idx = idx;
@@ -727,7 +748,7 @@
     clearTimeout(best5Timer);
     if (best5Dragging || reduceMotion.matches || best5Articles.length < 2) return;
     best5Timer = setTimeout(function() {
-      best5GoTo((best5Idx + 1) % best5Articles.length, false);
+      best5GoTo(best5Idx + 1, false);
     }, delay);
   }
 
