@@ -16,6 +16,8 @@ import logging
 import os
 import sys
 
+import time
+
 import requests
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
@@ -48,8 +50,16 @@ def main() -> None:
         "Content-Type": "application/json",
         "Notion-Version": "2022-06-28",
     }
+    # アーカイブ済みを記録して毎回全件叩かない（Notion 429対策）
+    state_path = "data/archived_notion_ids.json"
+    try:
+        done = set(json.load(open(state_path, encoding="utf-8")))
+    except Exception:
+        done = set()
     for entry in entries:
         page_id = entry["id"] if isinstance(entry, dict) else entry
+        if page_id in done:
+            continue
         title = entry.get("title", "") if isinstance(entry, dict) else ""
         try:
             resp = requests.patch(
@@ -59,13 +69,19 @@ def main() -> None:
                 timeout=30,
             )
             if resp.status_code == 200:
+                done.add(page_id)
                 logger.info(f"Archived in Notion: {page_id} {title}")
+            elif resp.status_code == 429:
+                logger.warning("Notion 429 - stop archiving this run")
+                break
             else:
                 logger.warning(
                     f"Archive failed ({resp.status_code}) for {page_id} {title}: {resp.text[:200]}"
                 )
         except Exception as e:
             logger.warning(f"Archive error for {page_id} {title}: {e}")
+        time.sleep(0.4)
+    json.dump(sorted(done), open(state_path, "w", encoding="utf-8"), indent=1)
 
 
 if __name__ == "__main__":

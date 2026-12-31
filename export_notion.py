@@ -259,12 +259,19 @@ def _query_database(
             payload["sorts"] = [{"property": "公開日時", "direction": "descending"}]
         if cursor:
             payload["start_cursor"] = cursor
-        resp = requests.post(
-            f"{NOTION_BASE}/databases/{database_id}/query",
-            headers=_headers(api_key),
-            json=payload,
-            timeout=30,
-        )
+        for _attempt in range(6):
+            resp = requests.post(
+                f"{NOTION_BASE}/databases/{database_id}/query",
+                headers=_headers(api_key),
+                json=payload,
+                timeout=30,
+            )
+            if resp.status_code not in (429, 500, 502, 503, 504):
+                break
+            import time as _time
+            _wait = min(60, 5 * (2 ** _attempt))
+            print(f"Notion API {resp.status_code}, retry in {_wait}s")
+            _time.sleep(_wait)
         resp.raise_for_status()
         data = resp.json()
         results.extend(data.get("results", []))
