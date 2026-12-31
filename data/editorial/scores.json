@@ -1453,5 +1453,65 @@
   },
   "score_reason": "大晦日の最終公演を前に実現したサプライズ共演。現場写真と20年以上の共演歴を評価。",
   "follow_up": false
+ },
+ "447913ba47ba81d582c1e9c2c3138a81": {
+  "score": 43,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 6,
+   "japan": 4,
+   "freshness": 8,
+   "photo": 6,
+   "legend": 7,
+   "underground": 3,
+   "society": 3
+  },
+  "score_reason": "ミーク・ミルがライブ配信での論争を経てニューヨークのクイーンズで大晦日公演を急遽ブッキング。",
+  "follow_up": false
+ },
+ "447913ba47ba81968b87c9066be3fef1": {
+  "score": 43,
+  "score_breakdown": {
+   "fame": 7,
+   "heat": 6,
+   "japan": 3,
+   "freshness": 8,
+   "photo": 5,
+   "legend": 6,
+   "underground": 2,
+   "society": 6
+  },
+  "score_reason": "ビル・コスビーの性的暴行訴訟を巡り、シチュエーションコメディ制作会社に対する責任が控訴審で棄却された。",
+  "follow_up": false
+ },
+ "447913ba47ba81288f8bc9d47901e054": {
+  "score": 40,
+  "score_breakdown": {
+   "fame": 5,
+   "heat": 5,
+   "japan": 6,
+   "freshness": 8,
+   "photo": 6,
+   "legend": 4,
+   "underground": 2,
+   "society": 4
+  },
+  "score_reason": "ニューヨーク市長選候補のマムダニがB.o.Bのタイムズスクエア公演を予告したが公式日程にない話題。",
+  "follow_up": false
+ },
+ "447913ba47ba81d7bc61cfc6afc2970e": {
+  "score": 39,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 4,
+   "japan": 4,
+   "freshness": 8,
+   "photo": 5,
+   "legend": 7,
+   "underground": 2,
+   "society": 3
+  },
+  "score_reason": "2チェインズがレネー・モンゴメリーのスポーツビジネス系新ポッドキャストに出演決定。",
+  "follow_up": false
  }
 }
