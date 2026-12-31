@@ -161,6 +161,8 @@ def _summarize(text: str, limit: int = DESC_MAX_LEN) -> str:
 def _proxy_img(url: str, w: int = 640) -> str:
     if not url:
         return ""
+    if url.startswith("https://thewatcherjp.com/assets/"):
+        return url
     if "wsrv.nl" in url or "i0.wp.com/allhiphop.com" in url:  # already Photon
         return url
     if "allhiphop.com" in url:  # direct=Cloudflare bot block, wsrv=403 -> Photon

@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/38eebd0a0c6a5d5d84da7319a8f921c0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:15:37+00:00</news:publication_date>
+      <news:title>Jeezyのラスベガス公演にJay-Zがサプライズ登場　「Go Crazy」で客席が沸騰</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/447913ba47ba8183baf0eaf45a93c85f.html</loc>
     <news:news>
       <news:publication>
@@ -174,7 +185,7 @@
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T11:29:28+00:00</news:publication_date>
-      <news:title>JeezyとMetro Boomin、初のフルレングス共作『Abominable』をリリース　客演なしの全10曲</news:title>
+      <news:title>JeezyとMetro Boomin、初のフルアルバム共作『Abominable』をリリース　客演なしの全10曲</news:title>
     </news:news>
   </url>
 </urlset>
