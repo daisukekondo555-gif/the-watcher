@@ -4167,7 +4167,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Tony Arrested On Murder Charge In 2025 Atlanta Killing",
@@ -4192,7 +4192,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Kandi Burruss Challenges Vocal Critics Over Lip-Syncing",
@@ -4217,7 +4217,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Vic Mensa’s Cuba Video Draws Community Note Over Infant Formula Claim",
@@ -4242,7 +4242,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nike KD 19 “Purple Camo” Surfaces After Kevin Durant’s Nike Split",
@@ -4267,7 +4267,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jordan Luka 6 “Carbon” Gets Official Images Ahead Of 2027 Release",
@@ -4292,16 +4292,41 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "Steve Rifkind Calls Label Executives Lazy Over Streaming-First Signings",
+   "url": "https://allhiphop.com/news/steve-rifkind-calls-label-executives-lazy-over-streaming-first-signings/",
+   "source_name": "AllHipHop",
+   "score": 34,
+   "breakdown": {
+    "fame": 5,
+    "heat": 4,
+    "japan": 2,
+    "freshness": 6,
+    "photo": 5,
+    "legend": 7,
+    "underground": 3,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "Loud Records創設者スティーヴ・リフキンドがストリーミング時代のレーベル運営を批判したインタビューの話題。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
    "detail": "Notion save failed"
   }
  ],
  "usage": {
   "day_pt": "2026-12-30",
-  "selection": 13,
-  "translation": 64,
-  "sns": 50,
+  "selection": 14,
+  "translation": 72,
+  "sns": 55,
   "weekly": 0,
-  "used": 127,
-  "remaining": 373
+  "used": 141,
+  "remaining": 359
  }
 }
