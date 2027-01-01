@@ -151,6 +151,56 @@
    "detail": "new"
   },
   {
+   "title": "Mack Wilds’ “The Wire” Reunion Lands In Dispute Between Lawyer & Photographer",
+   "url": "https://allhiphop.com/news/mack-wilds-the-wire-reunion-lands-in-dispute-between-lawyer-photographer/",
+   "source_name": "AllHipHop",
+   "score": 37,
+   "breakdown": {
+    "fame": 5,
+    "heat": 4,
+    "japan": 3,
+    "freshness": 8,
+    "photo": 6,
+    "legend": 6,
+    "underground": 2,
+    "society": 3
+   },
+   "quality": 7,
+   "reason": "マック・ワイルズらの撮影を巡る管理組合との法的トラブル",
+   "change": "",
+   "days_delayed": null,
+   "matched_title": null,
+   "page_id": "448913ba47ba8190b597d707f40f23ca",
+   "title_ja": "マック・ワイルズらのドラマ同窓会撮影を巡り、弁護士と写真家が対立",
+   "decision": "accepted",
+   "detail": "new"
+  },
+  {
+   "title": "Chaka Khan Eyes Grocery Shelves With Plant-Based Food Plans For 2027",
+   "url": "https://allhiphop.com/news/chaka-khan-eyes-grocery-shelves-with-plant-based-food-plans-for-2027/",
+   "source_name": "AllHipHop",
+   "score": 37,
+   "breakdown": {
+    "fame": 7,
+    "heat": 3,
+    "japan": 4,
+    "freshness": 7,
+    "photo": 4,
+    "legend": 7,
+    "underground": 2,
+    "society": 3
+   },
+   "quality": 7,
+   "reason": "チャカ・カーンが植物由来の食品ビジネスの小売展開を計画",
+   "change": "",
+   "days_delayed": null,
+   "matched_title": null,
+   "page_id": "448913ba47ba81dfbd83fd6071d56eb7",
+   "title_ja": "チャカ・カーン、2027年に植物由来食品のスーパー展開を計画",
+   "decision": "accepted",
+   "detail": "new"
+  },
+  {
    "title": "Air Jordan 4 “Musik” Channels Lil Wayne And Cash Money In New Images",
    "url": "https://www.hotnewhiphop.com/1019098-air-jordan-4-retro-og-musik-sneaker-news",
    "source_name": "HotNewHipHop",
@@ -197,56 +247,6 @@
    "matched_title": null,
    "page_id": "447913ba47ba8120b83de1111fe287bc",
    "title_ja": "イージー・ザ・ブロック・キャプテン、私的動画流出でパプースとクラレッサ・シールズを提訴",
-   "decision": "accepted",
-   "detail": "new"
-  },
-  {
-   "title": "Rela Coleman Struggling To Contact Blueface After Giving Birth",
-   "url": "https://www.hotnewhiphop.com/1019110-blueface-rela-coleman-no-contact",
-   "source_name": "HotNewHipHop",
-   "score": 34,
-   "breakdown": {
-    "fame": 5,
-    "heat": 6,
-    "japan": 3,
-    "freshness": 8,
-    "photo": 4,
-    "legend": 2,
-    "underground": 3,
-    "society": 3
-   },
-   "quality": 7,
-   "reason": "子どもを出産したRela Colemanがブルーフェイスに無視されているという続報",
-   "change": "出産後にブルーフェイスから連絡が途絶えている事実が判明",
-   "days_delayed": 2,
-   "matched_title": "【続報】ブルーフェイス、5人目の子どもとされる子の出産への立ち会いを拒否",
-   "page_id": "447913ba47ba812794c9efc0321bd30e",
-   "title_ja": "【続報】リラ・コールマン、出産後にブルーフェイスとの連絡に苦戦",
-   "decision": "accepted",
-   "detail": "major update"
-  },
-  {
-   "title": "EXCLUSIVE: Nicki Minaj’s Husband Abruptly Fires Longtime Lawyer By Text As Lawsuit Over Threats Drags On",
-   "url": "https://allhiphop.com/news/exclusive-nicki-minajs-husband-abruptly-fires-longtime-lawyer-by-text-as-lawsuit-over-threats-drags-on/",
-   "source_name": "AllHipHop",
-   "score": 33,
-   "breakdown": {
-    "fame": 5,
-    "heat": 4,
-    "japan": 3,
-    "freshness": 7,
-    "photo": 6,
-    "legend": 4,
-    "underground": 2,
-    "society": 2
-   },
-   "quality": 7,
-   "reason": "ニッキー・ミナージュの夫ケネス・ペティがテキストメッセージで長年の弁護士を突然解任。",
-   "change": "",
-   "days_delayed": 2,
-   "matched_title": null,
-   "page_id": "447913ba47ba8163a17bdabc7b256011",
-   "title_ja": "ニッキー・ミナージュの夫ケネス・ペティ、脅迫訴訟の期限前夜に弁護士をテキストで突如解雇",
    "decision": "accepted",
    "detail": "new"
   }
@@ -4853,7 +4853,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Today In Hip-Hop History: Paramount Pictures’ ‘Juice’ Soundtrack Dropped 35 Years Ago",
@@ -4869,7 +4869,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Daz Dillinger Claims Snoop Dogg Didn’t Even Like Tupac Behind Closed Doors",
@@ -4885,7 +4885,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Peysoh Out On Bail After Riverside Police Reveal Firearms & Meth Investigation",
@@ -4901,7 +4901,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Peysoh Arrested On Multiple Charges Following Criminal Investigation",
@@ -4917,7 +4917,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: AR-AB Loses Appeal Of 45-Year Sentence As Judges Warn About Rap Lyrics",
@@ -4933,7 +4933,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "SZA Drops Surprise Music Video For “Scorsese Baby Daddy”",
@@ -4949,7 +4949,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Daddy” Video",
@@ -4965,7 +4965,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Blueface Breaks Up With Ashley Nic & She Leaves His House",
@@ -4981,7 +4981,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Radio One Rewind: The Biggest Interviews of The Year",
@@ -4997,7 +4997,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Durk Now One Step Closer To Being Released On Bond",
@@ -5013,7 +5013,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Shannon Brown’s Father Says He Spoke To Son After Monica’s Public Plea",
@@ -5029,7 +5029,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video",
@@ -5045,7 +5045,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Estelle’s Rose Parade Debut Put On Hold By Powerful Storm",
@@ -5061,7 +5061,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
@@ -5077,7 +5077,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Is The Joe Budden Podcast’s Emanny & Marc Lamont Hill Drama Becoming Too Personal?",
@@ -5093,7 +5093,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tiakola’s Concert Promoter Denies Overselling Tickets After Deadly Crowd Crush",
@@ -5109,7 +5109,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "DJ Vlad Reveals How Much He Spent On Appearance Fees For His Guests In 2026",
@@ -5125,7 +5125,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "7 Things to Know About ‘The End of the World,’ the 1962 Heartbreak Classic That Sienna Spiro Brought Back to the Hot 100",
@@ -5141,7 +5141,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Black Movies, TV Shows to Look Forward to in 2027",
@@ -5157,7 +5157,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Biggest Black Entertainment Snubs of 2026",
@@ -5182,7 +5182,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Remembering the Black Business Icons We Lost in 2026",
@@ -5207,7 +5207,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jeff Pangman Goes Independent After 300 Productions",
@@ -5232,16 +5232,241 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "Did Kanye West Quietly Begin A New Musical Era?",
+   "url": "https://allhiphop.com/rumors/kanye-west-all-is-love-bianca-censori-wedding-new-music/",
+   "source_name": "AllHipHop",
+   "score": 48,
+   "breakdown": {
+    "fame": 10,
+    "heat": 6,
+    "japan": 4,
+    "freshness": 8,
+    "photo": 7,
+    "legend": 8,
+    "underground": 1,
+    "society": 4
+   },
+   "quality": 8,
+   "reason": "カニエ・ウェストが新曲「All Is Love」をリリースし新音楽期に突入",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "GloRilla Indicted On Felony Drug Charge In Georgia Following 2025 Home Invasion",
+   "url": "https://thesource.com/2026/12/31/glorilla-indicted-on-drug-charge/",
+   "source_name": "The Source",
+   "score": 44,
+   "breakdown": {
+    "fame": 8,
+    "heat": 7,
+    "japan": 4,
+    "freshness": 7,
+    "photo": 6,
+    "legend": 6,
+    "underground": 1,
+    "society": 5
+   },
+   "quality": 8,
+   "reason": "グロリラが2025年の事件を巡りジョージア州のグランドジャリーで重罪起訴された",
+   "change": "大陪審により正式に重罪の薬物所持で起訴された",
+   "days_delayed": 1,
+   "matched_title": "ソウルジャ・ボーイ、重大な薬物容疑で長期刑の可能性",
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Floyd Mayweather Blasts “The Rat” After Another Hacking Incident",
+   "url": "https://allhiphop.com/news/floyd-mayweather-money-team-hack/",
+   "source_name": "AllHipHop",
+   "score": 41,
+   "breakdown": {
+    "fame": 8,
+    "heat": 6,
+    "japan": 3,
+    "freshness": 7,
+    "photo": 6,
+    "legend": 6,
+    "underground": 2,
+    "society": 3
+   },
+   "quality": 7,
+   "reason": "フロイド・メイウェザーがSNSハッキング被害と犯人への怒りを表明",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Migos & Rich The Kid Take Us Back To 2015 With New Snippet",
+   "url": "https://www.hotnewhiphop.com/1019235-migos-rich-the-kid-new-snippet",
+   "source_name": "HotNewHipHop",
+   "score": 41,
+   "breakdown": {
+    "fame": 7,
+    "heat": 5,
+    "japan": 3,
+    "freshness": 8,
+    "photo": 6,
+    "legend": 7,
+    "underground": 2,
+    "society": 3
+   },
+   "quality": 7,
+   "reason": "ミゴーズとリッチ・ザ・キッドが2015年スタイル楽曲の音源スニペットを公開",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "EXCLUSIVE: Floyd Mayweather Disputes Miami Court Papers In Bid To End Racketeering Lawsuit",
+   "url": "https://allhiphop.com/news/exclusive-floyd-mayweather-disputes-miami-court-papers-in-bid-to-end-racketeering-lawsuit/",
+   "source_name": "AllHipHop",
+   "score": 40,
+   "breakdown": {
+    "fame": 8,
+    "heat": 5,
+    "japan": 3,
+    "freshness": 7,
+    "photo": 5,
+    "legend": 6,
+    "underground": 2,
+    "society": 4
+   },
+   "quality": 7,
+   "reason": "フロイド・メイウェザーが裁判書類の送達不備を主張し訴訟却下を要求",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Travis Scott x CPFM x Nike Air Flea 1 “Cactus Jack” Gets A Closer Look",
+   "url": "https://www.hotnewhiphop.com/1019228-travis-scott-x-cpfm-x-nike-air-flea-1-cactus-jack-sneaker-news",
+   "source_name": "HotNewHipHop",
+   "score": 40,
+   "breakdown": {
+    "fame": 8,
+    "heat": 4,
+    "japan": 5,
+    "freshness": 8,
+    "photo": 8,
+    "legend": 4,
+    "underground": 1,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "トラヴィス・スコットとCPFM、ナイキのコラボスニーカーの詳細写真が公開",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "SOURCE SPORTS: 19-Year-Old Marlins Prospect Dies In Motorcycle Accident In Dominican Republic",
+   "url": "https://thesource.com/2026/12/31/source-sports-19-year-old-marlins-prospect-dies-in-motorcycle-accident-in-dominican-republic/",
+   "source_name": "The Source",
+   "score": 39,
+   "breakdown": {
+    "fame": 3,
+    "heat": 8,
+    "japan": 3,
+    "freshness": 8,
+    "photo": 4,
+    "legend": 3,
+    "underground": 6,
+    "society": 4
+   },
+   "quality": 8,
+   "reason": "マーリンズの有望投手ペドロ・モンテロがバイク事故で19歳の若さで急逝",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Nike Air Max 90 “Dalmatian” Is Out Now, With A Pink Pair Next",
+   "url": "https://www.hotnewhiphop.com/1019238-nike-air-max-90-dalmatian-sneaker-news",
+   "source_name": "HotNewHipHop",
+   "score": 38,
+   "breakdown": {
+    "fame": 7,
+    "heat": 3,
+    "japan": 5,
+    "freshness": 8,
+    "photo": 7,
+    "legend": 5,
+    "underground": 1,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "ナイキ エア マックス 90 ダルメシアンが発売開始",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "PlaqueBoyMax Vows To Sign His First Artist In 2027",
+   "url": "https://allhiphop.com/news/plaqueboymax-first-artist-signing-2027-five-star-records/",
+   "source_name": "AllHipHop",
+   "score": 34,
+   "breakdown": {
+    "fame": 5,
+    "heat": 4,
+    "japan": 3,
+    "freshness": 7,
+    "photo": 5,
+    "legend": 4,
+    "underground": 4,
+    "society": 2
+   },
+   "quality": 7,
+   "reason": "プラクボーイマックスが2027年に自身のレーベルで初アーティストを契約すると表明",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
    "detail": "Notion save failed"
   }
  ],
  "usage": {
   "day_pt": "2026-12-31",
-  "selection": 16,
-  "translation": 56,
-  "sns": 40,
+  "selection": 17,
+  "translation": 71,
+  "sns": 51,
   "weekly": 0,
-  "used": 112,
-  "remaining": 388
+  "used": 139,
+  "remaining": 361
  }
 }

@@ -1663,5 +1663,35 @@
   },
   "score_reason": "ニッキー・ミナージュの夫ケネス・ペティがテキストメッセージで長年の弁護士を突然解任。",
   "follow_up": false
+ },
+ "448913ba47ba8190b597d707f40f23ca": {
+  "score": 37,
+  "score_breakdown": {
+   "fame": 5,
+   "heat": 4,
+   "japan": 3,
+   "freshness": 8,
+   "photo": 6,
+   "legend": 6,
+   "underground": 2,
+   "society": 3
+  },
+  "score_reason": "マック・ワイルズらの撮影を巡る管理組合との法的トラブル",
+  "follow_up": false
+ },
+ "448913ba47ba81dfbd83fd6071d56eb7": {
+  "score": 37,
+  "score_breakdown": {
+   "fame": 7,
+   "heat": 3,
+   "japan": 4,
+   "freshness": 7,
+   "photo": 4,
+   "legend": 7,
+   "underground": 2,
+   "society": 3
+  },
+  "score_reason": "チャカ・カーンが植物由来の食品ビジネスの小売展開を計画",
+  "follow_up": false
  }
 }
