@@ -1783,5 +1783,95 @@
   },
   "score_reason": "ヒップホップ・ワイアードによる2026年のカムバック・アーティスト選出",
   "follow_up": false
+ },
+ "448913ba47ba81d99b1bfa0f91308650": {
+  "score": 48,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 7,
+   "japan": 4,
+   "freshness": 9,
+   "photo": 5,
+   "legend": 9,
+   "underground": 3,
+   "society": 5
+  },
+  "score_reason": "ロス・ロボスの共同創設者ルイ・ペレスが73歳で死去した訃報。",
+  "follow_up": false
+ },
+ "448913ba47ba8115807bd66d75ee3643": {
+  "score": 46,
+  "score_breakdown": {
+   "fame": 7,
+   "heat": 5,
+   "japan": 4,
+   "freshness": 7,
+   "photo": 6,
+   "legend": 8,
+   "underground": 3,
+   "society": 6
+  },
+  "score_reason": "2026年に失われたヒップホップ界のレジェンドや文化貢献者を振り返る追悼特集。",
+  "follow_up": false
+ },
+ "448913ba47ba8133b449e51b41ccf16c": {
+  "score": 39,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 5,
+   "japan": 4,
+   "freshness": 7,
+   "photo": 6,
+   "legend": 4,
+   "underground": 3,
+   "society": 4
+  },
+  "score_reason": "2026年の映画シーンにおける期待外れの作品をまとめた批評記事。",
+  "follow_up": false
+ },
+ "448913ba47ba81869a35c175492fcc99": {
+  "score": 38,
+  "score_breakdown": {
+   "fame": 7,
+   "heat": 4,
+   "japan": 5,
+   "freshness": 7,
+   "photo": 5,
+   "legend": 5,
+   "underground": 2,
+   "society": 3
+  },
+  "score_reason": "デイヴ・シャペルがCNNの大晦日特番でアンディ・コーエンの婚約をいじった話題。",
+  "follow_up": false
+ },
+ "448913ba47ba81029474fa591996cd56": {
+  "score": 37,
+  "score_breakdown": {
+   "fame": 4,
+   "heat": 5,
+   "japan": 4,
+   "freshness": 8,
+   "photo": 6,
+   "legend": 4,
+   "underground": 2,
+   "society": 4
+  },
+  "score_reason": "ドラスキーがシカゴの大晦日特番でスマッシング・パンプキンズと共演したニュース。",
+  "follow_up": false
+ },
+ "448913ba47ba81f9b538d4cf20374fe8": {
+  "score": 35,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 4,
+   "japan": 3,
+   "freshness": 6,
+   "photo": 5,
+   "legend": 3,
+   "underground": 2,
+   "society": 6
+  },
+  "score_reason": "2026年のゲーム業界のまとめと今年のゲーム大賞の発表。",
+  "follow_up": false
  }
 }

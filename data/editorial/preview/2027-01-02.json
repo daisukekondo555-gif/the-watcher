@@ -26,6 +26,56 @@
    "detail": "new"
   },
   {
+   "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
+   "url": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73/",
+   "source_name": "Pitchfork",
+   "score": 48,
+   "breakdown": {
+    "fame": 6,
+    "heat": 7,
+    "japan": 4,
+    "freshness": 9,
+    "photo": 5,
+    "legend": 9,
+    "underground": 3,
+    "society": 5
+   },
+   "quality": 8,
+   "reason": "ロス・ロボスの共同創設者ルイ・ペレスが73歳で死去した訃報。",
+   "change": "",
+   "days_delayed": null,
+   "matched_title": null,
+   "page_id": "448913ba47ba81d99b1bfa0f91308650",
+   "title_ja": "ロス・ロボスのギタリスト兼作詞家、ルイ・ペレスが73歳で死去",
+   "decision": "accepted",
+   "detail": "new"
+  },
+  {
+   "title": "Hip-Hop Remembers: The Legends, Pioneers & Rising Stars We Lost In 2026",
+   "url": "https://allhiphop.com/features/hip-hop-deaths-2026-in-memoriam/",
+   "source_name": "AllHipHop",
+   "score": 46,
+   "breakdown": {
+    "fame": 7,
+    "heat": 5,
+    "japan": 4,
+    "freshness": 7,
+    "photo": 6,
+    "legend": 8,
+    "underground": 3,
+    "society": 6
+   },
+   "quality": 8,
+   "reason": "2026年に失われたヒップホップ界のレジェンドや文化貢献者を振り返る追悼特集。",
+   "change": "",
+   "days_delayed": null,
+   "matched_title": null,
+   "page_id": "448913ba47ba8115807bd66d75ee3643",
+   "title_ja": "2026年に他界したヒップホップ界のレジェンド、パイオニアたち",
+   "decision": "accepted",
+   "detail": "new"
+  },
+  {
    "title": "Chance The Rapper’s Christmas Surprise Has Me Wondering About Kanye West",
    "url": "https://allhiphop.com/rumors/chance-the-rapper-christmas-gloria-sunday-service-choir/",
    "source_name": "AllHipHop",
@@ -126,27 +176,77 @@
    "detail": "new"
   },
   {
-   "title": "Hip-Hop Wired’s Comeback Players Of The Year: 2026",
-   "url": "https://hiphopwired.com/3072215/hip-hop-wireds-comeback-players-of-the-year-2026/",
-   "source_name": "Hip Hop Wired",
-   "score": 36,
+   "title": "The Most Disappointing Movies of 2026",
+   "url": "https://www.theroot.com/the-most-disappointing-movies-of-2026-2000142275",
+   "source_name": "The Root",
+   "score": 39,
    "breakdown": {
-    "fame": 7,
+    "fame": 6,
     "heat": 5,
     "japan": 4,
-    "freshness": 3,
-    "photo": 5,
-    "legend": 6,
+    "freshness": 7,
+    "photo": 6,
+    "legend": 4,
     "underground": 3,
+    "society": 4
+   },
+   "quality": 7,
+   "reason": "2026年の映画シーンにおける期待外れの作品をまとめた批評記事。",
+   "change": "",
+   "days_delayed": null,
+   "matched_title": null,
+   "page_id": "448913ba47ba8133b449e51b41ccf16c",
+   "title_ja": "2026年の最も期待外れだった映画作品",
+   "decision": "accepted",
+   "detail": "new"
+  },
+  {
+   "title": "Dave Chappelle Jokes About Andy Cohen’s Engagement During CNN Countdown",
+   "url": "https://allhiphop.com/news/dave-chappelle-andy-cohen-engagement-cnn-new-years-eve/",
+   "source_name": "AllHipHop",
+   "score": 38,
+   "breakdown": {
+    "fame": 7,
+    "heat": 4,
+    "japan": 5,
+    "freshness": 7,
+    "photo": 5,
+    "legend": 5,
+    "underground": 2,
     "society": 3
    },
    "quality": 7,
-   "reason": "ヒップホップ・ワイアードによる2026年のカムバック・アーティスト選出",
+   "reason": "デイヴ・シャペルがCNNの大晦日特番でアンディ・コーエンの婚約をいじった話題。",
    "change": "",
-   "days_delayed": 4,
+   "days_delayed": null,
    "matched_title": null,
-   "page_id": "448913ba47ba81249312f6092a84edb4",
-   "title_ja": "ヒップホップ・ワイヤードが選ぶ2026年のカムバック・プレイヤー",
+   "page_id": "448913ba47ba81869a35c175492fcc99",
+   "title_ja": "デイヴ・シャペル、CNNのカウントダウン番組でアンディ・コーエンの婚約をいじる",
+   "decision": "accepted",
+   "detail": "new"
+  },
+  {
+   "title": "Druski Rings In 2027 With The Smashing Pumpkins In Chicago",
+   "url": "https://allhiphop.com/news/druski-smashing-pumpkins-chicago-new-years-eve/",
+   "source_name": "AllHipHop",
+   "score": 37,
+   "breakdown": {
+    "fame": 4,
+    "heat": 5,
+    "japan": 4,
+    "freshness": 8,
+    "photo": 6,
+    "legend": 4,
+    "underground": 2,
+    "society": 4
+   },
+   "quality": 7,
+   "reason": "ドラスキーがシカゴの大晦日特番でスマッシング・パンプキンズと共演したニュース。",
+   "change": "",
+   "days_delayed": null,
+   "matched_title": null,
+   "page_id": "448913ba47ba81029474fa591996cd56",
+   "title_ja": "ドラスキがシカゴの大晦日特番でスマッシング・パンプキンズと共演",
    "decision": "accepted",
    "detail": "new"
   }
@@ -166,7 +266,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Floyd Mayweather’s Bangkok Opponent Proposes $1 Million Wager And 12 Rounds",
@@ -182,7 +282,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Watch This Exclusive BTS Content From FLO’s Honda Stage Performance",
@@ -198,7 +298,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
@@ -214,7 +314,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jamie Foxx & Tyga Have Big Plans And Give Back Too",
@@ -230,7 +330,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time",
@@ -246,7 +346,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "What Is REALLY Going On With Finesse2tymes?",
@@ -262,7 +362,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Soulja Boy Faces 10 Years In Prison Following Drug Charges",
@@ -278,7 +378,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Frank Ocean Drops One Song And Breaks The Internet",
@@ -294,7 +394,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Soulja Boy Faces Two Felony Drug Counts After Georgia Arrest",
@@ -310,7 +410,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Wham!’s ‘Last Christmas’ Tops Billboard Global Charts in Record Week for Holiday Hits",
@@ -326,7 +426,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Chlöe Bailey Says She’s a ‘Goofy Nerd’ With a Sexy Side",
@@ -342,7 +442,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Young Thug & Future’s “Mess In Dior” Snippet Hits The Internet",
@@ -358,7 +458,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Druski Brings Three Self-Built Comedy Shows To Netflix",
@@ -374,7 +474,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Hip-Hop Artists Reportedly Dropping Albums In 2027",
@@ -390,7 +490,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Ye Unveils Three-Minute Wedding Video With Bianca Censori",
@@ -406,7 +506,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
@@ -422,7 +522,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Ye Shares Cinematic Footage From Wedding to Bianca Censori",
@@ -438,7 +538,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Michael Jai White Who Starred In ‘GTA 6’ Says Gaming As An Adult Is A “Waste of Time”",
@@ -454,7 +554,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Keefe D Assigned New Attorney In Tupac Murder Appeal",
@@ -470,7 +570,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Ye Reaches Settlement Over Sample on ‘DONDA 2’",
@@ -486,7 +586,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Trump Announces U.S. Military Strikes on Cuba, Escalating Tensions",
@@ -502,7 +602,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Trump Leads Attack on Cuba, Targeting Drone and Missile Program",
@@ -518,7 +618,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jaylen Brown, 741 and ANTA Plan Landmark Global Partnership",
@@ -534,7 +634,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "13 Messy White Shows and Films Black Folks Can’t Stop Talking About",
@@ -550,7 +650,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Amazing Story Behind the ‘Black Happy Birthday’ Song",
@@ -566,7 +666,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Pitchplaylists Responds to Changing Music Discovery Trends as Independent Artists Diversify Their Promotion Strategies",
@@ -582,7 +682,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "President Trump Speaks On Cuba Strikes",
@@ -598,7 +698,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Black Celebrities’ New Year’s Resolutions for 2027",
@@ -614,7 +714,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Peek Inside Don Lemon’s Gorgeous Home in the Hamptons",
@@ -630,7 +730,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "These Black Women Have The Best Pixies In Hollywood",
@@ -646,7 +746,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Most Exciting Books By Black Authors Dropping in 2027",
@@ -662,7 +762,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Stay Woke Drops “Man On A Mission” Video Featuring “HOW FAR” Star Ayjay bobo",
@@ -678,7 +778,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Fat Joe Revisits R. Kelly Split And Debates “Wonderful” With Ja Rule",
@@ -703,7 +803,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "NBA YoungBoy’s Crew Confronts Ceddy Nash In The Club",
@@ -728,7 +828,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jungle Brothers Mourn DJ Sammy B As De La Soul & M-1 Pay Tribute",
@@ -753,7 +853,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: Cassie Opposes New Bid To Revive Claims In $35 Million Lawsuit",
@@ -778,7 +878,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "You’ll Never Guess What Jonathan Majors Is Up to Now",
@@ -803,7 +903,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tiffany Haddish Gives Back At The Christmas Feast She Once Relied On",
@@ -828,7 +928,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lyor Cohen Sees Room For Higher Music Subscription Prices",
@@ -853,7 +953,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "5’9” Or Taller? JAŸ-Z’s Super Bowl Show Is Hiring",
@@ -869,7 +969,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Eazy The Block Captain Sues Papoose And Claressa Shields Over Nude Photo Leak",
@@ -885,7 +985,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Big Sur – Song by The Alchemist featuring Larry June & 2 Chainz",
@@ -901,7 +1001,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "King Harris Says He Didn’t Do Enough To Defend His Mom Tiny Harris Against 50 Cent",
@@ -917,7 +1017,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nick Cannon’s Gets Real About His Money",
@@ -933,7 +1033,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Mom of Brain-Dead GA Woman Forced To Give Birth Shares Update on Baby Now Home",
@@ -949,7 +1049,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "How Black Parents Can Respond to Growing School Segregation",
@@ -965,7 +1065,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "What Black Americans Need to Know About the U.S. Attacks on Cuba",
@@ -981,7 +1081,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Cuba Cuts Diplomatic Ties With U.S. as Trump Warns of More Strikes",
@@ -997,7 +1097,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "JAY-Z’s Super Bowl Halftime Show Seeks Paid Field Performers",
@@ -1013,7 +1113,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Eazy The Block Captain Sues Papoose and Claressa Shields Over Release of Private Video",
@@ -1029,7 +1129,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "All the Black Shows We Lost in 2026",
@@ -1045,7 +1145,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Ceedee Lamb Shuts Down Rumors He’s Dating Kehlani: ‘Fake News’",
@@ -1061,7 +1161,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jaylen Brown Signs With Night to Expand Digital Media Presence",
@@ -1077,7 +1177,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "‘The Wire’ Cast Speaks Out After ‘Harlem Karen’ Tried to Shut Down Their 20th Anniversary Reunion",
@@ -1093,7 +1193,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Exclusive: Jelani Day and Rasheem Carter’s Families On Why They See Their Own Unanswered Pain in the Nolan Wells Case",
@@ -1109,7 +1209,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Untitled (12/27/2026) – Song by Frank Ocean",
@@ -1134,7 +1234,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Frank Ocean Finally Drops New Song On His Instagram",
@@ -1159,7 +1259,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Frank Ocean Debuts New Song",
@@ -1184,7 +1284,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Drake Was The Most-Streamed Artist On Christmas Eve Amid New Music Rumors",
@@ -1209,7 +1309,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jarrett Allen Wears Chuck Taylors in NBA Game",
@@ -1234,7 +1334,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Resurrection 2 – EP by Tezzus & DJ Drama",
@@ -1259,7 +1359,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Actor Who Is Credited As Boobie Ike In ‘GTA 6’ Calls CAP On Lawsuit From Another Performer Claiming Devs Used His Likeness Without Permission",
@@ -1284,7 +1384,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Victoria Monét Recalls First Beyoncé Meeting Ahead Of Grammy Faceoff",
@@ -1309,7 +1409,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Family Of Late Queensbridge Icon Tragedy Khadafi Issues Official Statement About His Passing",
@@ -1334,7 +1434,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lin-Manuel Miranda’s “Hamilton” Tops Broadway With $4.19 Million Week",
@@ -1359,7 +1459,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tinie Tempah Recalls Pressure To Date Celebrities For Record Sales",
@@ -1384,7 +1484,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Wynn Records Signs Floyd Mayweather’s Unbeaten Protégé Curmel Moton",
@@ -1400,7 +1500,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "YFN Lucci Urges Young Rappers To Learn From His Prison Experience",
@@ -1416,7 +1516,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Travis Scott Continues To Tease His Next Album",
@@ -1432,7 +1532,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
@@ -1448,7 +1548,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Atlantic & Warner Fight NBA YoungBoy Producer’s New Bid In $20 Billion Lawsuit",
@@ -1464,7 +1564,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Adrien Broner Claims He’s Broke With Just $25 To His Name",
@@ -1480,7 +1580,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Ashanti Reveals She Married Nelly Three Days After His Proposal",
@@ -1496,7 +1596,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: YNW Melly’s Prosecutors Disclose Cell Tower List Days Before Murder Retrial",
@@ -1512,7 +1612,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nick Cannon Reveals How Much He Made Hosting “America’s Got Talent”",
@@ -1528,7 +1628,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "LeBron James Refuses To Let Outsiders Define His Family",
@@ -1544,7 +1644,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Quavo Still Misses Takeoff Every Day As He & Offset Rebuild Their Bond",
@@ -1560,7 +1660,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "DJ Akademiks Shares Explicit Texts Between His Friend And Blueface’s New Girlfriend",
@@ -1576,7 +1676,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Mornings With Mero’s Best Moments of 2026!",
@@ -1592,7 +1692,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Megan Thee Stallion Takes $75K Milagro Gramz Judgment To Texas",
@@ -1608,7 +1708,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Keefe D’s Lawyer, Michael Sanft’s Cause Of Death Revealed",
@@ -1624,7 +1724,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Rich The Kid Has Migos Fans Wondering If The Streets Are About To Be On Lock Again",
@@ -1640,7 +1740,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Pharrell’s Billionaire Boys Club To Close Both U.S. Flagship Stores",
@@ -1656,7 +1756,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Cause of Death of Keefe D’s Defense Lawyer Revealed",
@@ -1672,7 +1772,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Diddy’s Prison Release Now Set For January 2028",
@@ -1688,7 +1788,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Songs With the Most Weeks at No. 1 on Every Billboard Airplay Chart",
@@ -1704,7 +1804,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart",
@@ -1720,7 +1820,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Joe Budden Hits Meek Mill With A Brutal Reality Check",
@@ -1736,7 +1836,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Biggest Black Fashion Train Wrecks of 2026",
@@ -1752,7 +1852,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart",
@@ -1768,7 +1868,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Delonte West Shares Special Moment With Doc Rivers At Celtics Game",
@@ -1784,7 +1884,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Draymond Green ‘Still Processing’ After Traded from Warriors for Anthony Davis",
@@ -1800,7 +1900,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Baddies Behind The Turntables: Hip-Hop Wired’s Finest DJs Of 2026",
@@ -1816,7 +1916,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "LeBron James Defends His Family: ‘No One Decides Who We Are’",
@@ -1832,7 +1932,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "LeBron James Defends His Family Amid Savannah James Criticism",
@@ -1848,7 +1948,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "TNT Viewership Plummets 45% After Losing NBA Rights",
@@ -1864,7 +1964,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Soulja Boy Booked on Two Felony Drug Charges Days Before Christmas",
@@ -1880,7 +1980,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "JAY-Z’s Legal Team Requests Phone Records of Tony Buzbee",
@@ -1896,7 +1996,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Sean “Diddy” Combs’ Prison Release Date Moved Up to January 7, 2028",
@@ -1912,7 +2012,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "King James: 10 Unforgettable Moments From LeBron James’ Legendary Career",
@@ -1928,7 +2028,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Wayne to Receive First Hollywood Walk of Fame Star of 2027",
@@ -1944,7 +2044,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Wayne Will Be The First Hollywood Walk Of Fame Star Of 2027",
@@ -1960,7 +2060,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Separated at Birth: Return of the Green-Eyed Black Heartthrobs",
@@ -1976,7 +2076,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "NFL Week 17 Playoff Scenarios: Bills, Bears and Lions Battle for Top Seeds",
@@ -1992,7 +2092,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Black Internet Fell in Love With Maxine, The Squirrel. Now, Her Death Has Everyone in Tears",
@@ -2008,7 +2108,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jhené Aiko Surprises Fans With “He Belongs” Music Video",
@@ -2024,7 +2124,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Kanye West’s Next Song Is Coming Out Sooner Than You May Think",
@@ -2040,7 +2140,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Trinidad’s PM Keeps Choosing Trump Over the Caribbean. Now It’s Over Cuba",
@@ -2056,7 +2156,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "5 Ways HBCUs Are Getting Creative to Survive and Thrive in an Anti-DEI Era",
@@ -2072,7 +2172,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nick Cannon On Why He Divorced Mariah Carey in New Documentary",
@@ -2088,7 +2188,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Remembering the Double Dutch Diva Who Never Stopped Jumping",
@@ -2104,7 +2204,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Black Women Call Stephen A. Smith Out During Salon Visit",
@@ -2120,7 +2220,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Best Black Movies and Shows to Watch Instead of the Ball Drop on New Year’s Eve",
@@ -2136,7 +2236,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "How Jenifer Lewis Got Scammed by a Ruthless Con Man!",
@@ -2152,7 +2252,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: Doja Cat & Lil’ Kim Portraits At Center Of $14.4 Million eBay Lawsuit",
@@ -2177,7 +2277,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "John Legend Explains Why He Wouldn’t Join Kanye West Onstage In Chicago",
@@ -2202,7 +2302,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jake Paul Goes From Getting Knocked Out To Getting Kicked Out?",
@@ -2227,7 +2327,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
@@ -2252,7 +2352,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Taraji P. Henson Explains Why She Wants To Stop Depending On Acting",
@@ -2277,7 +2377,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "JID Teases New Album On Christmas Day",
@@ -2302,7 +2402,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "French Rapper Tiakola Cancels African Tour After Crowd Crush Kills 21",
@@ -2327,7 +2427,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jourdan Dunn Welcomes First Child With UK Rapper Sincere Lizzy",
@@ -2352,7 +2452,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Kandi Burruss Reveals Why Her Divorce-Inspired Show Changed Course",
@@ -2377,7 +2477,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Mike Epps Apologizes To T.D. Jakes Over Druski’s Church Satire",
@@ -2402,7 +2502,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Could A Chinese Rapper Be Nike’s Next Global Hip-Hop Sneaker Star?",
@@ -2427,7 +2527,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Boosie Badazz Faces Backlash Over Alleged Spit Threat In Walmart Dispute",
@@ -2452,7 +2552,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Iman Shumpert Completely Unleashes On Kevin Durant",
@@ -2477,7 +2577,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "What Happened to the Black Pastor? 30 Years After ‘The Preacher’s Wife,’ We Need to Talk",
@@ -2502,7 +2602,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jaidyn Alexis Blocks Blueface And His Mother After Christmas Fight",
@@ -2527,7 +2627,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Cardi B’s Holiday Video Prompts Nesbeth To Revisit Vybz Kartel’s Win",
@@ -2552,7 +2652,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tragedy Khadafi’s Family Says It Hasn’t Authorized Fundraisers",
@@ -2577,7 +2677,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "GloRilla Puts Her Own Money Behind GloVerse Beauty Marketplace",
@@ -2602,7 +2702,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "King Harris Regrets Not Doing More to Defend Tiny Against 50 Cent",
@@ -2627,7 +2727,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Pinky Cole Celebrates Homecoming As TMZ Reports $15,000 Monthly Rental",
@@ -2652,7 +2752,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "DJ Vlad Calls Peter Rosenberg A “Broke Loser” Over Ebro Complaints",
@@ -2677,7 +2777,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Can Health Insurance Really Cover Your Next Hair Install? What To Know",
@@ -2702,7 +2802,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Best Netflix Shows and Movies for the Holidays Right Now",
@@ -2727,7 +2827,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Aja Monet Calls Out 50 Cent & DJ Khaled Over “Killing Castro” After Cuba Strike",
@@ -2752,7 +2852,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Tony Arrested On Murder Charge In 2025 Atlanta Killing",
@@ -2777,7 +2877,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Kandi Burruss Challenges Vocal Critics Over Lip-Syncing",
@@ -2802,7 +2902,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Vic Mensa’s Cuba Video Draws Community Note Over Infant Formula Claim",
@@ -2827,7 +2927,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nike KD 19 “Purple Camo” Surfaces After Kevin Durant’s Nike Split",
@@ -2852,7 +2952,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jordan Luka 6 “Carbon” Gets Official Images Ahead Of 2027 Release",
@@ -2877,7 +2977,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Steve Rifkind Calls Label Executives Lazy Over Streaming-First Signings",
@@ -2902,7 +3002,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nipsey Hussle’s Former Manager Is Betting On Independence & AI",
@@ -2927,7 +3027,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Wayne Set To Be The First Artist To Get His Hollywood Walk Of Fame Star In 2027",
@@ -2943,7 +3043,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "JAŸ-Z & Jeezy Make Las Vegas “Go Crazy” With Surprise Reunion",
@@ -2959,7 +3059,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Tony Arrested On Murder Charge Tied To Home Shooting",
@@ -2975,7 +3075,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "John Legend Mourns His Father Ronald Lamar Stephens",
@@ -2991,7 +3091,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "GloRilla Indicted Over 2.85 Pounds Of Marijuana After Georgia Home Invasion",
@@ -3007,7 +3107,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Wendy Williams’ Niece Alex Finnie Claims Judge Stalled Guardianship Exit Until Lifetime Lawsuit Settled",
@@ -3023,7 +3123,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Grouper’s Liz Harris Surprise Releases New Album Engine",
@@ -3039,7 +3139,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Tony Arrested And Hit With Murder Charge 18 Months After Fatal Shooting",
@@ -3055,7 +3155,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Weill Cornell Medicine Opens Review Of “Harlem Karen” Incident",
@@ -3071,7 +3171,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "GloRilla Hit With Felony Drug Charge For Allegedly Possessing 2.8 Pounds Of Weed",
@@ -3087,7 +3187,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jeezy Brings Jay-Z Out For “Go Crazy” At Las Vegas Residency",
@@ -3103,7 +3203,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Larry June & Stefon Diggs’ BM Accused Of Cyberstalking Hairstylist",
@@ -3119,7 +3219,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Diddy Accuser Charged In Alleged $1,000 Prison Release Scam",
@@ -3135,7 +3235,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Baby GZY Flexes His Lyrical Firepower On New Single “Freestyle”",
@@ -3151,7 +3251,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Avengers: Doomsday Sends Madvillain’s “All Caps” to Its First Billboard Chart Debut",
@@ -3167,7 +3267,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Did Ceechynaa Just Put Those Rap Retirement Rumors To Rest?",
@@ -3183,7 +3283,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
@@ -3199,7 +3299,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Ciara & Russell Wilson’s Charity Agrees To $250K Settlement In Washington",
@@ -3215,7 +3315,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Floyd Mayweather’s Bangkok Fight Targeted In New Thai Lawsuit",
@@ -3231,7 +3331,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: Roc Nation Loses Appeal In Lawsuit Claiming Megan Thee Stallion Forced Man To Watch Sexual Encounter",
@@ -3247,7 +3347,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Mal Reveals Whether Or Not A Joe Budden Reunion Is In The Cards",
@@ -3263,7 +3363,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "R&B Singer Jarvis Reportedly Battling Stage 4 Cancer",
@@ -3279,7 +3379,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "2 Chainz Credits Tesla Cybertruck for Protecting Him in November Head-On Crash",
@@ -3295,7 +3395,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "John Legend Announces Passing of His Father, Ronald Lamar Stephens",
@@ -3311,7 +3411,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "‘Avengers: Doomsday’ Helps Madvillain’s “All Caps” Debut on Billboard’s Hot R&B/Hip-Hop Songs Chart",
@@ -3327,7 +3427,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Kim Jong Un Calls U.S. Attacks “Savagery,” Reminds of His Nucleur Capabilities",
@@ -3343,7 +3443,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nick Cannon’s ‘Wild ’N Out’ Empire Hit With Another Tax Lawsuit",
@@ -3359,7 +3459,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "JAY-Z Pops Out To Perform “Go Crazy” At Jeezy’s Las Vegas Residency",
@@ -3375,7 +3475,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Kountry Wayne Fires Back at Joe Budden Over Spending Criticism, Challenges Him to Go Band for Band",
@@ -3391,7 +3491,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Mal Shuts Down Possibility of 2027 Joe Budden Podcast Reunion",
@@ -3407,7 +3507,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Kanye West Mysteriously Deletes New Song “ALL IS LOVE” From Streaming Services",
@@ -3423,7 +3523,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Fake JAY-Z Album “The Book Of H.O.V.” Fools Social Media",
@@ -3439,7 +3539,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "ALL IS LOVE – Song by Kanye West",
@@ -3455,7 +3555,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: William J. Barber II Calls Trump’s Cuba Airstrikes ‘Sinful’",
@@ -3471,7 +3571,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "13 Black New Year’s Eve Celebrations to Enjoy Across the U.S.",
@@ -3487,7 +3587,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: Ye & His Companies Hit With Final $438K Judgment Over “Hurricane” Sample",
@@ -3512,7 +3612,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Madvillain’s “All Caps” Leaps 31 Places On U.K. Hip-Hop Sales Chart",
@@ -3537,7 +3637,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Anthony Davis Traded To The Golden State Warriors For Draymond Green",
@@ -3562,7 +3662,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Dave and Tems’ “Raindance” Passes 1 Billion Spotify Streams",
@@ -3587,7 +3687,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nick Cannon Slapped With $6.6 Million Tax Lien From The IRS",
@@ -3612,7 +3712,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Doechii, Lady Gaga And Bruno Mars Would Share One Oscar If “Runway” Wins",
@@ -3637,7 +3737,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nick Cannon Reveals How Will Smith Helped Him Land His Role in ‘Drumline’",
@@ -3662,7 +3762,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Rick Ross Battery Arrest: Police Body Cam Footage Released To The Public",
@@ -3687,7 +3787,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Duane Martin Backs Jada Pinkett Smith In $3 Million Bilaal Salaam Lawsuit",
@@ -3712,7 +3812,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "GloRilla Calls Rap Audiences Judgmental As She Defends Fun Music",
@@ -3737,7 +3837,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nick Cannon’s Therapist Sues Snapchat Over Son’s Fentanyl Death",
@@ -3762,7 +3862,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Wizkid’s Wedding Announcement Has Lagos Ready To Party",
@@ -3787,7 +3887,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Kojey Radical Explains Why He Might Release A Deluxe Album",
@@ -3812,7 +3912,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Diddy’s Prison Release Date Moved Up By A Significant Margin",
@@ -3837,7 +3937,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Diddy’s Projected Prison Release Date Moves Up Another 15 Days",
@@ -3862,7 +3962,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Khleo Thomas Explains Why Classic Def Jam Fighting Games Might Not Return",
@@ -3887,7 +3987,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Syleena Johnson Reflects On The Personal Cost Of “R&B Divas: Atlanta”",
@@ -3912,7 +4012,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "How Jenifer Lewis Got Scammed by a Ruthless Conman!",
@@ -3937,7 +4037,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jake Paul Weighs Retirement With KSI Fight Still On The Table",
@@ -3962,7 +4062,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "CeeDee Lamb Sets the Record Straight on Kehlani Dating Rumors",
@@ -3987,7 +4087,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Viral Clip Claims Nevaeh Akira Pooped Outside Blueface’s Home",
@@ -4012,7 +4112,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Dwyane Wade’s Son Zaire Cites Online Threats In Bid To Keep Arrest Evidence Private",
@@ -4037,7 +4137,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More",
@@ -4062,7 +4162,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Yaya Mayweather Continues To Go Off On Coi Leray, Accuses Her Of Wanting NBA YoungBoy",
@@ -4087,7 +4187,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Palacios Brothers Talk Yankees Rivalry, Brooklyn Roots & MLB Grind",
@@ -4112,7 +4212,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Madvillain Cracks Billboard’s Hot R&B/Hip-Hop Songs Chart For The First Time",
@@ -4128,7 +4228,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Today In Hip-Hop History: Paramount Pictures’ ‘Juice’ Soundtrack Dropped 35 Years Ago",
@@ -4144,7 +4244,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Daz Dillinger Claims Snoop Dogg Didn’t Even Like Tupac Behind Closed Doors",
@@ -4160,7 +4260,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Peysoh Out On Bail After Riverside Police Reveal Firearms & Meth Investigation",
@@ -4176,7 +4276,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Peysoh Arrested On Multiple Charges Following Criminal Investigation",
@@ -4192,7 +4292,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: AR-AB Loses Appeal Of 45-Year Sentence As Judges Warn About Rap Lyrics",
@@ -4208,7 +4308,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "SZA Drops Surprise Music Video For “Scorsese Baby Daddy”",
@@ -4224,7 +4324,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Daddy” Video",
@@ -4240,7 +4340,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Blueface Breaks Up With Ashley Nic & She Leaves His House",
@@ -4256,7 +4356,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Radio One Rewind: The Biggest Interviews of The Year",
@@ -4272,7 +4372,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Durk Now One Step Closer To Being Released On Bond",
@@ -4288,7 +4388,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Shannon Brown’s Father Says He Spoke To Son After Monica’s Public Plea",
@@ -4304,7 +4404,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video",
@@ -4320,7 +4420,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Estelle’s Rose Parade Debut Put On Hold By Powerful Storm",
@@ -4336,7 +4436,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
@@ -4352,7 +4452,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Is The Joe Budden Podcast’s Emanny & Marc Lamont Hill Drama Becoming Too Personal?",
@@ -4368,7 +4468,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tiakola’s Concert Promoter Denies Overselling Tickets After Deadly Crowd Crush",
@@ -4384,7 +4484,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "DJ Vlad Reveals How Much He Spent On Appearance Fees For His Guests In 2026",
@@ -4400,7 +4500,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "7 Things to Know About ‘The End of the World,’ the 1962 Heartbreak Classic That Sienna Spiro Brought Back to the Hot 100",
@@ -4416,7 +4516,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Black Movies, TV Shows to Look Forward to in 2027",
@@ -4432,7 +4532,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Biggest Black Entertainment Snubs of 2026",
@@ -4457,7 +4557,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Remembering the Black Business Icons We Lost in 2026",
@@ -4482,7 +4582,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jeff Pangman Goes Independent After 300 Productions",
@@ -4507,7 +4607,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Did Kanye West Quietly Begin A New Musical Era?",
@@ -4532,7 +4632,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "GloRilla Indicted On Felony Drug Charge In Georgia Following 2025 Home Invasion",
@@ -4557,7 +4657,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Floyd Mayweather Blasts “The Rat” After Another Hacking Incident",
@@ -4582,7 +4682,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Migos & Rich The Kid Take Us Back To 2015 With New Snippet",
@@ -4607,7 +4707,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: Floyd Mayweather Disputes Miami Court Papers In Bid To End Racketeering Lawsuit",
@@ -4632,7 +4732,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Travis Scott x CPFM x Nike Air Flea 1 “Cactus Jack” Gets A Closer Look",
@@ -4657,7 +4757,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "SOURCE SPORTS: 19-Year-Old Marlins Prospect Dies In Motorcycle Accident In Dominican Republic",
@@ -4682,7 +4782,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nike Air Max 90 “Dalmatian” Is Out Now, With A Pink Pair Next",
@@ -4707,7 +4807,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "PlaqueBoyMax Vows To Sign His First Artist In 2027",
@@ -4732,7 +4832,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Durk Submits Sealed Bond Package In Push For Freedom",
@@ -4748,7 +4848,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Is Sony Betting Bigger On Christian Hip-Hop After Hulvey’s New Deal?",
@@ -4764,7 +4864,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "GloRilla Performs In Memphis Hours After Felony Indictment News",
@@ -4780,7 +4880,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "MGK Calls On Artists & Filmmakers To Reject AI In 2027",
@@ -4796,7 +4896,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tory Lanez & Diddy Face Different New Year’s Day Prison Menus",
@@ -4812,7 +4912,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Kim Kardashian’s SKIMS Sued Over Alleged Chemical Burns From Push-Up Bra",
@@ -4828,7 +4928,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "GloRilla’s Bond Rules Require Court Approval For Travel Outside Georgia",
@@ -4844,7 +4944,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Cardi B Shares Video Of Baby Grey Walking As 2026 Ends",
@@ -4860,7 +4960,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nelly, Ashanti & Ne-Yo Bring Hit-Filled Medley To New Year’s Rockin’ Eve",
@@ -4876,7 +4976,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "6ix9ine Says His $100K Gift Will Help Family Buy An Accessible Home",
@@ -4892,7 +4992,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Matos MC K-Libre’s Wife Fears For His Life After Cuban Prison Transfer",
@@ -4908,7 +5008,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: Tony Buzbee Tells Judge To Reject Jay-Z’s Phone Search Demands",
@@ -4924,7 +5024,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lamelo Ball’s Girlfriend Ana Montana Indicted On Four Drug Charges",
@@ -4940,7 +5040,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Travis Scott Changes His Name And Hints At New Album In 2027",
@@ -4956,7 +5056,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Alicia Keys to Host 2027 Grammys",
@@ -4972,7 +5072,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Hairstylist Claims Larry June & Stefon Diggs’ Baby’s Mom Is Harassing Her",
@@ -4988,7 +5088,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Biggest Sneakers Dropping In January 2027",
@@ -5004,7 +5104,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Otto Benson Drops New Batch of Pocket Loops",
@@ -5020,7 +5120,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Drake Ends 2026 With A Truly Absurd Number Of Spotify Streams",
@@ -5036,7 +5136,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tony Buzbee Challenges Jay-Z’s $500M Business Opportunity Claim",
@@ -5052,7 +5152,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More",
@@ -5068,7 +5168,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tyler, the Creator Claims He Was The Victim Of A Smear Campaign",
@@ -5084,7 +5184,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Wrap Up 2026 – Song by Uncle Murda",
@@ -5100,7 +5200,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "YNW Melly Challenges Third Round Of Search Warrants Days Before Murder Retrial",
@@ -5116,7 +5216,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Hip-Hop Albums Dropping In January 2027",
@@ -5132,7 +5232,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Lil Tony’s Instagram Post Invokes God After Felony Murder Arrest",
@@ -5148,7 +5248,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "BACKR00MS – Song by Playboi Carti featuring Travis Scott",
@@ -5164,7 +5264,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "You Can’t Make This Up: Atlanta’s Wildest Stories of 2026",
@@ -5180,7 +5280,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Meet The Last Workhorse in Congress, Rep. Bobby Scott",
@@ -5196,7 +5296,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "15 Political Plot Twists That Black America Will Never Forget",
@@ -5212,7 +5312,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "Remembering the Beloved Black Stars We Lost in 2026",
@@ -5228,7 +5328,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "scoring unavailable"
+   "detail": "waiting for next day"
   },
   {
    "title": "50 Cent Plots Floyd Mayweather Doc Bigger Than Diddy Doc",
@@ -5303,7 +5403,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Dame Dash Recalls Rocawear’s $40 Million Debt And The Price Of Borrowing",
@@ -5328,7 +5428,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "The Most Viral Black Music Moments of 2026",
@@ -5353,7 +5453,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Mariah Carey Celebrates “All I Want for Christmas Is You” on Christmas Eve",
@@ -5378,7 +5478,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
@@ -5403,7 +5503,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Bad Bunny’s Un Verano Sin Ti Crosses 25 Billion Spotify Streams",
@@ -5428,7 +5528,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Big Freedia Sues Lizzo Over Alleged Unauthorized Music and Voice Use",
@@ -5453,7 +5553,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Harvard Law School’s Black Enrollment Just Took a Dramatic Hit",
@@ -5478,7 +5578,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Jacky Liang’s Killing Draws $25 Million For Victim Support & Subway Safety",
@@ -5503,7 +5603,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Metta World Peace Says Diddy Never Delivered His Promised Rolex",
@@ -5528,7 +5628,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Looze Cannon Says He’s Reviving His Impersonation Of Michael Jackson Days After Retiring The Character",
@@ -5553,7 +5653,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Savannah James’s Best Fashion Moments",
@@ -5578,16 +5678,241 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "Chaka Khan Makes New Year’s Rockin’ Eve History Above Times Square",
+   "url": "https://allhiphop.com/news/chaka-khan-new-years-rockin-eve-times-square-rooftop/",
+   "source_name": "AllHipHop",
+   "score": 47,
+   "breakdown": {
+    "fame": 7,
+    "heat": 6,
+    "japan": 4,
+    "freshness": 8,
+    "photo": 7,
+    "legend": 9,
+    "underground": 2,
+    "society": 4
+   },
+   "quality": 8,
+   "reason": "チャカ・カーンがタイムズスクエアのボール直下で史上初のパフォーマンスを行った歴史的快挙。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "EXCLUSIVE: Ticketmaster & Live Nation Face 2028 Trial In Lawsuit Citing Beyoncé & Travis Scott Tickets",
+   "url": "https://allhiphop.com/news/exclusive-ticketmaster-live-nation-face-2028-trial-in-lawsuit-citing-beyonce-travis-scott-tickets/",
+   "source_name": "AllHipHop",
+   "score": 45,
+   "breakdown": {
+    "fame": 8,
+    "heat": 6,
+    "japan": 4,
+    "freshness": 8,
+    "photo": 5,
+    "legend": 4,
+    "underground": 2,
+    "society": 8
+   },
+   "quality": 8,
+   "reason": "チケットマスターとライブ・ネイションの訴訟における裁判開始日設定の続報。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "IShowSpeed Joins Jay Park’s LNGSHOT For New Year’s Eve Performance",
+   "url": "https://allhiphop.com/news/ishowspeed-lngshot-new-years-eve-performance/",
+   "source_name": "AllHipHop",
+   "score": 45,
+   "breakdown": {
+    "fame": 7,
+    "heat": 6,
+    "japan": 6,
+    "freshness": 8,
+    "photo": 7,
+    "legend": 4,
+    "underground": 3,
+    "society": 4
+   },
+   "quality": 8,
+   "reason": "アイショースピードが韓国の年末番組でLNGSHOTと共演した実際の放送の話題。",
+   "change": "韓国の音楽番組でのパフォーマンスが実際に放送され映像が公開されたこと。",
+   "days_delayed": 1,
+   "matched_title": "IShowSpeedとLNGSHOT、ソウルの配信から大みそかの韓国音楽番組へ",
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Tainy Releasing New Album Bestia Next Week",
+   "url": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week/",
+   "source_name": "Pitchfork",
+   "score": 44,
+   "breakdown": {
+    "fame": 6,
+    "heat": 6,
+    "japan": 4,
+    "freshness": 9,
+    "photo": 6,
+    "legend": 5,
+    "underground": 3,
+    "society": 5
+   },
+   "quality": 8,
+   "reason": "プロデューサーのタイニーが新アルバム『Bestia』を来週リリースすると発表。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Eve Revisits Scorpion Classics For Her BBC Hootenanny Debut",
+   "url": "https://allhiphop.com/news/eve-revisits-scorpion-classics-for-her-bbc-hootenanny-debut/",
+   "source_name": "AllHipHop",
+   "score": 43,
+   "breakdown": {
+    "fame": 6,
+    "heat": 5,
+    "japan": 5,
+    "freshness": 8,
+    "photo": 6,
+    "legend": 8,
+    "underground": 2,
+    "society": 3
+   },
+   "quality": 8,
+   "reason": "イブがBBCの年末番組で名盤『Scorpion』の楽曲を披露した初出演の話題。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Osmani García & El Chacal Welcome U.S. Strikes On Cuba",
+   "url": "https://allhiphop.com/news/osmani-garcia-el-chacal-us-strikes-cuba-reaction/",
+   "source_name": "AllHipHop",
+   "score": 38,
+   "breakdown": {
+    "fame": 3,
+    "heat": 6,
+    "japan": 4,
+    "freshness": 8,
+    "photo": 4,
+    "legend": 2,
+    "underground": 4,
+    "society": 7
+   },
+   "quality": 7,
+   "reason": "キューバ出身歌手が米軍のキューバ攻撃を支持した発言の報道。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
    "detail": "translation failed"
+  },
+  {
+   "title": "Nick Cannon Isn’t the Only Celebrity With a Big Family. So Why Does He Get All the Backlash?",
+   "url": "https://www.theroot.com/nick-cannon-isnt-the-only-celebrity-with-a-big-family-2000142461",
+   "source_name": "The Root",
+   "score": 36,
+   "breakdown": {
+    "fame": 7,
+    "heat": 5,
+    "japan": 4,
+    "freshness": 6,
+    "photo": 5,
+    "legend": 3,
+    "underground": 2,
+    "society": 4
+   },
+   "quality": 7,
+   "reason": "ニック・カノンとイーロン・マスクの多子家庭に対する世間の反応の比較論考。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Cuban Rapper Chico Pro Opposes Trump’s Strike While Demanding Change",
+   "url": "https://allhiphop.com/news/cuban-rapper-chico-pro-opposes-trumps-strike-while-demanding-change/",
+   "source_name": "AllHipHop",
+   "score": 31,
+   "breakdown": {
+    "fame": 2,
+    "heat": 5,
+    "japan": 3,
+    "freshness": 8,
+    "photo": 4,
+    "legend": 1,
+    "underground": 3,
+    "society": 5
+   },
+   "quality": 7,
+   "reason": "米軍のキューバ攻撃に反対するアンダーグラウンドラッパーのインタビュー。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Chrisean Rock Shares A New Year’s Eve Moment With Her Son",
+   "url": "https://allhiphop.com/news/chrisean-rock-new-years-eve-family-kick/",
+   "source_name": "AllHipHop",
+   "score": 26,
+   "breakdown": {
+    "fame": 4,
+    "heat": 3,
+    "japan": 3,
+    "freshness": 6,
+    "photo": 5,
+    "legend": 1,
+    "underground": 2,
+    "society": 2
+   },
+   "quality": 6,
+   "reason": "クリシャン・ロックが年末のライブ配信で息子と過ごした日常の様子。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
   }
  ],
  "usage": {
   "day_pt": "2027-01-01",
-  "selection": 16,
-  "translation": 22,
-  "sns": 17,
+  "selection": 17,
+  "translation": 40,
+  "sns": 31,
   "weekly": 0,
-  "used": 55,
-  "remaining": 445
+  "used": 88,
+  "remaining": 412
  }
 }
