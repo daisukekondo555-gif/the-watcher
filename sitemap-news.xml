@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/448913ba47ba8190b597d707f40f23ca.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:00:00+00:00</news:publication_date>
+      <news:title>マック・ワイルズらのドラマ同窓会撮影を巡り、弁護士と写真家が対立</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/448913ba47ba81dfbd83fd6071d56eb7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:00:00+00:00</news:publication_date>
+      <news:title>チャカ・カーン、2027年に植物由来食品のスーパー展開を計画</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/447913ba47ba81288f8bc9d47901e054.html</loc>
     <news:news>
       <news:publication>
@@ -153,72 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T03:00:00+00:00</news:publication_date>
       <news:title>コモンがBiltと提携し、若者支援と家賃補助のための資金集めを実施</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/446913ba47ba81459a7afcb145af4c6c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:00:00+00:00</news:publication_date>
-      <news:title>ガンプレイ、2008年のDJヴラッドとの乱闘劇を「後悔していない」と語る</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/446913ba47ba814387b9f06503b66b6b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T01:30:00+00:00</news:publication_date>
-      <news:title>リル・ウェイン、2027年最初のハリウッド・ウォーク・オブ・フェームのスターを受賞へ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/446913ba47ba81a4b356d2e3b077878a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T01:00:00+00:00</news:publication_date>
-      <news:title>ヤング・サグのSp5derとアディダスのコラボスニーカー「スネークスキン」が即完売</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/446913ba47ba818ab466f8c33cc8b37a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T01:00:00+00:00</news:publication_date>
-      <news:title>JAY-Zのロック・ネイション・スポーツ・インターナショナルがグローブ・サッカー・アワードで最優秀代理店賞を受賞</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/446913ba47ba81ef945acb0f3b4aff79.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:00:00+00:00</news:publication_date>
-      <news:title>T.I.とタイニーのOMGガールズ訴訟、控訴により1970万ドルの判決が一時停止</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/446913ba47ba81ef9423c43fc8b43ab2.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T23:00:00+00:00</news:publication_date>
-      <news:title>カニエ・ウェスト、「Hurricane」の著作権訴訟で43万9千ドルの支払いを命じられる</news:title>
     </news:news>
   </url>
 </urlset>
