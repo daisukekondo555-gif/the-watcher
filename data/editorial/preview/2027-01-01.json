@@ -5257,7 +5257,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "GloRilla Indicted On Felony Drug Charge In Georgia Following 2025 Home Invasion",
@@ -5282,7 +5282,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Floyd Mayweather Blasts “The Rat” After Another Hacking Incident",
@@ -5307,7 +5307,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Migos & Rich The Kid Take Us Back To 2015 With New Snippet",
@@ -5332,7 +5332,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: Floyd Mayweather Disputes Miami Court Papers In Bid To End Racketeering Lawsuit",
@@ -5357,7 +5357,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Travis Scott x CPFM x Nike Air Flea 1 “Cactus Jack” Gets A Closer Look",
@@ -5382,7 +5382,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "SOURCE SPORTS: 19-Year-Old Marlins Prospect Dies In Motorcycle Accident In Dominican Republic",
@@ -5407,7 +5407,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nike Air Max 90 “Dalmatian” Is Out Now, With A Pink Pair Next",
@@ -5432,7 +5432,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "PlaqueBoyMax Vows To Sign His First Artist In 2027",
@@ -5457,16 +5457,176 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "Lil Durk Submits Sealed Bond Package In Push For Freedom",
+   "url": "https://allhiphop.com/news/lil-durk-submits-sealed-bond-package-in-push-for-freedom/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Is Sony Betting Bigger On Christian Hip-Hop After Hulvey’s New Deal?",
+   "url": "https://allhiphop.com/rumors/hulvey-sony-provident-reach-records-christian-hip-hop/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "GloRilla Performs In Memphis Hours After Felony Indictment News",
+   "url": "https://allhiphop.com/news/glorilla-performs-in-memphis-hours-after-felony-indictment-news/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "MGK Calls On Artists & Filmmakers To Reject AI In 2027",
+   "url": "https://allhiphop.com/news/mgk-calls-on-artists-filmmakers-to-reject-ai-in-2027/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Tory Lanez & Diddy Face Different New Year’s Day Prison Menus",
+   "url": "https://allhiphop.com/news/tory-lanez-diddy-face-different-new-years-day-prison-menus/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Kim Kardashian’s SKIMS Sued Over Alleged Chemical Burns From Push-Up Bra",
+   "url": "https://allhiphop.com/news/kim-kardashians-skims-sued-over-alleged-chemical-burns-from-push-up-bra/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "GloRilla’s Bond Rules Require Court Approval For Travel Outside Georgia",
+   "url": "https://allhiphop.com/news/glorillas-bond-rules-require-court-approval-for-travel-outside-georgia/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Cardi B Shares Video Of Baby Grey Walking As 2026 Ends",
+   "url": "https://allhiphop.com/news/cardi-b-shares-video-of-baby-grey-walking-as-2026-ends/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "Nelly, Ashanti & Ne-Yo Bring Hit-Filled Medley To New Year’s Rockin’ Eve",
+   "url": "https://allhiphop.com/news/nelly-ashanti-ne-yo-dj-cassidy-new-year-performance/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
+  },
+  {
+   "title": "6ix9ine Says His $100K Gift Will Help Family Buy An Accessible Home",
+   "url": "https://allhiphop.com/news/6ix9ine-100k-family-accessible-home/",
+   "source_name": "AllHipHop",
+   "score": null,
+   "breakdown": null,
+   "quality": null,
+   "reason": null,
+   "change": null,
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "scoring unavailable"
   }
  ],
  "usage": {
-  "day_pt": "2026-12-31",
-  "selection": 17,
-  "translation": 71,
-  "sns": 51,
+  "day_pt": "2027-01-01",
+  "selection": 1,
+  "translation": 0,
+  "sns": 0,
   "weekly": 0,
-  "used": 139,
-  "remaining": 361
+  "used": 1,
+  "remaining": 499
  }
 }
