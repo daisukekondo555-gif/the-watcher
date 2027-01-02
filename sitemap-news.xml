@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thewatcherjp.com/articles/449913ba47ba8171ade4c68f5c1c4e42.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:21:00+00:00</news:publication_date>
+      <news:title>ニンジラチ、ビザの問題により米国ツアーを中止</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/449913ba47ba81c0866deda86bf7bc12.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:00:00+00:00</news:publication_date>
+      <news:title>ニック・キャノンから200万ドル超を詐取した元マネージャー、ウガンダに滞在か</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/449913ba47ba816a9c00f4442d35dda4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:30:00+00:00</news:publication_date>
+      <news:title>グロリラが美容予約アプリ「GloVerse」を元日についに本格始動</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thewatcherjp.com/articles/449913ba47ba816f8d0ac20a67fb9527.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE WATCHER</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T00:45:00+00:00</news:publication_date>
+      <news:title>ボーイズ・ツー・メンがタイムズスクエアで名曲を披露</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thewatcherjp.com/articles/448913ba47ba81869a35c175492fcc99.html</loc>
     <news:news>
       <news:publication>
@@ -142,72 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T10:15:37+00:00</news:publication_date>
       <news:title>Jeezyのラスベガス公演にJay-Zがサプライズ登場　「Go Crazy」で客席が沸騰</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/447913ba47ba8183baf0eaf45a93c85f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T00:30:00+00:00</news:publication_date>
-      <news:title>ステフォン・ディッグスとミラン・ヘルナンデスが訴訟終結に合意</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/447913ba47ba81f9acb6c8acab7ef73c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T23:00:00+00:00</news:publication_date>
-      <news:title>スティーヴン・A・スミスがドレイモンド・グリーン移籍をレブロン・ジェームズの話題にすり替える</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/447913ba47ba81059e83d19e5cae1273.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:00:00+00:00</news:publication_date>
-      <news:title>ディディの性的暴行訴訟、原告女性が棄却申し立てに反対</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/447913ba47ba817dadc5c25ee643ed1d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
-      <news:title>IShowSpeedがマレーシアの生配信でセパタクローに挑戦しヒップホップシーンとも交流</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/447913ba47ba81318bb4f035880b600b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T23:30:00+00:00</news:publication_date>
-      <news:title>ブルーノ・マーズ、ビルボードR&amp;Bチャートで49週首位の記録を樹立</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thewatcherjp.com/articles/447913ba47ba81df8ce2e526819a23ae.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE WATCHER</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T00:09:00+00:00</news:publication_date>
-      <news:title>カニエ・ウェストがアトランタの新世代ラッパーを支援か</news:title>
     </news:news>
   </url>
 </urlset>
