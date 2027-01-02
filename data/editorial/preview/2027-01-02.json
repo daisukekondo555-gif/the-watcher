@@ -76,6 +76,31 @@
    "detail": "new"
   },
   {
+   "title": "Boyz II Men Bring “Motownphilly” To Times Square 35 Years After Breakthrough",
+   "url": "https://allhiphop.com/news/boyz-ii-men-motownphilly-times-square-new-years-eve/",
+   "source_name": "AllHipHop",
+   "score": 45,
+   "breakdown": {
+    "fame": 7,
+    "heat": 5,
+    "japan": 2,
+    "freshness": 8,
+    "photo": 8,
+    "legend": 9,
+    "underground": 3,
+    "society": 3
+   },
+   "quality": 7,
+   "reason": "ボイズ・Ⅱ・メンがタイムズスクエアの年越し特番で「モータウンフィリー」を披露。",
+   "change": "",
+   "days_delayed": null,
+   "matched_title": null,
+   "page_id": "449913ba47ba816f8d0ac20a67fb9527",
+   "title_ja": "ボーイズ・ツー・メンがタイムズスクエアで名曲を披露",
+   "decision": "accepted",
+   "detail": "new"
+  },
+  {
    "title": "Chance The Rapper’s Christmas Surprise Has Me Wondering About Kanye West",
    "url": "https://allhiphop.com/rumors/chance-the-rapper-christmas-gloria-sunday-service-choir/",
    "source_name": "AllHipHop",
@@ -222,31 +247,6 @@
    "matched_title": null,
    "page_id": "448913ba47ba81869a35c175492fcc99",
    "title_ja": "デイヴ・シャペル、CNNのカウントダウン番組でアンディ・コーエンの婚約をいじる",
-   "decision": "accepted",
-   "detail": "new"
-  },
-  {
-   "title": "Druski Rings In 2027 With The Smashing Pumpkins In Chicago",
-   "url": "https://allhiphop.com/news/druski-smashing-pumpkins-chicago-new-years-eve/",
-   "source_name": "AllHipHop",
-   "score": 37,
-   "breakdown": {
-    "fame": 4,
-    "heat": 5,
-    "japan": 4,
-    "freshness": 8,
-    "photo": 6,
-    "legend": 4,
-    "underground": 2,
-    "society": 4
-   },
-   "quality": 7,
-   "reason": "ドラスキーがシカゴの大晦日特番でスマッシング・パンプキンズと共演したニュース。",
-   "change": "",
-   "days_delayed": null,
-   "matched_title": null,
-   "page_id": "448913ba47ba81029474fa591996cd56",
-   "title_ja": "ドラスキがシカゴの大晦日特番でスマッシング・パンプキンズと共演",
    "decision": "accepted",
    "detail": "new"
   }
@@ -5703,7 +5703,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "EXCLUSIVE: Ticketmaster & Live Nation Face 2028 Trial In Lawsuit Citing Beyoncé & Travis Scott Tickets",
@@ -5728,7 +5728,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "IShowSpeed Joins Jay Park’s LNGSHOT For New Year’s Eve Performance",
@@ -5753,7 +5753,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Tainy Releasing New Album Bestia Next Week",
@@ -5778,7 +5778,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Eve Revisits Scorpion Classics For Her BBC Hootenanny Debut",
@@ -5803,7 +5803,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Osmani García & El Chacal Welcome U.S. Strikes On Cuba",
@@ -5828,7 +5828,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "translation failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Nick Cannon Isn’t the Only Celebrity With a Big Family. So Why Does He Get All the Backlash?",
@@ -5853,7 +5853,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Cuban Rapper Chico Pro Opposes Trump’s Strike While Demanding Change",
@@ -5878,7 +5878,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Chrisean Rock Shares A New Year’s Eve Moment With Her Son",
@@ -5903,16 +5903,191 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "Alicia Keys Lands Third Grammy Hosting Gig, A First For Women",
+   "url": "https://allhiphop.com/news/alicia-keys-2027-grammys-host-first-woman-three-times/",
+   "source_name": "AllHipHop",
+   "score": 46,
+   "breakdown": {
+    "fame": 8,
+    "heat": 5,
+    "japan": 3,
+    "freshness": 9,
+    "photo": 8,
+    "legend": 6,
+    "underground": 3,
+    "society": 4
+   },
+   "quality": 8,
+   "reason": "アリシア・キーズが女性初となる3度目のグラミー賞司会に決定したことを発表。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Mary J. Blige Reunites With Jadakiss & A Boogie At Brooklyn’s Winter Fest",
+   "url": "https://allhiphop.com/news/mary-j-blige-jadakiss-a-boogie-winter-fest-barclays/",
+   "source_name": "AllHipHop",
+   "score": 46,
+   "breakdown": {
+    "fame": 8,
+    "heat": 5,
+    "japan": 3,
+    "freshness": 8,
+    "photo": 8,
+    "legend": 8,
+    "underground": 3,
+    "society": 3
+   },
+   "quality": 8,
+   "reason": "メアリー・J・ブライジがブルックリンのバークレイズ・センターで開催されたWinter Festでジャダキスやエイ・ブギーと共演。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "SZA Launches SZA Things As Her SOS Era Comes To A Close",
+   "url": "https://allhiphop.com/news/sza-launches-sza-things-as-her-sos-era-comes-to-a-close/",
+   "source_name": "AllHipHop",
+   "score": 44,
+   "breakdown": {
+    "fame": 8,
+    "heat": 5,
+    "japan": 3,
+    "freshness": 9,
+    "photo": 7,
+    "legend": 6,
+    "underground": 3,
+    "society": 3
+   },
+   "quality": 8,
+   "reason": "SZAが自身の新サイトを立ち上げ、未公開MVをサプライズ公開した話題。",
+   "change": "SOS時代の締めくくりとして未発表MV公開用の新サイトSZA Thingsを立ち上げ、Diamond Boyなどの動画を解禁。",
+   "days_delayed": 1,
+   "matched_title": "【続報】SZAがトラヴィス・スコット参加曲「Low」のMVを公開",
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Justin Bieber Appears To Shove Photographer After New Year’s Eve Dinner In Aspen",
+   "url": "https://allhiphop.com/news/justin-bieber-appears-shove-photographer-new-years-eve-aspen/",
+   "source_name": "AllHipHop",
+   "score": 43,
+   "breakdown": {
+    "fame": 8,
+    "heat": 6,
+    "japan": 4,
+    "freshness": 8,
+    "photo": 6,
+    "legend": 5,
+    "underground": 3,
+    "society": 3
+   },
+   "quality": 7,
+   "reason": "ジャスティン・ビーバーがアスペンでの大晦日ディナー後にパパラッチとトラブルになり、カメラマンを押し返した件。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Marco Rubio Sings Along To Pitbull’s “Fireball” At Trump’s New Year’s Eve Party",
+   "url": "https://allhiphop.com/news/marco-rubio-pitbull-fireball-trump-new-years-eve/",
+   "source_name": "AllHipHop",
+   "score": 40,
+   "breakdown": {
+    "fame": 7,
+    "heat": 5,
+    "japan": 3,
+    "freshness": 6,
+    "photo": 7,
+    "legend": 4,
+    "underground": 3,
+    "society": 5
+   },
+   "quality": 7,
+   "reason": "トランプ大統領のパーティーでマルコ・ルビオ国務長官らがピットブルの楽曲に合わせて歌い踊る様子が拡散。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Steve Da Stoner Takes His Viral Dance To National TV With Druski",
+   "url": "https://allhiphop.com/news/steve-da-stoner-druski-new-years-rockin-eve-chicago/",
+   "source_name": "AllHipHop",
+   "score": 39,
+   "breakdown": {
+    "fame": 4,
+    "heat": 5,
+    "japan": 2,
+    "freshness": 8,
+    "photo": 7,
+    "legend": 3,
+    "underground": 7,
+    "society": 3
+   },
+   "quality": 7,
+   "reason": "バイラルダンサーのスティーヴ・ダ・ストーナーがドラスキと共に全米テレビのカウントダウン番組に出演。",
+   "change": "ドラスキがホストを務めるシカゴの特番ステージにバイラルダンサーのスティーヴ・ダ・ストーナーが実際に登場して共演。",
+   "days_delayed": 1,
+   "matched_title": "ドラスキがシカゴの大晦日特番でスマッシング・パンプキンズと共演",
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Keyshia Cole And Skrilla Ring In 2027 Together At Miami New Year’s Eve Party",
+   "url": "https://allhiphop.com/news/keyshia-cole-skrilla-new-years-eve-miami-party/",
+   "source_name": "AllHipHop",
+   "score": 39,
+   "breakdown": {
+    "fame": 6,
+    "heat": 4,
+    "japan": 2,
+    "freshness": 8,
+    "photo": 7,
+    "legend": 5,
+    "underground": 4,
+    "society": 3
+   },
+   "quality": 7,
+   "reason": "キーシャ・コールとフィラデルフィアのラッパー、スクリラがマイアミの年越しパーティーで一緒に新年を迎えた話題。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
    "detail": "Notion save failed"
   }
  ],
  "usage": {
   "day_pt": "2027-01-01",
-  "selection": 17,
-  "translation": 40,
-  "sns": 31,
+  "selection": 18,
+  "translation": 54,
+  "sns": 42,
   "weekly": 0,
-  "used": 88,
-  "remaining": 412
+  "used": 114,
+  "remaining": 386
  }
 }
