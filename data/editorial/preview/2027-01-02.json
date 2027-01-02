@@ -76,6 +76,31 @@
    "detail": "new"
   },
   {
+   "title": "Tiwa Savage Named UN Global Advocate For Women And Girls",
+   "url": "https://allhiphop.com/news/tiwa-savage-named-un-global-advocate-for-women-and-girls/",
+   "source_name": "AllHipHop",
+   "score": 46,
+   "breakdown": {
+    "fame": 6,
+    "heat": 6,
+    "japan": 3,
+    "freshness": 8,
+    "photo": 7,
+    "legend": 5,
+    "underground": 4,
+    "society": 7
+   },
+   "quality": 8,
+   "reason": "ティワ・サヴェージが国連グローバル広報官に就任した大きな国際的ニュース。",
+   "change": "",
+   "days_delayed": null,
+   "matched_title": null,
+   "page_id": "449913ba47ba81aca810f161c7ff72cc",
+   "title_ja": "ティワ・サヴェージが女性と少女のための国連グローバル親善大使に就任",
+   "decision": "accepted",
+   "detail": "new"
+  },
+  {
    "title": "Boyz II Men Bring “Motownphilly” To Times Square 35 Years After Breakthrough",
    "url": "https://allhiphop.com/news/boyz-ii-men-motownphilly-times-square-new-years-eve/",
    "source_name": "AllHipHop",
@@ -176,77 +201,52 @@
    "detail": "new"
   },
   {
-   "title": "“Making The Band” Singer Denosh Bennett Dies At 50",
-   "url": "https://hiphopwired.com/3072240/making-the-band-singer-denosh-bennett-dies-at-50/",
-   "source_name": "Hip Hop Wired",
-   "score": 39,
+   "title": "SHOOTING STAR – Song by JME",
+   "url": "https://www.hotnewhiphop.com/1019252-shooting-star-jme",
+   "source_name": "HotNewHipHop",
+   "score": 40,
    "breakdown": {
-    "fame": 6,
-    "heat": 6,
+    "fame": 5,
+    "heat": 4,
     "japan": 3,
-    "freshness": 5,
-    "photo": 5,
-    "legend": 7,
+    "freshness": 9,
+    "photo": 7,
+    "legend": 6,
     "underground": 4,
-    "society": 3
+    "society": 2
    },
-   "quality": 8,
-   "reason": "「メイキング・ザ・バンド」出身の歌手デノッシュ・ベネットが癌闘病の末に50歳で死去",
+   "quality": 6,
+   "reason": "JMEの新作シングルリリース情報。速報性はあるが詳細が少ない。",
    "change": "",
-   "days_delayed": 4,
+   "days_delayed": null,
    "matched_title": null,
-   "page_id": "448913ba47ba81ee8128f94e7453996b",
-   "title_ja": "『メイキング・ザ・バンド』出演歌手のデノッシュ・ベネットが50歳で死去",
+   "page_id": "449913ba47ba812abbf4c710c5669f6e",
+   "title_ja": "JMEが新曲「SHOOTING STAR」をリリース",
    "decision": "accepted",
    "detail": "new"
   },
   {
-   "title": "The Most Disappointing Movies of 2026",
-   "url": "https://www.theroot.com/the-most-disappointing-movies-of-2026-2000142275",
-   "source_name": "The Root",
-   "score": 39,
+   "title": "Druski’s “Meet The Canons” Skit Earns Nick Cannon’s Approval",
+   "url": "https://allhiphop.com/news/druski-nick-cannon-netflix-parody/",
+   "source_name": "AllHipHop",
+   "score": 40,
    "breakdown": {
     "fame": 6,
     "heat": 5,
-    "japan": 4,
-    "freshness": 7,
-    "photo": 6,
+    "japan": 3,
+    "freshness": 8,
+    "photo": 7,
     "legend": 4,
-    "underground": 3,
-    "society": 4
-   },
-   "quality": 7,
-   "reason": "2026年の映画シーンにおける期待外れの作品をまとめた批評記事。",
-   "change": "",
-   "days_delayed": null,
-   "matched_title": null,
-   "page_id": "448913ba47ba8133b449e51b41ccf16c",
-   "title_ja": "2026年の最も期待外れだった映画作品",
-   "decision": "accepted",
-   "detail": "new"
-  },
-  {
-   "title": "Dave Chappelle Jokes About Andy Cohen’s Engagement During CNN Countdown",
-   "url": "https://allhiphop.com/news/dave-chappelle-andy-cohen-engagement-cnn-new-years-eve/",
-   "source_name": "AllHipHop",
-   "score": 38,
-   "breakdown": {
-    "fame": 7,
-    "heat": 4,
-    "japan": 5,
-    "freshness": 7,
-    "photo": 5,
-    "legend": 5,
-    "underground": 2,
+    "underground": 4,
     "society": 3
    },
    "quality": 7,
-   "reason": "デイヴ・シャペルがCNNの大晦日特番でアンディ・コーエンの婚約をいじった話題。",
+   "reason": "ドラスキのパロディコントにニック・キャノンやケールニが好意的に反応した話題。",
    "change": "",
    "days_delayed": null,
    "matched_title": null,
-   "page_id": "448913ba47ba81869a35c175492fcc99",
-   "title_ja": "デイヴ・シャペル、CNNのカウントダウン番組でアンディ・コーエンの婚約をいじる",
+   "page_id": "449913ba47ba818ab254e81c66472863",
+   "title_ja": "ドラスキのニック・キャノン風刺コント、本人から絶賛される",
    "decision": "accepted",
    "detail": "new"
   }
@@ -5928,7 +5928,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Mary J. Blige Reunites With Jadakiss & A Boogie At Brooklyn’s Winter Fest",
@@ -5953,7 +5953,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "SZA Launches SZA Things As Her SOS Era Comes To A Close",
@@ -5978,7 +5978,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Justin Bieber Appears To Shove Photographer After New Year’s Eve Dinner In Aspen",
@@ -6003,7 +6003,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Marco Rubio Sings Along To Pitbull’s “Fireball” At Trump’s New Year’s Eve Party",
@@ -6028,7 +6028,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Steve Da Stoner Takes His Viral Dance To National TV With Druski",
@@ -6053,7 +6053,7 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
-   "detail": "Notion save failed"
+   "detail": "waiting for next day"
   },
   {
    "title": "Keyshia Cole And Skrilla Ring In 2027 Together At Miami New Year’s Eve Party",
@@ -6078,16 +6078,66 @@
    "page_id": null,
    "title_ja": null,
    "decision": "deferred",
+   "detail": "waiting for next day"
+  },
+  {
+   "title": "Quavo Wants More Credit For Migos’ Influence On Modern Hip-Hop",
+   "url": "https://allhiphop.com/news/quavo-wants-more-credit-for-migos-influence-on-modern-hip-hop/",
+   "source_name": "AllHipHop",
+   "score": 45,
+   "breakdown": {
+    "fame": 7,
+    "heat": 5,
+    "japan": 3,
+    "freshness": 8,
+    "photo": 6,
+    "legend": 8,
+    "underground": 4,
+    "society": 4
+   },
+   "quality": 7,
+   "reason": "クァヴォがミゴーズの現代ヒップホップへの影響力について言及した発言。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
+   "detail": "Notion save failed"
+  },
+  {
+   "title": "Charleston White Threatens To Sue Lil Baby’s 4PF Crew & Miami Nightclub After Brawl",
+   "url": "https://allhiphop.com/news/charleston-white-lil-baby-4pf-booby-trap-lawsuit-threat/",
+   "source_name": "AllHipHop",
+   "score": 39,
+   "breakdown": {
+    "fame": 5,
+    "heat": 7,
+    "japan": 3,
+    "freshness": 7,
+    "photo": 5,
+    "legend": 4,
+    "underground": 4,
+    "society": 4
+   },
+   "quality": 7,
+   "reason": "チャールストン・ホワイトがリル・ベイビーのクルーとナイトクラブを提訴すると主張したトラブル。",
+   "change": "",
+   "days_delayed": 1,
+   "matched_title": null,
+   "page_id": null,
+   "title_ja": null,
+   "decision": "deferred",
    "detail": "Notion save failed"
   }
  ],
  "usage": {
-  "day_pt": "2027-01-01",
-  "selection": 18,
-  "translation": 54,
-  "sns": 42,
+  "day_pt": "2027-01-02",
+  "selection": 1,
+  "translation": 6,
+  "sns": 6,
   "weekly": 0,
-  "used": 114,
-  "remaining": 386
+  "used": 13,
+  "remaining": 487
  }
 }

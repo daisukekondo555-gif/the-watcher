@@ -1933,5 +1933,65 @@
   },
   "score_reason": "ニック・キャノンのかつての会計マネージャーによる詐欺事件の続報。容疑者がウガンダに滞在中のまま進展なし。",
   "follow_up": false
+ },
+ "449913ba47ba81aca810f161c7ff72cc": {
+  "score": 46,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 6,
+   "japan": 3,
+   "freshness": 8,
+   "photo": 7,
+   "legend": 5,
+   "underground": 4,
+   "society": 7
+  },
+  "score_reason": "ティワ・サヴェージが国連グローバル広報官に就任した大きな国際的ニュース。",
+  "follow_up": false
+ },
+ "449913ba47ba812abbf4c710c5669f6e": {
+  "score": 40,
+  "score_breakdown": {
+   "fame": 5,
+   "heat": 4,
+   "japan": 3,
+   "freshness": 9,
+   "photo": 7,
+   "legend": 6,
+   "underground": 4,
+   "society": 2
+  },
+  "score_reason": "JMEの新作シングルリリース情報。速報性はあるが詳細が少ない。",
+  "follow_up": false
+ },
+ "449913ba47ba818ab254e81c66472863": {
+  "score": 40,
+  "score_breakdown": {
+   "fame": 6,
+   "heat": 5,
+   "japan": 3,
+   "freshness": 8,
+   "photo": 7,
+   "legend": 4,
+   "underground": 4,
+   "society": 3
+  },
+  "score_reason": "ドラスキのパロディコントにニック・キャノンやケールニが好意的に反応した話題。",
+  "follow_up": false
+ },
+ "449913ba47ba81168590e6098699a71c": {
+  "score": 36,
+  "score_breakdown": {
+   "fame": 4,
+   "heat": 3,
+   "japan": 3,
+   "freshness": 8,
+   "photo": 6,
+   "legend": 5,
+   "underground": 5,
+   "society": 2
+  },
+  "score_reason": "クリス・O-Dのアルバムリリースと豪華ゲストの紹介。",
+  "follow_up": false
  }
 }
